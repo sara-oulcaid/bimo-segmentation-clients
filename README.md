@@ -73,6 +73,18 @@ D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine complète, av
 
 ![Gamme Bimo Hero](figures/bimo_hero_gamme.jpg)
 
+## Le prix : une fourchette argumentée
+
+L'enquête dit qu'un supplément est accepté « si la différence est raisonnable » (91 %), mais seuls 32 % paieraient plus sans hésiter, et la sensibilité au prix est le seul facteur qui freine significativement cette disposition. Le prix doit donc rester proche du marché de masse.
+
+Sans nouvelle enquête, la fourchette s'appuie sur un relevé des prix en ligne au Maroc, ramenés au prix pour 100 g ([`data/benchmark_prix.csv`](data/benchmark_prix.csv), sources incluses) :
+
+![Benchmark prix](figures/prix_benchmark.png)
+
+**Proposition : 8 à 10 MAD pour 100 g**, environ deux fois un biscuit Bimo standard, sous la plupart des biscuits sains importés. Deux formats : un sachet goûter de 40 g à 3,50–4 MAD pour l'épicerie et le cartable, une boîte familiale de 200 g à 18–20 MAD pour les supermarchés.
+
+**Limites** : prix de sites en ligne (souvent au-dessus des prix en rayon, plusieurs produits en rupture), coût de fabrication inconnu. C'est une fourchette à valider par un test de prix (Van Westendorp ou Gabor-Granger), pas un prix définitif.
+
 ## Lancer le notebook
 
 ```bash
