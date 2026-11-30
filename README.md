@@ -29,9 +29,35 @@ Bimo (Mondelez) veut savoir qui sont ses clients et comment adapter ses messages
 
 Le segment 2, le plus petit, est le plus rentable et le seul qui répond aux campagnes. Les segments 1 et 3, à revenu modeste, achètent peu : ils demandent des offres de prix et des formats familiaux plutôt que des campagnes classiques.
 
+## L'enquête consommateurs : 226 réponses, analysées statistiquement
+
+La segmentation a fait émerger une hypothèse : un parent qui a les moyens achète peu, non pas à cause du prix, mais par méfiance envers les biscuits industriels. Une enquête en ligne (16 questions, 31 mai – 11 juin 2026, **226 réponses**) a servi à la tester avant de concevoir le produit.
+
+| | Hypothèse | Test | Résultat |
+|---|---|---|---|
+| H1 | Le frein santé est plus cité que le prix | McNemar | ✅ 64 % contre 13 %, p < 0,001 |
+| H2 | Les parents sont plus inquiets | Mann-Whitney ; khi-deux | ✅ notes plus sévères (p = 0,011), mais l'écart « inquiet oui/non » n'est pas significatif |
+| H3 | L'inquiétude varie avec l'âge | Kruskal-Wallis, ANOVA | ❌ non démontrée |
+| H4 | Les parents acceptent plus de payer plus | Khi-deux, régression logistique | ⚠️ à la limite (p = 0,067) ; seule la sensibilité au prix compte |
+| H5 | Les canaux de découverte varient selon l'âge | Khi-deux, V de Cramér | ✅ réseaux sociaux : 44 % des moins de 26 ans, 18 % des 36 ans et plus |
+
+![Freins à l'achat](figures/enquete_freins.png)
+
+**Le profil du parent qui se censure existe aussi parmi les répondants.** Une segmentation K-Means des attitudes (inquiétude, fréquence d'achat, disposition à payer, sensibilité au prix, nostalgie) fait ressortir un groupe d'environ un quart des répondants qui s'inquiète et achète rarement. Les segments se chevauchent (silhouette 0,18, stabilité moyenne) : ce sont des tendances, pas des blocs.
+
+![Segments de répondants](figures/enquete_segments.png)
+
+**Les réponses ouvertes**, en français, anglais, arabe et darija, ont été codées par thèmes avec un dictionnaire multilingue. Spontanément, Bimo évoque ses produits cultes (Tonik, Golden, Merendina) et l'enfance ; seuls 2 % l'associent à un risque santé. Pour faire confiance à une marque, les répondants demandent d'abord de la transparence sur la composition et une recette plus naturelle.
+
+![Leviers de confiance](figures/verbatims_confiance.png)
+
+**Limite** : échantillon de convenance, jeune (58 % de moins de 26 ans, 50 parents). Les pourcentages décrivent les répondants, pas la population marocaine ; les comparaisons entre groupes restent informatives.
+
+Notebooks : [`enquete_analyse.ipynb`](enquete_analyse.ipynb) (tests statistiques, segmentation) et [`verbatims_nlp.ipynb`](verbatims_nlp.ipynb) (réponses ouvertes).
+
 ## Le produit : Bimo Hero
 
-La segmentation a servi de base à une étude 360° (diagnostic du marché, personas, social listening, enquête auprès de 224 répondants, stratégie). L'enquête montre que le frein à l'achat n'est pas le prix mais la confiance : le frein santé (additifs, sucre) pèse 4,9 fois plus que le prix, et 91 % des répondants paieraient plus cher pour un goûter plus sain.
+L'enquête montre que le frein n'est pas le prix mais la confiance, et que la confiance se gagne en montrant ce que contient le biscuit.
 
 D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine complète, avec 30 % de sucre raffiné en moins, sans conservateurs, dans un paquet à fenêtre transparente qui montre le biscuit. Quatre saveurs (Choco Oat, Coconut, Cranberry Oat, Vanilla), une couleur par saveur, à 7–8 MAD.
 
@@ -44,4 +70,4 @@ pip install -r requirements.txt
 jupyter notebook bimo_segmentation.ipynb
 ```
 
-**Outils** : Python (pandas, scikit-learn, seaborn, matplotlib), Power BI.
+**Outils** : Python (pandas, scikit-learn, SciPy, statsmodels, matplotlib), Google Forms, Power BI.
