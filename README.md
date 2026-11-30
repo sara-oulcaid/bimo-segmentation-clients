@@ -111,6 +111,18 @@ Le plan suit les étapes de la simulation Digital MediaPRO (StratX) : objectifs,
 
 ![Simulateur média](figures/simulateur_media.png)
 
+## Tableau de bord Power BI
+
+Le modèle [`powerbi/Bimo_dashboard.pbit`](powerbi/Bimo_dashboard.pbit) s'ouvre dans Power BI Desktop et charge les données depuis ce dépôt (choisir « Anonyme » à la connexion). Six pages aux couleurs de la charte Bimo, reliées par des filtres communs (âge, enfants, segment).
+
+| Base clients | Enquête |
+| --- | --- |
+| ![Base clients](figures/pbi_1_base_clients.png) | ![Enquête](figures/pbi_2_enquete.png) |
+| **Canaux par âge** | **Segments** |
+| ![Canaux par âge](figures/pbi_3_canaux_age.png) | ![Segments](figures/pbi_4_segments.png) |
+| **Voix des clients** | **Prix** |
+| ![Voix des clients](figures/pbi_5_voix_clients.png) | ![Prix](figures/pbi_6_prix.png) |
+
 ## Lancer le notebook
 
 ```bash
