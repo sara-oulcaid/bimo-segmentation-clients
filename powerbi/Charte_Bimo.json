@@ -1,24 +1,24 @@
 {
-  "name": "Bimo 360 Brand",
+  "name": "Charte BIMO",
   "dataColors": [
     "#DD281D",
     "#F4A100",
-    "#9575CD",
-    "#66BB6A",
-    "#FF7043",
-    "#42A5F5",
-    "#EC407A",
-    "#26C6DA"
+    "#9E1B14",
+    "#FFC94D",
+    "#6B6B6B",
+    "#F08A80",
+    "#B0B0B0",
+    "#1A1A1A"
   ],
   "background": "#FFFFFF",
   "foreground": "#1A1A1A",
   "tableAccent": "#DD281D",
   "maximum": "#DD281D",
   "minimum": "#F4A100",
-  "center": "#F7F7F5",
+  "center": "#FFF8EC",
   "null": "#CCCCCC",
-  "good": "#66BB6A",
-  "neutral": "#555555",
+  "good": "#9E1B14",
+  "neutral": "#6B6B6B",
   "bad": "#DD281D",
   "textClasses": {
     "title": {
