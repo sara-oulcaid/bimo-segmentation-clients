@@ -85,6 +85,26 @@ Sans nouvelle enquête, la fourchette s'appuie sur un relevé des prix en ligne 
 
 **Limites** : prix de sites en ligne (souvent au-dessus des prix en rayon, plusieurs produits en rupture), coût de fabrication inconnu. C'est une fourchette à valider par un test de prix (Van Westendorp ou Gabor-Granger), pas un prix définitif.
 
+## Le plan média : 2 M MAD pour la rentrée
+
+Le plan suit les étapes de la simulation Digital MediaPRO (StratX) : objectifs, canaux, mix et budget, calendrier, prévision, mesure ([`plan_media.ipynb`](plan_media.ipynb)). Chaque choix s'appuie sur l'enquête, le social listening et des audiences publiées (DataReportal 2026, Marocmétrie) ; les chiffres non mesurés sont marqués comme hypothèses.
+
+**Objectif** : faire essayer Bimo Hero aux parents de 25 à 45 ans pendant la rentrée, avec au moins 60 % de la cible touchée au moins 3 fois en 6 semaines.
+
+**Ce qui change par rapport au plan initial** : 70 % des répondants découvrent les produits en magasin (88 % des 36 ans et plus), alors que les réseaux sociaux ne sont un canal de découverte que pour 18 % des 36 ans et plus. Le budget va donc d'abord au point de vente et à la télévision, qui touche toutes les générations.
+
+![Mix média](figures/media_mix.png)
+
+![Calendrier](figures/media_calendrier.png)
+
+**Prévision** : avec un coût de 25 MAD pour mille impressions, le digital touche environ 60 % des parents visés 4 fois ; dans le scénario prudent, 39 %. Le magasin et la télévision comblent l'écart.
+
+**Point mort** : avec une marge de 0,75 MAD par sachet (hypothèse), il faut 2,7 millions de sachets, soit 27 par épicerie de quartier.
+
+**Mesure** : 100 000 MAD financent un pilote en Casablanca-Settat, comparé aux autres régions, pour mesurer les ventes réellement dues à la campagne (différence de différences, avec le [Campaign Decision Copilot](https://github.com/sara-oulcaid/campaign-decision-copilot)).
+
+**Limites** : pas d'audiences certifiées par cible, coûts unitaires repris du plan initial et à confirmer par devis.
+
 ## Lancer le notebook
 
 ```bash
