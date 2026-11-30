@@ -1,0 +1,2204 @@
+id,persona,ordre_persona,age,tranche_age,ordre_tranche,revenu,enfants,education,situation,depense_totale,achats,achats_web,achats_magasin,achats_catalogue,achats_promo,campagnes_acceptees,a_accepte_campagne,recence_jours
+5524,Réguliers,2,29,Moins de 35 ans,1,581380.0,0,Licence,Célibataire,1617,22,8,4,10,3,0,1,58
+2174,Familles,3,58,55-64 ans,4,463440.0,2,Licence,Célibataire,27,4,1,2,1,2,0,0,38
+4141,Réguliers,2,42,35-44 ans,2,716130.0,0,Licence,En couple,776,20,8,10,2,1,0,0,26
+6182,Petits budgets,4,37,35-44 ans,2,266460.0,1,Licence,En couple,53,6,2,4,0,2,0,0,26
+5324,Réguliers,2,22,Moins de 35 ans,1,582930.0,1,Doctorat,Marié(e),422,14,5,6,3,5,0,0,94
+7446,Réguliers,2,22,Moins de 35 ans,1,625130.0,1,Master,En couple,716,20,6,10,4,2,0,0,16
+965,Réguliers,2,19,Moins de 35 ans,1,556350.0,1,Licence,Divorcé(e),590,17,7,7,3,4,0,0,34
+6177,Petits budgets,4,50,45-54 ans,3,334540.0,1,Doctorat,Marié(e),169,8,4,4,0,2,0,0,32
+4855,Petits budgets,4,37,35-44 ans,2,303510.0,1,Doctorat,En couple,46,5,3,2,0,1,0,1,19
+5899,Familles,3,41,35-44 ans,2,56480.0,2,Doctorat,En couple,49,1,1,0,0,1,1,1,68
+387,Petits budgets,4,60,55-64 ans,4,75000.0,0,Bac,Marié(e),61,5,2,3,0,1,0,0,59
+2125,Réguliers,2,48,45-54 ans,3,630330.0,0,Licence,Divorcé(e),1102,15,3,8,4,1,0,0,82
+8180,Familles,3,24,Moins de 35 ans,1,593540.0,2,Master,Divorcé(e),310,12,6,5,1,3,0,0,53
+2569,Petits budgets,4,23,Moins de 35 ans,1,173230.0,0,Licence,Marié(e),46,4,1,3,0,1,0,0,38
+2114,Premium,1,23,Moins de 35 ans,1,828000.0,0,Doctorat,Célibataire,1315,25,7,12,6,1,2,1,23
+9736,Familles,3,27,Moins de 35 ans,1,418500.0,2,Licence,Marié(e),96,6,3,3,0,3,0,0,51
+4939,Petits budgets,4,34,Moins de 35 ans,1,377600.0,0,Licence,En couple,317,11,4,6,1,2,0,0,20
+6565,Premium,1,31,Moins de 35 ans,1,769950.0,1,Master,Marié(e),1782,24,11,9,4,2,1,1,91
+2278,Petits budgets,4,26,Moins de 35 ans,1,338120.0,1,Bac+2,Célibataire,133,6,2,3,1,2,0,0,86
+9360,Petits budgets,4,37,35-44 ans,2,370400.0,0,Licence,Marié(e),316,11,4,5,2,1,0,0,41
+5376,Réguliers,2,22,Moins de 35 ans,1,24470.0,1,Licence,Marié(e),1730,28,0,0,28,15,0,0,42
+1993,Réguliers,2,26,Moins de 35 ans,1,586070.0,1,Doctorat,Marié(e),972,14,2,9,3,3,1,1,63
+4047,Réguliers,2,29,Moins de 35 ans,1,653240.0,1,Doctorat,Marié(e),544,17,6,9,2,3,0,0,0
+1409,Petits budgets,4,32,Moins de 35 ans,1,406890.0,1,Licence,En couple,444,13,7,5,1,7,0,0,69
+7892,Petits budgets,4,45,45-54 ans,3,185890.0,0,Licence,Célibataire,75,6,2,3,1,2,0,0,89
+2404,Familles,3,24,Moins de 35 ans,1,533590.0,2,Licence,Marié(e),257,10,5,4,1,4,0,0,4
+9422,Petits budgets,4,36,35-44 ans,2,383600.0,1,Licence,Marié(e),131,7,2,4,1,2,0,0,26
+1966,Premium,1,18,Moins de 35 ans,1,846180.0,0,Doctorat,Marié(e),1672,25,6,10,9,1,1,1,96
+6864,Petits budgets,4,37,35-44 ans,2,109790.0,0,Master,Divorcé(e),30,6,3,3,0,2,0,0,34
+3033,Petits budgets,4,23,Moins de 35 ans,1,386200.0,0,Master,En couple,318,10,2,3,5,1,0,0,56
+5710,Petits budgets,4,20,Moins de 35 ans,1,405480.0,1,Licence,En couple,120,7,2,4,1,2,1,1,31
+7373,Familles,3,58,55-64 ans,4,466100.0,2,Doctorat,Divorcé(e),302,11,4,6,1,6,0,1,8
+8755,Réguliers,2,59,55-64 ans,4,686570.0,0,Master,Marié(e),1196,17,3,9,5,1,0,0,4
+10738,Familles,3,46,45-54 ans,3,493890.0,2,Master,Célibataire,65,5,2,3,0,1,0,0,55
+4339,Réguliers,2,27,Moins de 35 ans,1,673530.0,1,Doctorat,Marié(e),913,23,5,12,6,5,0,0,37
+10755,Petits budgets,4,21,Moins de 35 ans,1,237180.0,1,Bac+2,Marié(e),81,6,3,2,1,3,0,0,76
+8595,Petits budgets,4,40,35-44 ans,2,424290.0,1,Licence,Veuf/Veuve,67,5,1,3,1,2,0,0,99
+2968,Réguliers,2,31,Moins de 35 ans,1,489480.0,0,Doctorat,Divorcé(e),902,22,7,5,10,2,1,1,53
+8601,Réguliers,2,21,Moins de 35 ans,1,800110.0,1,Licence,Marié(e),1395,19,8,5,6,2,0,0,3
+503,Petits budgets,4,33,Moins de 35 ans,1,205590.0,1,Master,Marié(e),53,5,2,3,0,2,0,0,88
+8430,Petits budgets,4,18,Moins de 35 ans,1,219940.0,1,Licence,En couple,22,3,0,3,0,1,0,0,4
+2139,Petits budgets,4,25,Moins de 35 ans,1,75000.0,1,Master,Marié(e),31,5,2,3,0,3,0,0,19
+1371,Réguliers,2,39,35-44 ans,2,799410.0,0,Licence,Célibataire,984,15,2,9,4,1,0,0,72
+9909,Petits budgets,4,27,Moins de 35 ans,1,75000.0,0,Bac+2,Marié(e),122,7,3,3,1,3,0,1,24
+7286,Petits budgets,4,34,Moins de 35 ans,1,417280.0,1,Licence,En couple,55,4,2,2,0,1,0,0,92
+6566,Réguliers,2,23,Moins de 35 ans,1,725500.0,2,Doctorat,Marié(e),1319,19,5,12,2,9,0,0,39
+8614,Réguliers,2,60,55-64 ans,4,654860.0,1,Licence,Veuf/Veuve,507,16,4,10,2,1,0,0,29
+4114,Réguliers,2,45,45-54 ans,3,791430.0,0,Master,Marié(e),1693,28,6,13,9,1,0,0,2
+1331,Petits budgets,4,57,55-64 ans,4,357900.0,1,Licence,Célibataire,72,5,2,3,0,2,0,0,54
+2225,Premium,1,52,45-54 ans,3,825820.0,0,Licence,Divorcé(e),1617,20,4,7,9,1,2,1,54
+9381,Familles,3,37,35-44 ans,2,663730.0,2,Licence,Marié(e),606,16,4,10,2,7,0,0,57
+6260,Premium,1,55,55-64 ans,4,823840.0,0,Master,En couple,1957,26,3,13,10,1,1,1,55
+10383,Réguliers,2,20,Moins de 35 ans,1,702870.0,0,Licence,Divorcé(e),1093,20,5,10,5,1,0,1,30
+7437,Petits budgets,4,24,Moins de 35 ans,1,279380.0,1,Licence,Célibataire,29,5,1,4,0,1,0,0,31
+8375,Réguliers,2,27,Moins de 35 ans,1,559540.0,1,Doctorat,Marié(e),518,16,8,6,2,3,0,0,63
+6853,Premium,1,29,Moins de 35 ans,1,757770.0,0,Master,Célibataire,1438,20,3,11,6,1,2,1,12
+3076,Réguliers,2,26,Moins de 35 ans,1,666530.0,2,Licence,En couple,612,18,4,12,2,4,0,0,18
+1012,Réguliers,2,48,45-54 ans,3,618230.0,1,Licence,Célibataire,884,20,8,10,2,4,0,0,26
+6518,Réguliers,2,28,Moins de 35 ans,1,676800.0,1,Doctorat,Veuf/Veuve,606,18,7,8,3,1,0,0,8
+4137,Réguliers,2,26,Moins de 35 ans,1,706660.0,0,Licence,En couple,1076,15,7,4,4,1,0,0,29
+8082,Petits budgets,4,35,35-44 ans,2,257210.0,1,Licence,Marié(e),34,4,1,2,1,1,0,1,75
+1386,Familles,3,22,Moins de 35 ans,1,324740.0,2,Licence,En couple,11,3,1,2,0,1,0,0,0
+9369,Premium,1,46,45-54 ans,3,881940.0,1,Bac+2,Célibataire,1274,31,11,10,10,1,2,1,19
+4477,Réguliers,2,20,Moins de 35 ans,1,690960.0,1,Licence,En couple,653,17,5,10,2,1,0,0,4
+1357,Familles,3,63,55-64 ans,4,748540.0,3,Licence,En couple,1562,12,2,5,5,7,0,0,90
+1402,Réguliers,2,45,45-54 ans,3,669910.0,0,Master,Marié(e),1253,18,4,6,8,3,0,0,1
+6312,Réguliers,2,16,Moins de 35 ans,1,650310.0,1,Licence,Marié(e),863,26,10,13,3,4,0,0,29
+8132,Réguliers,2,47,45-54 ans,3,606310.0,2,Doctorat,Marié(e),661,19,9,8,2,5,1,1,88
+1050,Petits budgets,4,41,35-44 ans,2,283320.0,0,Licence,Marié(e),65,7,2,4,1,1,0,0,58
+5846,Petits budgets,4,42,35-44 ans,2,402460.0,1,Licence,Divorcé(e),13,3,1,2,0,1,0,0,68
+1859,Réguliers,2,44,35-44 ans,2,752510.0,0,Master,Marié(e),1890,18,7,5,6,1,0,1,34
+7503,Premium,1,20,Moins de 35 ans,1,758250.0,0,Licence,Célibataire,2209,22,5,9,8,0,1,1,40
+10401,Petits budgets,4,29,Moins de 35 ans,1,263260.0,0,Bac+2,En couple,18,3,0,3,0,1,0,0,12
+1618,Réguliers,2,21,Moins de 35 ans,1,560460.0,0,Licence,En couple,692,19,10,8,1,2,1,1,9
+3332,Petits budgets,4,49,45-54 ans,3,297600.0,1,Licence,Célibataire,165,8,3,4,1,4,0,0,87
+2261,Petits budgets,4,38,35-44 ans,2,263040.0,1,Licence,Marié(e),16,3,1,2,0,1,0,0,5
+5346,Petits budgets,4,28,Moins de 35 ans,1,235590.0,1,Bac+2,Marié(e),79,6,3,3,0,3,0,0,87
+4119,Petits budgets,4,20,Moins de 35 ans,1,386200.0,0,Master,En couple,318,10,2,3,5,1,0,0,56
+535,Réguliers,2,27,Moins de 35 ans,1,813610.0,0,Licence,Divorcé(e),778,26,3,13,10,1,0,0,18
+5268,Familles,3,27,Moins de 35 ans,1,294400.0,2,Licence,Marié(e),56,5,1,4,0,2,0,0,95
+273,Familles,3,42,35-44 ans,2,361380.0,2,Master,Marié(e),151,8,3,4,1,5,1,1,48
+4452,Premium,1,38,35-44 ans,2,503880.0,1,Licence,Célibataire,372,13,6,6,1,4,2,1,3
+8504,Premium,1,52,45-54 ans,3,795930.0,0,Licence,Marié(e),1366,18,5,7,6,1,1,1,70
+771,Petits budgets,4,32,Moins de 35 ans,1,541780.0,1,Licence,En couple,194,9,2,5,2,1,0,0,79
+11178,Petits budgets,4,35,35-44 ans,2,423940.0,1,Master,Célibataire,32,4,1,3,0,1,0,0,69
+2230,Petits budgets,4,44,35-44 ans,2,236260.0,1,Doctorat,Marié(e),43,7,3,3,1,3,0,0,84
+7516,Petits budgets,4,33,Moins de 35 ans,1,300960.0,1,Licence,Marié(e),45,5,2,3,0,1,0,0,30
+7247,Réguliers,2,34,Moins de 35 ans,1,479160.0,1,Licence,Veuf/Veuve,606,17,7,6,4,5,1,1,72
+11100,Familles,3,31,Moins de 35 ans,1,518130.0,2,Licence,Divorcé(e),63,5,2,3,0,2,0,0,37
+4646,Premium,1,17,Moins de 35 ans,1,784970.0,0,Bac+2,Marié(e),978,24,5,12,7,1,1,1,44
+3037,Réguliers,2,21,Moins de 35 ans,1,501500.0,0,Doctorat,Marié(e),410,14,5,7,2,2,0,0,32
+1473,Petits budgets,4,17,Moins de 35 ans,1,478230.0,1,Bac+2,Célibataire,72,5,2,3,0,2,0,0,0
+1016,Petits budgets,4,38,35-44 ans,2,345540.0,1,Doctorat,Célibataire,55,5,2,3,0,2,0,0,43
+4518,Réguliers,2,27,Moins de 35 ans,1,856930.0,1,Licence,En couple,1169,25,9,11,5,2,0,0,59
+9370,Réguliers,2,34,Moins de 35 ans,1,658460.0,0,Doctorat,Marié(e),1120,15,6,6,3,1,0,0,68
+8908,Réguliers,2,54,45-54 ans,3,871950.0,0,Licence,Marié(e),1097,19,3,5,11,1,0,1,35
+8373,Petits budgets,4,25,Moins de 35 ans,1,245940.0,1,Bac,En couple,29,4,1,3,0,1,0,0,94
+7533,Familles,3,30,Moins de 35 ans,1,490960.0,2,Licence,Marié(e),187,9,4,4,1,4,0,0,15
+2683,Réguliers,2,44,35-44 ans,2,524130.0,2,Licence,Marié(e),910,22,6,12,4,4,0,0,56
+3629,Petits budgets,4,25,Moins de 35 ans,1,385570.0,1,Licence,Célibataire,145,7,3,3,1,2,0,0,17
+10991,Réguliers,2,20,Moins de 35 ans,1,890580.0,0,Master,Marié(e),850,13,5,4,4,1,0,0,18
+5077,Réguliers,2,26,Moins de 35 ans,1,772980.0,1,Licence,En couple,969,23,6,11,6,1,0,0,46
+7431,Premium,1,22,Moins de 35 ans,1,681260.0,0,Doctorat,Célibataire,1820,16,7,5,4,1,1,1,40
+3267,Réguliers,2,56,55-64 ans,4,572880.0,1,Master,En couple,608,17,8,8,1,3,1,1,27
+999,Premium,1,46,45-54 ans,3,860370.0,0,Licence,Célibataire,730,24,6,11,7,1,2,1,95
+9215,Réguliers,2,38,35-44 ans,2,439740.0,1,Doctorat,Marié(e),551,16,6,6,4,5,0,0,19
+2286,Familles,3,50,45-54 ans,3,507850.0,2,Licence,Célibataire,114,6,2,3,1,2,0,0,27
+1592,Premium,1,46,45-54 ans,3,907650.0,0,Licence,Marié(e),1724,15,4,5,6,0,2,1,25
+367,Petits budgets,4,23,Moins de 35 ans,1,365500.0,1,Bac+2,Marié(e),577,15,9,5,1,5,0,0,74
+5234,Familles,3,52,45-54 ans,3,307530.0,2,Bac+2,En couple,81,5,1,3,1,2,0,0,85
+9862,Petits budgets,4,35,35-44 ans,2,219180.0,1,Licence,En couple,33,5,2,3,0,2,0,0,37
+9805,Réguliers,2,46,45-54 ans,3,561290.0,1,Master,En couple,660,18,6,10,2,4,0,0,65
+6205,Petits budgets,4,53,45-54 ans,3,325570.0,1,Master,Célibataire,80,6,2,3,1,3,0,1,13
+8442,Familles,3,27,Moins de 35 ans,1,195100.0,2,Master,Marié(e),30,4,1,3,0,2,0,0,63
+7386,Petits budgets,4,21,Moins de 35 ans,1,309920.0,1,Licence,Divorcé(e),43,4,1,3,0,1,0,0,83
+1491,Réguliers,2,31,Moins de 35 ans,1,714880.0,0,Bac+2,En couple,559,14,3,7,4,2,0,0,87
+11071,Réguliers,2,47,45-54 ans,3,796070.0,0,Licence,Célibataire,1923,15,3,6,6,1,0,1,37
+3381,Familles,3,49,45-54 ans,3,543480.0,2,Master,Marié(e),90,6,2,4,0,2,0,0,51
+11051,Réguliers,2,34,Moins de 35 ans,1,773760.0,2,Doctorat,En couple,661,19,6,10,3,4,0,0,72
+8026,Réguliers,2,30,Moins de 35 ans,1,629980.0,1,Licence,Marié(e),463,14,5,5,4,5,0,0,10
+433,Réguliers,2,24,Moins de 35 ans,1,613310.0,2,Master,Alone,632,18,11,6,1,5,0,0,42
+9597,Réguliers,2,21,Moins de 35 ans,1,734480.0,0,Licence,Marié(e),725,18,7,9,2,1,0,0,10
+5290,Familles,3,57,55-64 ans,4,415510.0,2,Doctorat,Marié(e),279,11,5,5,1,5,0,0,51
+1685,Premium,1,27,Moins de 35 ans,1,629810.0,0,Doctorat,En couple,1482,22,4,13,5,1,1,1,21
+5342,Petits budgets,4,34,Moins de 35 ans,1,95480.0,1,Bac,Divorcé(e),29,4,1,3,0,2,0,0,31
+9579,Familles,3,41,35-44 ans,2,337620.0,3,Doctorat,Marié(e),106,6,2,2,2,3,0,0,61
+7660,Familles,3,29,Moins de 35 ans,1,358600.0,2,Doctorat,Alone,49,4,1,2,1,2,1,1,37
+1461,Familles,3,60,55-64 ans,4,369210.0,2,Doctorat,Divorcé(e),38,5,2,3,0,2,0,0,74
+821,Réguliers,2,59,55-64 ans,4,928590.0,0,Master,Célibataire,2077,21,5,12,4,1,0,0,46
+11084,Réguliers,2,25,Moins de 35 ans,1,651040.0,1,Master,En couple,1053,15,3,7,5,2,0,1,4
+8690,Réguliers,2,33,Moins de 35 ans,1,861110.0,0,Licence,Marié(e),1385,22,5,10,7,1,0,0,73
+2937,Réguliers,2,27,Moins de 35 ans,1,683520.0,1,Doctorat,Célibataire,871,22,8,9,5,3,0,0,47
+9701,Petits budgets,4,26,Moins de 35 ans,1,418830.0,1,Licence,En couple,312,9,4,3,2,3,0,0,13
+9949,Familles,3,18,Moins de 35 ans,1,598090.0,2,Licence,Marié(e),877,12,3,6,3,3,0,0,36
+10837,Petits budgets,4,37,35-44 ans,2,239570.0,1,Licence,Marié(e),68,5,2,3,0,1,0,1,47
+3120,Petits budgets,4,33,Moins de 35 ans,1,385470.0,1,Licence,En couple,22,3,1,2,0,1,0,0,49
+5885,Familles,3,19,Moins de 35 ans,1,356880.0,3,Bac+2,Marié(e),211,9,4,4,1,7,0,0,94
+4050,Petits budgets,4,26,Moins de 35 ans,1,496050.0,0,Master,Marié(e),127,7,2,4,1,1,0,0,65
+3830,Familles,3,54,45-54 ans,3,593540.0,2,Master,Marié(e),459,15,4,7,4,1,0,0,59
+7987,Réguliers,2,25,Moins de 35 ans,1,657470.0,1,Licence,Marié(e),460,15,8,6,1,4,1,1,96
+7798,Petits budgets,4,22,Moins de 35 ans,1,463440.0,1,Bac+2,En couple,429,13,7,5,1,4,0,0,28
+92,Petits budgets,4,33,Moins de 35 ans,1,341760.0,1,Licence,Alone,89,7,3,4,0,4,0,0,12
+7055,Réguliers,2,63,55-64 ans,4,610100.0,1,Doctorat,En couple,1021,24,8,11,5,2,0,0,57
+10240,Premium,1,25,Moins de 35 ans,1,693720.0,0,Licence,En couple,1381,20,10,6,4,1,2,1,10
+3025,Petits budgets,4,39,35-44 ans,2,499670.0,1,Licence,Célibataire,306,12,6,5,1,3,0,0,4
+9283,Familles,3,44,35-44 ans,2,601990.0,3,Licence,Célibataire,18,3,0,3,0,1,0,0,49
+9970,Petits budgets,4,25,Moins de 35 ans,1,553750.0,1,Licence,En couple,162,8,1,6,1,1,0,0,3
+2730,Réguliers,2,42,35-44 ans,2,803170.0,0,Licence,Célibataire,1231,17,3,10,4,1,0,0,64
+2795,Familles,3,29,Moins de 35 ans,1,305230.0,3,Master,Célibataire,13,3,1,2,0,1,0,0,0
+9260,Réguliers,2,38,35-44 ans,2,703560.0,0,Doctorat,Marié(e),1706,25,10,9,6,2,0,0,20
+8182,Petits budgets,4,38,35-44 ans,2,232280.0,1,Licence,Marié(e),121,7,3,4,0,4,0,0,91
+10095,Réguliers,2,35,35-44 ans,2,741650.0,0,Doctorat,Divorcé(e),1293,19,5,10,4,1,0,0,9
+4370,Familles,3,48,45-54 ans,3,434820.0,3,Licence,En couple,88,6,2,4,0,3,0,0,83
+10573,Réguliers,2,27,Moins de 35 ans,1,625510.0,0,Licence,Divorcé(e),421,17,6,4,7,1,1,1,27
+3712,Petits budgets,4,23,Moins de 35 ans,1,523320.0,0,Licence,Divorcé(e),259,11,3,6,2,1,1,1,63
+6637,Réguliers,2,18,Moins de 35 ans,1,669510.0,0,Licence,Célibataire,1117,14,3,7,4,1,0,0,46
+3152,Familles,3,36,35-44 ans,2,260910.0,2,Licence,En couple,89,6,2,3,1,3,0,0,84
+5610,Familles,3,39,35-44 ans,2,334560.0,2,Licence,En couple,36,4,1,3,0,2,0,0,58
+6460,Petits budgets,4,17,Moins de 35 ans,1,287180.0,1,Licence,Marié(e),57,5,2,3,0,2,0,0,78
+1349,Familles,3,34,Moins de 35 ans,1,504470.0,2,Licence,Marié(e),148,7,3,3,1,1,0,0,4
+1880,Familles,3,24,Moins de 35 ans,1,535370.0,2,Doctorat,En couple,93,6,2,3,1,2,0,0,17
+641,Petits budgets,4,38,35-44 ans,2,520740.0,1,Licence,Célibataire,119,6,2,2,2,1,1,1,77
+8717,Réguliers,2,23,Moins de 35 ans,1,804270.0,1,Doctorat,Marié(e),1835,27,11,8,8,1,0,0,56
+10314,Premium,1,40,35-44 ans,2,838370.0,0,Doctorat,Marié(e),1318,24,9,5,10,1,2,1,79
+10854,Familles,3,29,Moins de 35 ans,1,388530.0,2,Doctorat,Marié(e),45,5,2,3,0,2,0,0,90
+10492,Familles,3,56,55-64 ans,4,382850.0,3,Licence,En couple,10,3,0,3,0,1,0,0,96
+6935,Premium,1,22,Moins de 35 ans,1,784970.0,0,Bac+2,Marié(e),978,24,5,12,7,1,1,1,44
+7698,Petits budgets,4,28,Moins de 35 ans,1,516500.0,1,Doctorat,Marié(e),191,9,4,4,1,1,0,0,81
+3559,Petits budgets,4,21,Moins de 35 ans,1,162480.0,1,Bac+2,Marié(e),57,6,2,3,1,3,0,0,77
+10562,Réguliers,2,55,55-64 ans,4,668350.0,0,Master,Marié(e),1033,23,6,13,4,1,0,0,21
+10796,Petits budgets,4,51,45-54 ans,3,304770.0,1,Master,Marié(e),66,5,1,3,1,1,0,0,16
+2563,Petits budgets,4,25,Moins de 35 ans,1,282490.0,0,Bac,Marié(e),43,5,2,3,0,1,0,0,80
+3518,Petits budgets,4,39,35-44 ans,2,252710.0,1,Licence,Marié(e),50,4,1,2,1,1,0,0,45
+5823,Petits budgets,4,47,45-54 ans,3,323030.0,1,Doctorat,Célibataire,39,5,1,4,0,2,0,0,63
+3934,Réguliers,2,35,35-44 ans,2,612860.0,1,Licence,Marié(e),608,16,7,8,1,2,0,0,34
+6982,Réguliers,2,34,Moins de 35 ans,1,740680.0,0,Licence,Marié(e),1581,23,4,9,10,1,0,0,14
+6431,Familles,3,25,Moins de 35 ans,1,457590.0,2,Doctorat,Marié(e),68,5,2,3,0,2,0,0,13
+9733,Petits budgets,4,20,Moins de 35 ans,1,248820.0,1,Bac,En couple,80,4,1,2,1,1,1,1,52
+5602,Réguliers,2,53,45-54 ans,3,669730.0,0,Doctorat,En couple,1282,27,8,12,7,1,0,0,98
+7829,Petits budgets,4,53,45-54 ans,3,366400.0,1,Bac+2,Divorcé(e),65,5,2,2,1,1,0,0,99
+1324,Petits budgets,4,38,35-44 ans,2,388720.0,1,Licence,Marié(e),91,6,3,3,0,2,0,0,93
+326,Familles,3,28,Moins de 35 ans,1,511480.0,2,Licence,Marié(e),315,12,5,6,1,4,0,0,38
+7224,Familles,3,28,Moins de 35 ans,1,313530.0,2,Licence,Marié(e),31,4,1,2,1,2,0,0,24
+6999,Réguliers,2,42,35-44 ans,2,696610.0,0,Master,Marié(e),834,22,7,12,3,1,0,0,80
+9938,Premium,1,53,45-54 ans,3,800670.0,0,Licence,Marié(e),1600,16,4,6,6,1,1,1,82
+6422,Réguliers,2,52,45-54 ans,3,867180.0,0,Licence,Marié(e),1270,16,5,5,6,1,0,0,20
+3182,Familles,3,45,45-54 ans,3,468540.0,2,Doctorat,Célibataire,263,9,5,3,1,6,1,1,81
+7300,Réguliers,2,38,35-44 ans,2,691420.0,1,Licence,Divorcé(e),535,16,8,7,1,3,1,1,50
+10424,Réguliers,2,20,Moins de 35 ans,1,759220.0,0,Licence,Célibataire,1295,17,4,9,4,1,0,0,60
+8727,Réguliers,2,23,Moins de 35 ans,1,636930.0,1,Licence,Divorcé(e),1150,26,11,9,6,3,0,0,63
+1030,Familles,3,37,35-44 ans,2,406370.0,2,Doctorat,Célibataire,38,4,1,3,0,2,0,0,72
+624,Petits budgets,4,16,Moins de 35 ans,1,188900.0,0,Master,Célibataire,35,3,0,2,1,1,1,1,5
+5176,Petits budgets,4,21,Moins de 35 ans,1,296040.0,1,Licence,En couple,53,4,1,3,0,1,1,1,88
+5552,Familles,3,39,35-44 ans,2,487210.0,2,Master,Divorcé(e),293,11,4,5,2,6,0,0,50
+868,Petits budgets,4,16,Moins de 35 ans,1,447940.0,1,Licence,Marié(e),65,5,2,3,0,1,0,0,99
+380,Premium,1,22,Moins de 35 ans,1,644970.0,1,Licence,Divorcé(e),1804,24,11,9,4,5,1,1,17
+2677,Petits budgets,4,35,35-44 ans,2,460970.0,1,Licence,En couple,241,10,3,6,1,5,0,0,11
+6521,Réguliers,2,40,35-44 ans,2,779720.0,0,Licence,En couple,1101,19,4,9,6,1,0,0,18
+6927,Familles,3,39,35-44 ans,2,443770.0,2,Doctorat,Marié(e),264,11,5,5,1,8,0,0,70
+2877,Familles,3,24,Moins de 35 ans,1,460140.0,2,Master,En couple,541,16,7,8,1,10,0,0,21
+0,Réguliers,2,41,35-44 ans,2,709510.0,0,Licence,Marié(e),1198,16,3,9,4,1,0,0,66
+1584,Petits budgets,4,25,Moins de 35 ans,1,414430.0,1,Licence,Marié(e),482,14,8,5,1,6,0,0,79
+7264,Familles,3,27,Moins de 35 ans,1,521950.0,3,Bac+2,Célibataire,17,3,1,2,0,1,0,0,2
+6274,Premium,1,43,35-44 ans,2,837900.0,0,Master,Marié(e),1615,24,8,6,10,1,2,1,81
+1377,Petits budgets,4,38,35-44 ans,2,445510.0,1,Master,Veuf/Veuve,285,10,4,5,1,2,0,0,24
+454,Réguliers,2,49,45-54 ans,3,695080.0,1,Licence,En couple,1135,26,11,11,4,2,0,0,48
+1755,Petits budgets,4,39,35-44 ans,2,452040.0,1,Bac+2,En couple,114,6,1,4,1,1,0,0,93
+2075,Réguliers,2,36,35-44 ans,2,724600.0,0,Licence,Marié(e),1047,15,3,7,5,1,0,0,56
+4785,Réguliers,2,20,Moins de 35 ans,1,776220.0,2,Doctorat,En couple,714,20,6,11,3,2,0,0,3
+9076,Petits budgets,4,29,Moins de 35 ans,1,307320.0,1,Doctorat,Marié(e),185,9,4,4,1,4,0,0,44
+7079,Réguliers,2,26,Moins de 35 ans,1,638870.0,1,Licence,Divorcé(e),1245,27,9,12,6,5,0,0,38
+4653,Petits budgets,4,25,Moins de 35 ans,1,420110.0,1,Licence,En couple,189,8,3,4,1,4,0,0,46
+7375,Réguliers,2,60,55-64 ans,4,513690.0,1,Licence,En couple,576,14,8,4,2,2,0,0,84
+709,Réguliers,2,30,Moins de 35 ans,1,515370.0,1,Licence,Divorcé(e),1103,15,2,11,2,3,0,0,27
+460,Réguliers,2,52,45-54 ans,3,799300.0,0,Doctorat,Marié(e),1753,16,3,8,5,1,0,0,72
+3726,Petits budgets,4,38,35-44 ans,2,343200.0,1,Doctorat,En couple,17,3,1,2,0,1,0,0,66
+6798,Familles,3,46,45-54 ans,3,370700.0,2,Licence,Célibataire,433,14,5,8,1,9,0,1,30
+5341,Premium,1,33,Moins de 35 ans,1,819750.0,1,Bac+2,Divorcé(e),1588,13,6,4,3,1,1,1,2
+1606,Petits budgets,4,36,35-44 ans,2,385900.0,1,Licence,En couple,22,3,1,2,0,1,0,0,65
+9617,Petits budgets,4,33,Moins de 35 ans,1,150330.0,0,Licence,Célibataire,19,4,1,3,0,1,0,0,37
+3233,Réguliers,2,24,Moins de 35 ans,1,627450.0,1,Doctorat,Marié(e),1117,26,7,11,8,3,0,0,89
+89,Petits budgets,4,42,35-44 ans,2,222120.0,1,Bac+2,Marié(e),69,6,2,4,0,2,0,0,49
+2936,Petits budgets,4,26,Moins de 35 ans,1,236610.0,1,Master,En couple,23,4,1,3,0,1,0,0,46
+9449,Réguliers,2,17,Moins de 35 ans,1,797610.0,1,Doctorat,Célibataire,605,18,5,11,2,1,0,0,32
+7297,Petits budgets,4,38,35-44 ans,2,75000.0,1,Licence,Célibataire,57,7,3,3,1,4,0,0,54
+11004,Petits budgets,4,23,Moins de 35 ans,1,601820.0,1,Bac+2,Célibataire,22,3,1,2,0,1,0,0,23
+313,Premium,1,57,55-64 ans,4,734550.0,0,Licence,Veuf/Veuve,2088,21,6,10,5,1,1,1,98
+9940,Réguliers,2,58,55-64 ans,4,649610.0,1,Licence,En couple,1009,14,6,4,4,2,0,0,97
+10735,Petits budgets,4,54,45-54 ans,3,228040.0,1,Licence,Célibataire,26,4,2,2,0,1,0,0,75
+9529,Premium,1,29,Moins de 35 ans,1,736870.0,0,Licence,Marié(e),1627,21,3,9,9,1,1,1,8
+6439,Réguliers,2,16,Moins de 35 ans,1,610740.0,1,Licence,Marié(e),1102,24,11,8,5,7,0,0,37
+7411,Familles,3,56,55-64 ans,4,316860.0,2,Doctorat,Marié(e),17,4,1,3,0,2,0,0,31
+2176,Premium,1,31,Moins de 35 ans,1,801340.0,1,Licence,Marié(e),1690,14,5,6,3,2,3,1,40
+9265,Réguliers,2,59,55-64 ans,4,750270.0,1,Licence,Marié(e),1390,19,9,6,4,2,0,0,74
+8867,Réguliers,2,59,55-64 ans,4,675460.0,0,Doctorat,Marié(e),2126,19,4,5,10,1,0,0,90
+8932,Réguliers,2,49,45-54 ans,3,651760.0,1,Master,En couple,1531,21,9,6,6,4,0,0,57
+10236,Petits budgets,4,27,Moins de 35 ans,1,311600.0,1,Master,Célibataire,64,5,2,3,0,2,0,0,59
+6340,Petits budgets,4,29,Moins de 35 ans,1,299380.0,1,Licence,Célibataire,26,4,1,3,0,2,0,0,52
+2227,Petits budgets,4,27,Moins de 35 ans,1,264900.0,0,Bac+2,En couple,210,9,3,5,1,2,0,0,92
+10992,Réguliers,2,23,Moins de 35 ans,1,757020.0,2,Licence,En couple,1148,21,4,11,6,5,0,0,77
+5304,Petits budgets,4,35,35-44 ans,2,308990.0,1,Doctorat,Célibataire,33,4,1,3,0,2,0,0,35
+309,Réguliers,2,56,55-64 ans,4,633420.0,1,Doctorat,En couple,1101,16,8,5,3,3,1,1,48
+3406,Petits budgets,4,40,35-44 ans,2,459890.0,1,Licence,Célibataire,322,12,3,7,2,4,0,0,97
+2661,Familles,3,36,35-44 ans,2,187010.0,2,Licence,Célibataire,44,6,2,4,0,4,0,0,95
+3153,Familles,3,21,Moins de 35 ans,1,407370.0,3,Doctorat,Célibataire,17,3,1,2,0,1,0,0,24
+10264,Petits budgets,4,37,35-44 ans,2,152870.0,1,Licence,Divorcé(e),31,4,1,2,1,2,1,1,60
+1184,Réguliers,2,64,55-64 ans,4,696740.0,2,Doctorat,Divorcé(e),845,22,10,10,2,3,0,0,46
+4200,Petits budgets,4,22,Moins de 35 ans,1,441590.0,1,Master,Marié(e),275,11,4,6,1,4,0,0,85
+9396,Petits budgets,4,34,Moins de 35 ans,1,377170.0,1,Doctorat,Marié(e),25,3,1,2,0,1,0,0,31
+2387,Familles,3,51,45-54 ans,3,437760.0,2,Master,En couple,275,11,5,4,2,6,0,1,9
+6690,Familles,3,43,35-44 ans,2,381790.0,2,Master,Marié(e),90,7,3,3,1,4,0,0,30
+1225,Premium,1,40,35-44 ans,2,801240.0,0,Licence,Marié(e),1495,18,3,8,7,1,1,1,47
+9703,Familles,3,41,35-44 ans,2,380970.0,2,Doctorat,Marié(e),184,7,3,2,2,4,1,1,70
+291,Réguliers,2,29,Moins de 35 ans,1,729400.0,0,Licence,Marié(e),981,12,3,6,3,1,0,0,13
+4557,Petits budgets,4,27,Moins de 35 ans,1,220700.0,1,Licence,En couple,67,6,2,2,2,2,0,0,11
+2379,Réguliers,2,47,45-54 ans,3,692670.0,0,Licence,Célibataire,1635,12,3,5,4,2,0,1,31
+5726,Petits budgets,4,47,45-54 ans,3,317880.0,1,Master,Célibataire,60,7,3,4,0,3,0,0,15
+3066,Petits budgets,4,50,45-54 ans,3,619050.0,1,Doctorat,En couple,231,10,4,4,2,2,0,0,2
+6336,Familles,3,54,45-54 ans,3,293150.0,2,Licence,Marié(e),48,6,2,4,0,4,0,0,55
+10967,Familles,3,34,Moins de 35 ans,1,333780.0,2,Licence,Divorcé(e),99,6,2,4,0,3,0,0,38
+2304,Réguliers,2,33,Moins de 35 ans,1,663130.0,1,Doctorat,En couple,770,21,6,12,3,2,0,0,86
+3445,Réguliers,2,46,45-54 ans,3,607140.0,0,Licence,Célibataire,957,21,7,10,4,2,0,1,56
+7828,Réguliers,2,38,35-44 ans,2,778820.0,0,Master,En couple,818,11,3,5,3,1,0,0,29
+3762,Réguliers,2,41,35-44 ans,2,698670.0,0,Doctorat,Célibataire,925,16,3,8,5,1,1,1,30
+4391,Réguliers,2,46,45-54 ans,3,638410.0,1,Master,Divorcé(e),908,21,9,9,3,1,0,0,64
+4669,Petits budgets,4,52,45-54 ans,3,244800.0,1,Bac,Marié(e),102,7,3,4,0,3,0,0,46
+10144,Réguliers,2,28,Moins de 35 ans,1,513690.0,1,Licence,En couple,576,14,8,4,2,2,0,0,84
+8652,Petits budgets,4,29,Moins de 35 ans,1,377600.0,0,Licence,En couple,317,11,4,6,1,2,0,0,20
+1672,Réguliers,2,20,Moins de 35 ans,1,656400.0,1,Doctorat,En couple,461,14,5,8,1,1,0,0,74
+8962,Familles,3,36,35-44 ans,2,443190.0,2,Master,Marié(e),37,5,2,3,0,2,0,0,18
+9974,Petits budgets,4,18,Moins de 35 ans,1,306310.0,1,Licence,Marié(e),70,6,3,2,1,1,0,0,75
+10983,Réguliers,2,32,Moins de 35 ans,1,752780.0,0,Licence,En couple,930,22,6,13,3,1,0,0,17
+8148,Réguliers,2,35,35-44 ans,2,508980.0,2,Master,En couple,859,20,6,12,2,13,0,0,88
+10102,Réguliers,2,26,Moins de 35 ans,1,799460.0,0,Licence,Veuf/Veuve,1478,21,5,5,11,1,0,0,19
+4697,Petits budgets,4,36,35-44 ans,2,354160.0,0,Master,Divorcé(e),390,13,7,5,1,3,0,0,62
+9262,Petits budgets,4,17,Moins de 35 ans,1,324140.0,0,Bac+2,En couple,52,4,1,3,0,1,1,1,11
+7254,Petits budgets,4,18,Moins de 35 ans,1,383610.0,1,Licence,En couple,137,7,3,3,1,3,0,0,74
+4543,Premium,1,47,45-54 ans,3,824970.0,0,Licence,Marié(e),1919,18,2,9,7,1,1,1,32
+4927,Familles,3,29,Moins de 35 ans,1,166260.0,2,Licence,En couple,68,6,3,3,0,3,0,0,76
+10451,Familles,3,21,Moins de 35 ans,1,296720.0,2,Licence,En couple,25,3,0,3,0,1,0,0,6
+2926,Premium,1,34,Moins de 35 ans,1,559510.0,1,Master,En couple,1374,20,3,11,6,3,2,1,62
+2874,Petits budgets,4,44,35-44 ans,2,353880.0,1,Bac+2,Divorcé(e),32,4,1,3,0,1,0,0,20
+9738,Petits budgets,4,24,Moins de 35 ans,1,423860.0,1,Master,En couple,100,6,3,3,0,1,0,0,43
+7119,Réguliers,2,38,35-44 ans,2,686270.0,0,Licence,Célibataire,825,11,2,6,3,1,0,0,45
+3924,Réguliers,2,20,Moins de 35 ans,1,579120.0,1,Doctorat,Divorcé(e),916,23,8,12,3,5,1,1,34
+5827,Familles,3,19,Moins de 35 ans,1,352460.0,2,Licence,Divorcé(e),62,7,3,3,1,4,0,0,53
+5596,Réguliers,2,34,Moins de 35 ans,1,588210.0,1,Bac+2,En couple,728,20,9,9,2,1,0,0,44
+10812,Petits budgets,4,35,35-44 ans,2,463770.0,1,Doctorat,Marié(e),90,6,2,3,1,1,0,0,89
+1717,Petits budgets,4,38,35-44 ans,2,397470.0,1,Licence,Célibataire,273,10,5,4,1,3,0,0,43
+9491,Petits budgets,4,42,35-44 ans,2,239760.0,1,Licence,En couple,66,7,3,3,1,3,0,0,68
+9274,Premium,1,61,55-64 ans,4,809500.0,0,Master,Marié(e),1213,22,6,9,7,1,1,1,44
+6609,Petits budgets,4,34,Moins de 35 ans,1,270380.0,0,Licence,Veuf/Veuve,107,6,3,3,0,1,0,1,64
+6963,Premium,1,27,Moins de 35 ans,1,774570.0,0,Licence,Célibataire,1157,17,2,10,5,1,1,1,85
+4440,Réguliers,2,46,45-54 ans,3,641000.0,1,Master,Marié(e),546,17,8,6,3,1,1,1,93
+1379,Petits budgets,4,26,Moins de 35 ans,1,426700.0,0,Master,En couple,241,10,4,4,2,1,0,0,12
+10032,Petits budgets,4,31,Moins de 35 ans,1,125710.0,1,Licence,Divorcé(e),53,7,3,3,1,4,0,0,86
+2826,Familles,3,20,Moins de 35 ans,1,225740.0,3,Licence,Marié(e),37,5,2,3,0,2,0,0,28
+6320,Réguliers,2,59,55-64 ans,4,708930.0,0,Master,Célibataire,1508,22,6,10,6,1,0,0,42
+3050,Familles,3,48,45-54 ans,3,541980.0,2,Licence,Marié(e),235,10,3,6,1,6,0,0,13
+231,Familles,3,40,35-44 ans,2,288390.0,2,Master,En couple,32,5,2,3,0,2,0,0,86
+2392,Familles,3,30,Moins de 35 ans,1,403210.0,2,Licence,Marié(e),102,6,3,3,0,2,0,0,59
+9478,Réguliers,2,23,Moins de 35 ans,1,665030.0,1,Licence,Célibataire,401,13,4,6,3,2,0,0,30
+113,Familles,3,22,Moins de 35 ans,1,308330.0,2,Licence,Marié(e),28,4,1,3,0,2,0,0,33
+1802,Réguliers,2,35,35-44 ans,2,647950.0,1,Licence,Marié(e),680,18,3,12,3,3,0,0,23
+520,Petits budgets,4,41,35-44 ans,2,344210.0,1,Licence,Marié(e),30,3,1,2,0,1,0,0,81
+8275,Familles,3,39,35-44 ans,2,470250.0,2,Doctorat,Divorcé(e),20,3,1,2,0,1,0,0,6
+9750,Réguliers,2,26,Moins de 35 ans,1,643250.0,1,Doctorat,Divorcé(e),1307,18,10,5,3,5,0,0,41
+2607,Réguliers,2,58,55-64 ans,4,404640.0,1,Licence,Célibataire,630,18,8,8,2,6,0,0,78
+7214,Réguliers,2,43,35-44 ans,2,621870.0,0,Licence,Marié(e),1283,17,4,5,8,1,0,0,49
+5835,Petits budgets,4,35,35-44 ans,2,148490.0,1,Doctorat,Divorcé(e),65,6,2,4,0,3,0,0,39
+3896,Petits budgets,4,37,35-44 ans,2,272550.0,1,Licence,Marié(e),37,4,1,3,0,1,0,0,3
+10350,Familles,3,30,Moins de 35 ans,1,544320.0,3,Doctorat,Marié(e),38,4,1,3,0,1,0,0,37
+7786,Petits budgets,4,25,Moins de 35 ans,1,299990.0,1,Doctorat,Célibataire,160,8,3,4,1,4,0,0,22
+2861,Petits budgets,4,28,Moins de 35 ans,1,240720.0,1,Licence,Célibataire,23,3,1,2,0,1,0,0,79
+663,Petits budgets,4,44,35-44 ans,2,339960.0,0,Doctorat,Célibataire,71,5,1,3,1,1,0,0,46
+10675,Réguliers,2,16,Moins de 35 ans,1,663340.0,1,Doctorat,Marié(e),1161,17,9,5,3,2,0,1,82
+2521,Petits budgets,4,21,Moins de 35 ans,1,351780.0,1,Master,Marié(e),59,4,1,2,1,1,1,1,10
+9592,Petits budgets,4,18,Moins de 35 ans,1,220100.0,1,Licence,En couple,33,5,2,3,0,2,0,0,51
+10151,Réguliers,2,18,Moins de 35 ans,1,622040.0,2,Licence,Divorcé(e),946,21,4,12,5,1,0,0,38
+7381,Premium,1,49,45-54 ans,3,756930.0,0,Licence,Divorcé(e),1442,21,11,6,4,1,3,1,10
+4099,Petits budgets,4,41,35-44 ans,2,306750.0,1,Licence,Marié(e),62,4,1,3,0,1,0,0,14
+9560,Premium,1,32,Moins de 35 ans,1,830030.0,0,Licence,En couple,1674,21,7,8,6,1,1,1,18
+1150,Premium,1,21,Moins de 35 ans,1,835320.0,0,Doctorat,En couple,1853,14,4,4,6,1,1,1,36
+10172,Réguliers,2,33,Moins de 35 ans,1,686550.0,0,Licence,Célibataire,1538,20,4,11,5,1,0,0,95
+11191,Petits budgets,4,32,Moins de 35 ans,1,414110.0,0,Licence,Divorcé(e),139,7,2,4,1,1,0,0,11
+9707,Premium,1,23,Moins de 35 ans,1,552120.0,1,Doctorat,Marié(e),1182,17,4,11,2,3,2,1,65
+6245,Réguliers,2,31,Moins de 35 ans,1,592920.0,1,Doctorat,En couple,507,16,3,8,5,2,0,0,71
+8234,Petits budgets,4,30,Moins de 35 ans,1,271900.0,1,Bac,En couple,18,3,1,2,0,1,1,1,13
+1411,Réguliers,2,37,35-44 ans,2,826230.0,0,Licence,Divorcé(e),940,15,2,4,9,1,0,0,58
+8553,Familles,3,38,35-44 ans,2,443000.0,2,Licence,Marié(e),42,4,1,3,0,2,0,0,65
+1826,Réguliers,2,18,Moins de 35 ans,1,848350.0,0,Licence,Divorcé(e),1190,14,4,6,4,1,0,1,0
+8842,Familles,3,29,Moins de 35 ans,1,303720.0,2,Licence,Veuf/Veuve,44,5,2,3,0,3,0,0,33
+11030,Petits budgets,4,38,35-44 ans,2,331810.0,1,Master,Marié(e),16,3,1,2,0,1,1,1,90
+2579,Réguliers,2,33,Moins de 35 ans,1,711130.0,1,Licence,Marié(e),835,22,6,9,7,4,0,0,95
+175,Premium,1,49,45-54 ans,3,719520.0,1,Licence,Marié(e),1443,20,8,8,4,2,2,1,93
+9185,Réguliers,2,39,35-44 ans,2,697590.0,0,Doctorat,Célibataire,1029,15,4,5,6,3,0,1,38
+11056,Réguliers,2,23,Moins de 35 ans,1,720990.0,0,Licence,Marié(e),1188,17,3,10,4,1,0,0,18
+9365,Réguliers,2,20,Moins de 35 ans,1,600000.0,1,Doctorat,Célibataire,1277,19,11,5,3,5,0,0,57
+6201,Familles,3,38,35-44 ans,2,386430.0,2,Licence,Célibataire,49,5,2,3,0,2,0,0,45
+2061,Petits budgets,4,17,Moins de 35 ans,1,507370.0,1,Licence,Marié(e),99,6,2,4,0,1,1,1,61
+6184,Réguliers,2,36,35-44 ans,2,684620.0,0,Doctorat,Marié(e),1670,14,3,8,3,1,0,0,6
+6142,Réguliers,2,57,55-64 ans,4,650730.0,0,Master,Marié(e),900,13,5,5,3,1,0,0,65
+4107,Familles,3,36,35-44 ans,2,466810.0,2,Doctorat,En couple,425,14,4,4,6,2,0,0,52
+7274,Premium,1,29,Moins de 35 ans,1,786180.0,0,Licence,Marié(e),2153,21,4,10,7,1,1,1,87
+9336,Réguliers,2,38,35-44 ans,2,621870.0,1,Doctorat,Veuf/Veuve,636,18,6,10,2,3,0,0,38
+2958,Familles,3,32,Moins de 35 ans,1,284420.0,2,Licence,Marié(e),57,7,2,4,1,3,0,0,53
+933,Petits budgets,4,35,35-44 ans,2,377170.0,1,Doctorat,Marié(e),25,3,1,2,0,1,0,0,31
+5837,Familles,3,57,55-64 ans,4,514790.0,2,Licence,Marié(e),494,15,6,6,3,7,0,0,67
+10704,Réguliers,2,29,Moins de 35 ans,1,548030.0,1,Licence,Célibataire,693,17,6,9,2,2,0,0,65
+5125,Réguliers,2,59,55-64 ans,4,795300.0,0,Licence,Marié(e),1348,25,4,11,10,1,0,0,64
+4432,Petits budgets,4,53,45-54 ans,3,316150.0,1,Licence,Divorcé(e),51,5,2,3,0,2,0,0,82
+5955,Réguliers,2,24,Moins de 35 ans,1,720250.0,0,Licence,En couple,1932,15,4,8,3,1,0,0,27
+2928,Réguliers,2,20,Moins de 35 ans,1,526140.0,1,Doctorat,Célibataire,990,14,2,8,4,2,0,0,63
+5680,Petits budgets,4,21,Moins de 35 ans,1,356840.0,1,Bac+2,Marié(e),30,4,1,3,0,1,0,0,66
+10313,Familles,3,17,Moins de 35 ans,1,481780.0,2,Licence,Marié(e),254,10,5,4,1,6,0,0,69
+2557,Petits budgets,4,20,Moins de 35 ans,1,295480.0,1,Master,Célibataire,29,4,1,2,1,1,1,1,52
+1245,Réguliers,2,40,35-44 ans,2,638100.0,1,Licence,Célibataire,1371,19,4,12,3,4,1,1,45
+1519,Familles,3,20,Moins de 35 ans,1,385780.0,2,Doctorat,Célibataire,73,6,3,3,0,3,0,1,2
+10703,Familles,3,27,Moins de 35 ans,1,460980.0,2,Master,Célibataire,120,7,3,2,2,4,0,0,86
+1726,Petits budgets,4,48,45-54 ans,3,225850.0,0,Licence,Célibataire,81,4,1,2,1,1,1,1,23
+4459,Petits budgets,4,17,Moins de 35 ans,1,302790.0,1,Licence,Célibataire,37,4,1,3,0,1,0,0,13
+1729,Réguliers,2,47,45-54 ans,3,664260.0,1,Doctorat,En couple,1377,18,3,10,5,2,0,0,14
+1517,Petits budgets,4,26,Moins de 35 ans,1,308220.0,1,Licence,Célibataire,51,4,1,3,0,1,0,0,92
+2098,Familles,3,21,Moins de 35 ans,1,335810.0,2,Doctorat,Marié(e),17,3,1,2,0,1,0,0,38
+9543,Petits budgets,4,40,35-44 ans,2,199860.0,1,Licence,Marié(e),22,3,0,3,0,1,0,0,74
+6878,Petits budgets,4,38,35-44 ans,2,274210.0,0,Licence,Veuf/Veuve,324,11,4,6,1,3,0,0,14
+3310,Familles,3,51,45-54 ans,3,356880.0,3,Bac+2,Marié(e),211,9,4,4,1,7,0,0,94
+2724,Petits budgets,4,43,35-44 ans,2,361430.0,1,Master,Célibataire,19,3,0,2,1,1,0,0,33
+948,Petits budgets,4,46,45-54 ans,3,102450.0,1,Licence,Célibataire,41,5,1,2,2,3,0,0,32
+6720,Petits budgets,4,26,Moins de 35 ans,1,437950.0,1,Master,En couple,492,14,7,4,3,3,1,1,11
+6202,Réguliers,2,23,Moins de 35 ans,1,633810.0,1,Licence,En couple,1005,22,4,13,5,4,0,0,78
+2066,Petits budgets,4,43,35-44 ans,2,388230.0,1,Licence,En couple,114,6,2,3,1,1,0,0,56
+9799,Réguliers,2,46,45-54 ans,3,836640.0,2,Doctorat,Divorcé(e),1173,16,2,12,2,3,0,0,57
+8318,Premium,1,64,55-64 ans,4,903000.0,0,Licence,En couple,1738,19,5,8,6,0,1,1,7
+5642,Petits budgets,4,30,Moins de 35 ans,1,624990.0,1,Master,En couple,222,10,3,6,1,2,0,0,0
+2669,Réguliers,2,29,Moins de 35 ans,1,742930.0,0,Licence,Célibataire,1127,15,5,6,4,1,0,0,66
+455,Petits budgets,4,45,45-54 ans,3,510120.0,0,Doctorat,Marié(e),209,9,4,4,1,1,0,0,86
+7683,Réguliers,2,28,Moins de 35 ans,1,707770.0,1,Master,Marié(e),787,20,5,12,3,3,0,0,80
+3428,Réguliers,2,56,55-64 ans,4,686820.0,0,Doctorat,En couple,1598,23,4,10,9,1,0,0,56
+7414,Familles,3,49,45-54 ans,3,438240.0,2,Licence,Marié(e),186,8,3,4,1,4,0,0,18
+6354,Petits budgets,4,31,Moins de 35 ans,1,153450.0,1,Licence,En couple,47,4,1,2,1,2,0,1,51
+798,Petits budgets,4,43,35-44 ans,2,234420.0,1,Licence,Célibataire,27,4,1,3,0,1,0,0,71
+8213,Petits budgets,4,44,35-44 ans,2,145150.0,1,Bac+2,En couple,96,7,2,3,2,4,0,1,71
+2488,Familles,3,21,Moins de 35 ans,1,313950.0,2,Bac+2,Divorcé(e),64,6,2,3,1,4,0,0,80
+9999,Réguliers,2,53,45-54 ans,3,752760.0,0,Licence,En couple,1040,22,9,9,4,1,0,0,2
+7617,Familles,3,33,Moins de 35 ans,1,423730.0,2,Licence,Célibataire,163,8,2,5,1,5,0,0,83
+615,Petits budgets,4,47,45-54 ans,3,305070.0,0,Licence,En couple,343,10,5,4,1,1,0,0,29
+2552,Familles,3,27,Moins de 35 ans,1,555210.0,3,Doctorat,Célibataire,446,15,6,6,3,9,1,1,11
+194,Familles,3,53,45-54 ans,3,480060.0,2,Licence,Marié(e),41,4,1,3,0,1,0,0,55
+3645,Petits budgets,4,29,Moins de 35 ans,1,272130.0,1,Doctorat,Célibataire,70,6,2,4,0,3,0,1,19
+8890,Familles,3,16,Moins de 35 ans,1,658080.0,2,Doctorat,Divorcé(e),272,11,5,5,1,3,0,0,1
+5049,Petits budgets,4,53,45-54 ans,3,303510.0,1,Doctorat,En couple,46,5,3,2,0,1,0,0,19
+9973,Familles,3,20,Moins de 35 ans,1,504370.0,2,Licence,Marié(e),490,16,7,8,1,3,0,0,28
+7301,Petits budgets,4,27,Moins de 35 ans,1,236160.0,1,Bac+2,Célibataire,79,6,3,3,0,2,0,1,76
+10882,Réguliers,2,58,55-64 ans,4,538580.0,1,Licence,Marié(e),915,13,4,6,3,4,0,0,50
+7030,Premium,1,58,55-64 ans,4,664650.0,1,Doctorat,Marié(e),1485,32,11,12,9,3,1,1,1
+7422,Petits budgets,4,36,35-44 ans,2,469230.0,1,Licence,Célibataire,369,13,5,7,1,3,0,0,90
+3523,Réguliers,2,38,35-44 ans,2,750720.0,1,Licence,En couple,1073,17,5,8,4,2,0,0,83
+7106,Réguliers,2,31,Moins de 35 ans,1,758650.0,0,Doctorat,Marié(e),1242,18,3,10,5,1,0,0,73
+6504,Petits budgets,4,27,Moins de 35 ans,1,197890.0,1,Bac+2,En couple,78,6,2,3,1,3,1,1,24
+5067,Premium,1,28,Moins de 35 ans,1,801340.0,0,Licence,En couple,1378,20,2,11,7,1,4,1,11
+4216,Premium,1,39,35-44 ans,2,910650.0,0,Licence,Célibataire,1474,25,7,9,9,1,2,1,33
+8581,Réguliers,2,43,35-44 ans,2,495050.0,2,Master,Marié(e),751,20,10,8,2,9,0,0,4
+5929,Petits budgets,4,46,45-54 ans,3,374010.0,1,Doctorat,Marié(e),48,5,2,3,0,2,0,0,14
+3129,Petits budgets,4,45,45-54 ans,3,300960.0,1,Licence,Marié(e),45,5,2,3,0,1,0,0,30
+6528,Petits budgets,4,20,Moins de 35 ans,1,184920.0,1,Master,En couple,10,3,1,2,0,1,0,0,75
+1361,Premium,1,33,Moins de 35 ans,1,825840.0,0,Master,Marié(e),1435,15,3,8,4,1,2,1,26
+6932,Premium,1,19,Moins de 35 ans,1,930270.0,0,Doctorat,Marié(e),2119,22,7,5,10,0,1,1,77
+7284,Familles,3,35,35-44 ans,2,486860.0,3,Licence,Marié(e),20,3,1,2,0,1,0,0,8
+1340,Premium,1,31,Moins de 35 ans,1,929100.0,0,Licence,Marié(e),1795,26,6,13,7,1,3,1,42
+8746,Premium,1,52,45-54 ans,3,754330.0,1,Licence,Marié(e),1188,17,2,10,5,2,2,1,28
+5987,Petits budgets,4,28,Moins de 35 ans,1,104040.0,1,Bac+2,En couple,43,5,1,4,0,2,0,0,52
+3767,Réguliers,2,21,Moins de 35 ans,1,613140.0,1,Licence,Marié(e),1008,22,5,12,5,2,0,0,1
+3725,Premium,1,22,Moins de 35 ans,1,848650.0,0,Doctorat,Célibataire,1688,15,2,9,4,1,4,1,1
+4324,Réguliers,2,44,35-44 ans,2,423870.0,1,Licence,Marié(e),684,16,8,7,1,5,0,0,42
+238,Réguliers,2,37,35-44 ans,2,673090.0,2,Bac+2,En couple,1082,24,9,9,6,15,0,0,76
+6694,Réguliers,2,21,Moins de 35 ans,1,752360.0,1,Licence,Marié(e),1068,24,8,13,3,1,0,0,27
+498,Petits budgets,4,20,Moins de 35 ans,1,300150.0,1,Licence,Célibataire,57,5,1,4,0,2,0,0,28
+9347,Petits budgets,4,41,35-44 ans,2,509430.0,1,Master,En couple,46,4,1,3,0,1,0,0,49
+9699,Réguliers,2,20,Moins de 35 ans,1,672720.0,1,Licence,Divorcé(e),733,20,6,12,2,3,0,0,12
+10664,Réguliers,2,47,45-54 ans,3,515290.0,1,Master,Veuf/Veuve,467,15,9,5,1,2,0,0,14
+5455,Petits budgets,4,41,35-44 ans,2,320110.0,1,Doctorat,Marié(e),122,7,2,4,1,3,0,0,89
+456,Petits budgets,4,20,Moins de 35 ans,1,75000.0,1,Bac+2,Marié(e),36,5,2,3,0,2,0,0,96
+5012,Petits budgets,4,20,Moins de 35 ans,1,286910.0,1,Licence,Marié(e),34,4,1,3,0,1,0,0,56
+7495,Petits budgets,4,63,55-64 ans,4,562230.0,1,Doctorat,Marié(e),156,8,2,5,1,2,0,0,72
+5029,Petits budgets,4,29,Moins de 35 ans,1,181000.0,0,Licence,Marié(e),14,3,0,3,0,1,0,0,14
+10642,Petits budgets,4,29,Moins de 35 ans,1,302790.0,1,Licence,Célibataire,37,4,1,3,0,1,0,0,13
+2106,Petits budgets,4,47,45-54 ans,3,201300.0,0,Bac+2,Marié(e),34,4,1,3,0,1,0,0,99
+10364,Petits budgets,4,57,55-64 ans,4,232950.0,0,Licence,Divorcé(e),20,3,1,2,0,1,0,0,72
+5954,Petits budgets,4,63,55-64 ans,4,426180.0,1,Master,Divorcé(e),192,9,5,4,0,2,0,0,92
+1137,Premium,1,44,35-44 ans,2,812460.0,0,Licence,Célibataire,1379,16,4,7,5,1,2,1,87
+2541,Petits budgets,4,29,Moins de 35 ans,1,240270.0,1,Licence,Marié(e),48,5,2,3,0,2,0,0,7
+1142,Réguliers,2,20,Moins de 35 ans,1,557070.0,1,Doctorat,Marié(e),428,14,3,9,2,2,0,0,91
+2276,Réguliers,2,45,45-54 ans,3,579590.0,1,Licence,Célibataire,868,22,4,11,7,5,0,0,71
+2807,Réguliers,2,35,35-44 ans,2,567960.0,1,Licence,Marié(e),1001,24,8,7,9,3,0,0,24
+6471,Petits budgets,4,31,Moins de 35 ans,1,362300.0,1,Master,Célibataire,59,6,2,4,0,1,0,0,17
+6131,Familles,3,54,45-54 ans,3,708290.0,2,Bac+2,Marié(e),431,14,4,8,2,2,0,0,87
+6233,Réguliers,2,21,Moins de 35 ans,1,659910.0,1,Licence,Marié(e),971,24,9,10,5,3,0,0,21
+4148,Familles,3,33,Moins de 35 ans,1,389880.0,3,Licence,Marié(e),348,12,5,6,1,7,0,0,90
+4947,Premium,1,16,Moins de 35 ans,1,895720.0,0,Bac+2,Célibataire,2059,23,7,9,7,1,2,1,44
+3225,Petits budgets,4,32,Moins de 35 ans,1,422070.0,1,Master,Marié(e),265,10,4,5,1,4,1,1,71
+7540,Petits budgets,4,19,Moins de 35 ans,1,503000.0,1,Licence,Marié(e),270,11,2,8,1,2,0,0,52
+10648,Réguliers,2,21,Moins de 35 ans,1,666640.0,0,Bac+2,En couple,1289,18,5,6,7,1,0,0,78
+1992,Réguliers,2,21,Moins de 35 ans,1,605970.0,1,Licence,Marié(e),893,12,2,8,2,4,1,1,2
+7851,Réguliers,2,38,35-44 ans,2,701650.0,0,Licence,Veuf/Veuve,926,21,3,11,7,1,0,0,60
+8594,Petits budgets,4,43,35-44 ans,2,505200.0,1,Doctorat,Veuf/Veuve,135,7,3,3,1,2,0,0,25
+7059,Premium,1,36,35-44 ans,2,801240.0,0,Licence,Marié(e),1495,18,3,8,7,1,1,1,47
+2815,Petits budgets,4,59,55-64 ans,4,331830.0,1,Licence,Marié(e),120,7,4,3,0,2,0,0,46
+2416,Réguliers,2,29,Moins de 35 ans,1,665820.0,0,Doctorat,Célibataire,1288,19,2,9,8,1,0,0,83
+7999,Premium,1,26,Moins de 35 ans,1,752610.0,0,Doctorat,En couple,1743,16,5,5,6,1,2,1,17
+9213,Petits budgets,4,50,45-54 ans,3,318800.0,1,Licence,Veuf/Veuve,15,3,1,2,0,1,0,0,13
+9697,Familles,3,24,Moins de 35 ans,1,537900.0,2,Licence,Marié(e),542,17,7,8,2,3,0,0,86
+3916,Réguliers,2,59,55-64 ans,4,492690.0,1,Doctorat,En couple,890,22,7,12,3,3,0,0,92
+2021,Réguliers,2,16,Moins de 35 ans,1,614560.0,1,Licence,Marié(e),1388,29,6,13,10,4,0,0,47
+1581,Petits budgets,4,60,55-64 ans,4,374060.0,1,Licence,Marié(e),17,3,1,2,0,1,0,1,18
+564,Réguliers,2,18,Moins de 35 ans,1,569370.0,1,Doctorat,En couple,906,23,8,9,6,7,1,1,81
+6619,Familles,3,52,45-54 ans,3,384150.0,2,Licence,Marié(e),44,4,1,3,0,2,0,0,91
+9081,Petits budgets,4,34,Moins de 35 ans,1,205180.0,1,Licence,Célibataire,25,4,1,2,1,1,0,0,58
+178,Réguliers,2,64,55-64 ans,4,625030.0,1,Licence,Marié(e),973,22,8,11,3,4,0,0,40
+916,Familles,3,20,Moins de 35 ans,1,416440.0,2,Doctorat,Célibataire,31,4,1,3,0,2,0,0,67
+5512,Réguliers,2,35,35-44 ans,2,558420.0,1,Master,Marié(e),518,16,7,8,1,1,0,0,19
+8970,Réguliers,2,60,55-64 ans,4,620100.0,1,Doctorat,Marié(e),530,15,6,7,2,4,0,0,93
+10581,Petits budgets,4,34,Moins de 35 ans,1,411240.0,1,Licence,Marié(e),506,14,7,4,3,7,0,0,41
+5300,Petits budgets,4,38,35-44 ans,2,389610.0,1,Master,Marié(e),70,5,2,2,1,1,0,0,60
+5154,Petits budgets,4,40,35-44 ans,2,377600.0,1,Master,Divorcé(e),54,5,2,3,0,1,0,0,54
+8346,Petits budgets,4,32,Moins de 35 ans,1,322330.0,1,Licence,Célibataire,296,10,6,2,2,2,1,1,26
+1676,Petits budgets,4,38,35-44 ans,2,430570.0,1,Licence,Marié(e),266,11,4,5,2,4,0,0,30
+9286,Réguliers,2,36,35-44 ans,2,831510.0,0,Master,En couple,747,18,5,4,9,1,0,0,93
+2426,Réguliers,2,53,45-54 ans,3,788250.0,0,Doctorat,Divorcé(e),895,28,5,13,10,1,0,1,35
+5172,Réguliers,2,18,Moins de 35 ans,1,651040.0,1,Master,En couple,1053,15,3,7,5,2,0,0,4
+5562,Réguliers,2,26,Moins de 35 ans,1,600930.0,1,Licence,Marié(e),735,19,7,10,2,2,0,0,92
+3436,Petits budgets,4,58,55-64 ans,4,140450.0,1,Licence,Marié(e),20,4,1,3,0,1,0,0,24
+3921,Petits budgets,4,52,45-54 ans,3,284570.0,0,Bac+2,Veuf/Veuve,205,9,4,4,1,1,0,0,96
+3403,Réguliers,2,32,Moins de 35 ans,1,789520.0,1,Doctorat,En couple,2092,19,2,12,5,2,0,0,11
+22,Petits budgets,4,37,35-44 ans,2,463100.0,1,Licence,Divorcé(e),309,12,6,5,1,2,0,0,99
+10965,Premium,1,26,Moins de 35 ans,1,760050.0,0,Licence,En couple,1722,21,3,13,5,1,1,1,72
+9426,Réguliers,2,23,Moins de 35 ans,1,583080.0,1,Master,Célibataire,900,11,2,3,6,4,0,0,77
+6605,Réguliers,2,32,Moins de 35 ans,1,556140.0,0,Doctorat,Divorcé(e),682,19,9,6,4,1,1,1,85
+3136,Réguliers,2,28,Moins de 35 ans,1,594320.0,1,Master,Divorcé(e),663,19,5,11,3,3,0,0,88
+8737,Petits budgets,4,36,35-44 ans,2,555630.0,1,Licence,Divorcé(e),43,5,2,3,0,1,0,0,22
+11088,Réguliers,2,20,Moins de 35 ans,1,786420.0,1,Doctorat,En couple,1816,17,4,4,9,1,0,0,83
+716,Réguliers,2,61,55-64 ans,4,679110.0,1,Doctorat,En couple,976,24,6,11,7,3,0,0,63
+466,Réguliers,2,63,55-64 ans,4,652750.0,0,Licence,Marié(e),746,20,4,13,3,1,0,0,9
+9135,Familles,3,40,35-44 ans,2,272030.0,2,Licence,En couple,64,4,1,2,1,2,0,0,92
+10623,Petits budgets,4,35,35-44 ans,2,483300.0,1,Master,En couple,32,4,1,3,0,1,0,0,2
+8151,Petits budgets,4,27,Moins de 35 ans,1,242790.0,0,Bac,Marié(e),263,8,4,3,1,1,0,0,6
+5140,Réguliers,2,47,45-54 ans,3,643550.0,1,Doctorat,Marié(e),1445,19,4,12,3,2,0,0,66
+10160,Petits budgets,4,40,35-44 ans,2,509430.0,1,Master,En couple,46,4,1,3,0,1,0,0,49
+4945,Réguliers,2,23,Moins de 35 ans,1,536530.0,0,Licence,Veuf/Veuve,1210,26,10,12,4,2,0,0,29
+10584,Réguliers,2,54,45-54 ans,3,656650.0,1,Licence,Marié(e),945,23,5,8,10,1,0,0,77
+6071,Réguliers,2,47,45-54 ans,3,812170.0,0,Licence,Célibataire,1157,21,3,11,7,1,0,0,77
+3386,Petits budgets,4,58,55-64 ans,4,349350.0,0,Licence,Marié(e),137,7,2,4,1,1,0,0,71
+8939,Réguliers,2,42,35-44 ans,2,612500.0,1,Licence,Divorcé(e),730,19,5,12,2,6,0,0,49
+9925,Petits budgets,4,37,35-44 ans,2,396650.0,1,Doctorat,En couple,216,9,4,3,2,3,1,1,97
+4320,Réguliers,2,30,Moins de 35 ans,1,601520.0,1,Licence,Célibataire,943,22,6,12,4,1,0,0,6
+5389,Familles,3,56,55-64 ans,4,489200.0,2,Licence,Marié(e),347,13,6,5,2,3,1,1,93
+6036,Premium,1,50,45-54 ans,3,891200.0,0,Master,En couple,1924,18,5,7,6,1,1,1,78
+182,Petits budgets,4,18,Moins de 35 ans,1,441240.0,1,Doctorat,En couple,397,13,6,5,2,4,0,0,62
+203,Réguliers,2,17,Moins de 35 ans,1,811690.0,0,Master,Célibataire,2089,21,5,9,7,1,0,0,47
+11025,Familles,3,29,Moins de 35 ans,1,364430.0,2,Licence,Marié(e),138,7,3,3,1,4,0,0,9
+10203,Petits budgets,4,47,45-54 ans,3,260950.0,1,Licence,Célibataire,42,4,1,3,0,1,0,0,77
+4607,Réguliers,2,63,55-64 ans,4,713670.0,0,Licence,En couple,777,16,4,7,5,1,0,0,24
+3711,Premium,1,22,Moins de 35 ans,1,801840.0,0,Master,Marié(e),1902,19,6,10,3,1,2,1,19
+3696,Familles,3,37,35-44 ans,2,306300.0,2,Licence,Divorcé(e),52,5,2,3,0,2,0,0,67
+2532,Premium,1,29,Moins de 35 ans,1,734540.0,0,Master,Célibataire,1651,12,2,6,4,1,1,1,95
+9214,Petits budgets,4,60,55-64 ans,4,426910.0,0,Licence,Marié(e),358,12,5,6,1,1,0,0,48
+4943,Premium,1,48,45-54 ans,3,705030.0,0,Licence,Marié(e),1727,15,2,9,4,1,2,1,73
+35,Petits budgets,4,48,45-54 ans,3,255450.0,1,Licence,Marié(e),210,7,2,3,2,3,0,1,35
+2258,Petits budgets,4,32,Moins de 35 ans,1,328800.0,1,Licence,Marié(e),42,4,1,3,0,1,0,0,76
+4322,Réguliers,2,30,Moins de 35 ans,1,778630.0,0,Doctorat,En couple,1291,19,4,10,5,1,0,0,20
+713,Réguliers,2,26,Moins de 35 ans,1,503530.0,0,Master,Marié(e),442,14,4,6,4,1,0,0,72
+4702,Réguliers,2,19,Moins de 35 ans,1,618390.0,0,Licence,Célibataire,1895,16,4,4,8,1,0,0,20
+3281,Familles,3,50,45-54 ans,3,491540.0,2,Doctorat,Marié(e),411,13,4,8,1,6,0,0,69
+702,Réguliers,2,47,45-54 ans,3,476820.0,1,Bac+2,Veuf/Veuve,521,15,4,8,3,4,0,0,80
+2004,Réguliers,2,65,65 ans et plus,5,726790.0,1,Licence,Célibataire,1168,16,4,5,7,1,0,0,65
+4769,Familles,3,65,65 ans et plus,5,579540.0,2,Master,En couple,493,16,8,6,2,7,1,1,52
+4437,Familles,3,35,35-44 ans,2,653160.0,2,Licence,Marié(e),260,10,3,5,2,2,0,0,65
+8724,Petits budgets,4,44,35-44 ans,2,285670.0,1,Licence,Célibataire,46,5,2,3,0,2,0,0,57
+10741,Petits budgets,4,57,55-64 ans,4,473520.0,1,Master,En couple,319,12,6,5,1,4,0,0,70
+1991,Petits budgets,4,49,45-54 ans,3,449310.0,1,Licence,En couple,96,6,2,3,1,1,0,0,0
+6931,Premium,1,25,Moins de 35 ans,1,769820.0,0,Licence,Divorcé(e),1062,15,8,4,3,1,1,1,19
+11096,Petits budgets,4,32,Moins de 35 ans,1,572470.0,1,Bac+2,En couple,232,10,2,7,1,2,0,0,50
+304,Petits budgets,4,22,Moins de 35 ans,1,229440.0,1,Master,Célibataire,76,6,3,3,0,3,0,0,67
+3665,Petits budgets,4,58,55-64 ans,4,253150.0,1,Bac+2,En couple,54,6,3,3,0,3,0,0,46
+10591,Petits budgets,4,37,35-44 ans,2,436380.0,1,Licence,Veuf/Veuve,201,9,4,4,1,2,0,0,37
+5036,Petits budgets,4,25,Moins de 35 ans,1,427100.0,1,Doctorat,Célibataire,406,12,4,3,5,2,0,0,38
+5547,Premium,1,39,35-44 ans,2,841690.0,0,Doctorat,Marié(e),1919,19,7,6,6,1,2,1,9
+7822,Réguliers,2,37,35-44 ans,2,540580.0,1,Licence,En couple,662,18,4,8,6,2,0,0,56
+8541,Petits budgets,4,28,Moins de 35 ans,1,246830.0,1,Bac+2,Marié(e),41,6,2,4,0,2,0,0,98
+10955,Réguliers,2,21,Moins de 35 ans,1,856200.0,0,Licence,Veuf/Veuve,1600,13,3,4,6,1,0,1,68
+4368,Petits budgets,4,39,35-44 ans,2,478500.0,1,Licence,Marié(e),134,7,3,4,0,1,0,0,72
+9671,Familles,3,34,Moins de 35 ans,1,195140.0,2,Licence,Marié(e),69,6,3,2,1,4,1,1,47
+2256,Familles,3,45,45-54 ans,3,271590.0,2,Master,Marié(e),21,4,1,3,0,2,0,0,33
+4279,Familles,3,34,Moins de 35 ans,1,395480.0,2,Bac+2,Célibataire,54,5,1,3,1,2,0,0,87
+5371,Petits budgets,4,49,45-54 ans,3,214740.0,1,Licence,Célibataire,91,6,3,2,1,2,1,1,0
+9240,Réguliers,2,35,35-44 ans,2,605040.0,1,Doctorat,Célibataire,526,16,6,8,2,2,0,0,73
+9460,Petits budgets,4,35,35-44 ans,2,224190.0,0,Licence,Marié(e),162,7,3,2,2,1,0,0,74
+9504,Réguliers,2,51,45-54 ans,3,816980.0,0,Master,Marié(e),1008,24,3,13,8,1,0,1,4
+8692,Familles,3,30,Moins de 35 ans,1,434620.0,2,Licence,En couple,240,10,4,5,1,6,0,0,50
+448,Réguliers,2,22,Moins de 35 ans,1,548800.0,1,Doctorat,Célibataire,795,19,6,11,2,2,0,0,57
+8314,Premium,1,17,Moins de 35 ans,1,799080.0,0,Licence,Marié(e),1772,18,5,7,6,1,1,1,30
+8420,Petits budgets,4,44,35-44 ans,2,153150.0,0,Bac+2,Marié(e),64,6,2,4,0,2,0,0,27
+3174,Premium,1,37,35-44 ans,2,877710.0,1,Licence,En couple,1957,19,5,4,10,1,4,1,61
+7685,Petits budgets,4,41,35-44 ans,2,330390.0,1,Licence,Marié(e),78,6,2,4,0,1,0,0,4
+3179,Réguliers,2,24,Moins de 35 ans,1,817410.0,0,Licence,Célibataire,1572,19,6,7,6,0,0,0,75
+9780,Réguliers,2,22,Moins de 35 ans,1,714990.0,1,Master,En couple,795,24,8,13,3,2,0,0,12
+10681,Réguliers,2,16,Moins de 35 ans,1,624660.0,1,Bac+2,Marié(e),889,21,6,12,3,5,0,0,13
+10232,Petits budgets,4,28,Moins de 35 ans,1,487990.0,1,Doctorat,Divorcé(e),331,12,3,7,2,3,0,0,9
+4184,Petits budgets,4,36,35-44 ans,2,521570.0,1,Doctorat,En couple,265,10,3,5,2,2,0,0,48
+9120,Réguliers,2,30,Moins de 35 ans,1,665650.0,1,Licence,Célibataire,1065,15,4,9,2,4,0,0,80
+891,Familles,3,31,Moins de 35 ans,1,292980.0,2,Master,En couple,11,3,1,2,0,1,0,0,60
+10381,Petits budgets,4,53,45-54 ans,3,476910.0,1,Licence,Célibataire,21,3,1,2,0,1,0,0,43
+3525,Familles,3,28,Moins de 35 ans,1,382000.0,2,Licence,En couple,17,3,1,2,0,1,0,0,19
+6818,Petits budgets,4,34,Moins de 35 ans,1,449890.0,1,Licence,Marié(e),369,11,5,5,1,5,0,0,26
+3526,Familles,3,45,45-54 ans,3,384430.0,2,Doctorat,Marié(e),38,4,1,3,0,2,0,0,58
+8181,Petits budgets,4,30,Moins de 35 ans,1,385930.0,1,Bac+2,Célibataire,177,8,4,3,1,3,0,0,42
+1029,Petits budgets,4,38,35-44 ans,2,644130.0,1,Doctorat,En couple,279,11,5,5,1,1,0,0,27
+7369,Petits budgets,4,49,45-54 ans,3,369590.0,1,Master,Marié(e),62,5,2,3,0,2,0,0,56
+2574,Premium,1,58,55-64 ans,4,619960.0,1,Doctorat,Marié(e),1230,18,6,8,4,3,3,1,27
+8159,Familles,3,22,Moins de 35 ans,1,512870.0,2,Licence,Marié(e),182,8,4,3,1,3,0,0,10
+1160,Familles,3,56,55-64 ans,4,132600.0,2,Licence,Marié(e),49,6,3,3,0,4,0,0,48
+10242,Familles,3,33,Moins de 35 ans,1,474720.0,2,Doctorat,En couple,75,6,2,4,0,2,0,0,39
+5253,Familles,3,25,Moins de 35 ans,1,546030.0,2,Master,En couple,227,10,4,4,2,6,0,0,85
+5966,Familles,3,32,Moins de 35 ans,1,452070.0,2,Doctorat,Marié(e),215,10,3,6,1,5,1,1,64
+5314,Petits budgets,4,62,55-64 ans,4,406890.0,1,Licence,En couple,444,13,7,5,1,7,0,0,69
+5081,Familles,3,33,Moins de 35 ans,1,478210.0,2,Bac+2,En couple,47,4,1,3,0,1,0,0,54
+5123,Petits budgets,4,28,Moins de 35 ans,1,274500.0,0,Master,Marié(e),143,6,2,3,1,1,0,0,57
+5756,Petits budgets,4,38,35-44 ans,2,394530.0,1,Licence,En couple,55,5,2,3,0,2,0,0,64
+8036,Familles,3,25,Moins de 35 ans,1,268500.0,2,Bac+2,En couple,63,7,2,4,1,4,0,0,10
+9058,Premium,1,20,Moins de 35 ans,1,798000.0,0,Licence,Veuf/Veuve,1867,21,5,5,11,1,3,1,65
+5057,Réguliers,2,22,Moins de 35 ans,1,617940.0,1,Master,Marié(e),611,18,4,10,4,2,0,0,74
+254,Réguliers,2,21,Moins de 35 ans,1,538630.0,1,Licence,En couple,473,15,7,7,1,3,1,1,4
+4179,Petits budgets,4,22,Moins de 35 ans,1,242210.0,0,Licence,En couple,55,5,1,3,1,1,0,0,94
+3710,Petits budgets,4,22,Moins de 35 ans,1,396840.0,1,Doctorat,Célibataire,81,5,2,2,1,2,0,1,41
+7627,Premium,1,38,35-44 ans,2,921630.0,0,Master,Marié(e),2086,21,5,5,11,0,2,1,25
+4501,Réguliers,2,23,Moins de 35 ans,1,698820.0,0,Master,Célibataire,1478,19,3,9,7,1,0,0,94
+6424,Petits budgets,4,28,Moins de 35 ans,1,331780.0,1,Licence,En couple,49,4,1,3,0,1,0,0,9
+3075,Réguliers,2,53,45-54 ans,3,599730.0,0,Doctorat,Marié(e),382,14,3,7,4,1,0,0,47
+4992,Petits budgets,4,32,Moins de 35 ans,1,174590.0,1,Master,En couple,69,6,3,2,1,3,0,1,12
+5252,Petits budgets,4,39,35-44 ans,2,239100.0,1,Licence,Divorcé(e),67,5,2,3,0,1,0,0,80
+7444,Familles,3,23,Moins de 35 ans,1,421690.0,2,Master,Marié(e),30,4,1,3,0,2,0,0,20
+6919,Petits budgets,4,23,Moins de 35 ans,1,262240.0,1,Bac+2,Marié(e),63,6,2,3,1,3,0,0,39
+3537,Petits budgets,4,18,Moins de 35 ans,1,310890.0,1,Licence,En couple,79,7,3,4,0,3,0,0,57
+10277,Petits budgets,4,23,Moins de 35 ans,1,300810.0,1,Licence,Célibataire,42,4,1,3,0,1,0,0,27
+2453,Réguliers,2,26,Moins de 35 ans,1,628070.0,1,Licence,En couple,819,20,5,12,3,3,0,0,83
+7972,Réguliers,2,23,Moins de 35 ans,1,729060.0,0,Licence,Célibataire,1151,16,3,9,4,1,0,0,79
+895,Familles,3,20,Moins de 35 ans,1,614670.0,2,Doctorat,Marié(e),594,17,5,10,2,3,0,0,69
+1177,Familles,3,21,Moins de 35 ans,1,496180.0,2,Master,En couple,129,7,3,3,1,4,0,0,77
+7141,Petits budgets,4,32,Moins de 35 ans,1,218880.0,1,Master,Célibataire,213,8,5,2,1,4,0,1,15
+7232,Petits budgets,4,24,Moins de 35 ans,1,424290.0,1,Licence,Veuf/Veuve,67,5,1,3,1,2,0,0,99
+8477,Familles,3,29,Moins de 35 ans,1,261500.0,3,Licence,Divorcé(e),28,4,1,3,0,1,0,0,61
+2457,Petits budgets,4,33,Moins de 35 ans,1,308010.0,1,Bac,Marié(e),45,4,1,3,0,2,0,0,23
+988,Premium,1,40,35-44 ans,2,811680.0,0,Licence,Marié(e),1193,17,6,7,4,1,1,1,84
+7930,Petits budgets,4,18,Moins de 35 ans,1,268770.0,0,Master,Célibataire,268,10,3,6,1,2,0,0,74
+4587,Petits budgets,4,46,45-54 ans,3,450060.0,0,Master,Veuf/Veuve,266,11,3,7,1,1,0,0,90
+6682,Petits budgets,4,38,35-44 ans,2,189780.0,1,Bac,Marié(e),37,4,1,3,0,1,0,0,41
+6222,Familles,3,20,Moins de 35 ans,1,225740.0,3,Licence,Marié(e),37,5,2,3,0,2,0,0,28
+10299,Réguliers,2,50,45-54 ans,3,482400.0,0,Doctorat,Célibataire,882,22,6,13,3,3,0,1,73
+3083,Familles,3,55,55-64 ans,4,458370.0,2,Licence,Marié(e),373,13,6,5,2,5,0,0,88
+8953,Familles,3,19,Moins de 35 ans,1,357910.0,3,Master,Célibataire,35,4,1,3,0,2,0,0,94
+8650,Familles,3,46,45-54 ans,3,541620.0,2,Licence,Veuf/Veuve,42,4,1,3,0,1,0,0,31
+10862,Petits budgets,4,43,35-44 ans,2,305220.0,1,Master,Marié(e),326,12,1,9,2,5,0,0,6
+2782,Réguliers,2,23,Moins de 35 ans,1,544560.0,1,Doctorat,Marié(e),404,14,6,7,1,3,0,0,23
+6941,Petits budgets,4,24,Moins de 35 ans,1,316320.0,0,Licence,Célibataire,95,5,2,2,1,1,0,0,92
+10972,Premium,1,29,Moins de 35 ans,1,722980.0,0,Licence,Veuf/Veuve,939,13,4,6,3,1,2,1,52
+10708,Petits budgets,4,33,Moins de 35 ans,1,369750.0,1,Bac+2,Célibataire,33,4,1,3,0,1,0,0,50
+6583,Premium,1,37,35-44 ans,2,726350.0,0,Bac+2,Marié(e),981,20,6,6,8,1,1,1,54
+3641,Petits budgets,4,29,Moins de 35 ans,1,136240.0,1,Licence,Marié(e),36,5,2,3,0,2,0,0,93
+10156,Réguliers,2,32,Moins de 35 ans,1,841960.0,1,Licence,Célibataire,1237,19,8,7,4,1,0,0,56
+4299,Réguliers,2,43,35-44 ans,2,709710.0,1,Licence,En couple,1825,27,11,5,11,7,0,1,28
+3469,Familles,3,18,Moins de 35 ans,1,344870.0,2,Doctorat,Divorcé(e),103,6,3,3,0,3,0,0,94
+5063,Petits budgets,4,25,Moins de 35 ans,1,287690.0,1,Licence,Célibataire,191,9,4,4,1,3,0,0,76
+10727,Réguliers,2,41,35-44 ans,2,690840.0,1,Doctorat,Marié(e),1586,23,7,13,3,2,0,0,43
+9624,Réguliers,2,53,45-54 ans,3,654880.0,0,Doctorat,En couple,963,13,3,6,4,1,0,0,46
+5156,Réguliers,2,34,Moins de 35 ans,1,624660.0,1,Bac+2,Marié(e),889,21,6,12,3,5,0,0,13
+4376,Petits budgets,4,34,Moins de 35 ans,1,322180.0,0,Bac+2,Célibataire,93,6,2,3,1,1,1,1,27
+8923,Réguliers,2,21,Moins de 35 ans,1,839170.0,0,Licence,Célibataire,1587,20,6,7,7,1,0,1,12
+8461,Familles,3,31,Moins de 35 ans,1,461020.0,3,Licence,Divorcé(e),16,3,1,2,0,1,0,0,3
+6945,Réguliers,2,34,Moins de 35 ans,1,845740.0,0,Licence,Célibataire,1375,31,9,11,11,1,0,0,72
+944,Petits budgets,4,25,Moins de 35 ans,1,561810.0,1,Licence,Marié(e),393,13,4,7,2,1,0,0,6
+1907,Réguliers,2,26,Moins de 35 ans,1,631200.0,1,Master,Divorcé(e),1477,21,8,9,4,5,0,1,53
+701,Réguliers,2,29,Moins de 35 ans,1,736910.0,1,Licence,Marié(e),1179,16,6,8,2,2,1,1,58
+3856,Réguliers,2,17,Moins de 35 ans,1,633810.0,1,Licence,En couple,1005,22,4,13,5,4,0,0,78
+4149,Réguliers,2,27,Moins de 35 ans,1,761400.0,0,Doctorat,En couple,1348,20,5,6,9,1,0,0,57
+2131,Réguliers,2,24,Moins de 35 ans,1,628590.0,1,Doctorat,Divorcé(e),1307,19,9,6,4,4,0,0,37
+2942,Petits budgets,4,28,Moins de 35 ans,1,459060.0,1,Licence,Célibataire,486,13,5,4,4,2,1,1,20
+1173,Premium,1,21,Moins de 35 ans,1,776320.0,0,Master,En couple,2252,12,4,6,2,1,2,1,73
+4381,Familles,3,52,45-54 ans,3,464630.0,2,Doctorat,Marié(e),235,10,3,6,1,7,0,0,56
+3376,Petits budgets,4,39,35-44 ans,2,552820.0,1,Master,Divorcé(e),235,10,3,6,1,1,0,0,9
+4679,Réguliers,2,45,45-54 ans,3,787100.0,1,Master,Marié(e),1092,25,7,12,6,3,0,0,42
+10928,Réguliers,2,33,Moins de 35 ans,1,668860.0,1,Licence,En couple,599,15,7,7,1,2,0,0,28
+4248,Premium,1,20,Moins de 35 ans,1,987770.0,0,Master,Célibataire,2008,19,4,9,6,0,1,1,23
+6728,Petits budgets,4,35,35-44 ans,2,291030.0,1,Licence,En couple,48,4,1,3,0,2,0,0,38
+6661,Réguliers,2,36,35-44 ans,2,674450.0,1,Licence,Marié(e),1174,27,9,12,6,5,0,0,63
+4725,Petits budgets,4,43,35-44 ans,2,506160.0,1,Doctorat,En couple,67,6,1,4,1,1,0,0,71
+3277,Petits budgets,4,31,Moins de 35 ans,1,494310.0,1,Licence,Divorcé(e),365,13,7,5,1,2,0,0,9
+2564,Petits budgets,4,26,Moins de 35 ans,1,612780.0,1,Licence,En couple,165,8,3,4,1,2,0,0,87
+946,Petits budgets,4,29,Moins de 35 ans,1,264900.0,0,Bac+2,En couple,210,9,3,5,1,2,0,0,92
+3867,Réguliers,2,38,35-44 ans,2,730590.0,1,Doctorat,En couple,1095,25,9,13,3,1,0,0,36
+6940,Familles,3,36,35-44 ans,2,467340.0,3,Doctorat,Célibataire,223,8,3,3,2,4,1,1,86
+55,Réguliers,2,28,Moins de 35 ans,1,562530.0,1,Licence,En couple,597,18,7,9,2,4,0,0,83
+7093,Petits budgets,4,63,55-64 ans,4,199860.0,1,Licence,Marié(e),22,3,0,3,0,1,0,0,74
+5084,Réguliers,2,37,35-44 ans,2,583300.0,1,Licence,Veuf/Veuve,1064,23,6,13,4,1,0,0,87
+1777,Petits budgets,4,25,Moins de 35 ans,1,259650.0,0,Bac,Marié(e),74,5,2,3,0,1,0,0,29
+8162,Petits budgets,4,21,Moins de 35 ans,1,146610.0,0,Master,En couple,26,4,1,3,0,1,0,0,88
+10826,Petits budgets,4,22,Moins de 35 ans,1,186900.0,0,Licence,Marié(e),60,4,1,2,1,1,0,0,77
+8754,Petits budgets,4,25,Moins de 35 ans,1,450680.0,1,Doctorat,En couple,20,3,1,2,0,1,0,0,25
+1987,Petits budgets,4,22,Moins de 35 ans,1,210630.0,1,Bac,Célibataire,59,5,2,3,0,2,0,0,34
+11007,Petits budgets,4,23,Moins de 35 ans,1,291870.0,1,Doctorat,Marié(e),34,4,1,3,0,1,0,0,43
+7426,Familles,3,26,Moins de 35 ans,1,546900.0,2,Bac+2,Marié(e),198,9,3,5,1,3,0,0,76
+9153,Réguliers,2,23,Moins de 35 ans,1,593040.0,1,Doctorat,Marié(e),1048,25,7,10,8,3,0,0,81
+10379,Familles,3,53,45-54 ans,3,592470.0,2,Master,Célibataire,574,16,5,9,2,5,0,0,87
+9204,Réguliers,2,20,Moins de 35 ans,1,667310.0,1,Licence,Veuf/Veuve,1029,13,4,6,3,4,0,0,33
+3197,Réguliers,2,34,Moins de 35 ans,1,773530.0,1,Licence,Marié(e),670,18,6,8,4,2,0,0,38
+2920,Réguliers,2,30,Moins de 35 ans,1,526140.0,1,Doctorat,Célibataire,990,14,2,8,4,2,0,0,63
+6961,Familles,3,62,55-64 ans,4,267510.0,2,Licence,Marié(e),11,3,1,2,0,1,0,0,26
+4673,Réguliers,2,21,Moins de 35 ans,1,813000.0,1,Doctorat,Marié(e),1241,18,10,5,3,3,1,1,17
+9937,Réguliers,2,30,Moins de 35 ans,1,703370.0,0,Licence,Célibataire,576,16,2,12,2,1,0,0,75
+8779,Petits budgets,4,60,55-64 ans,4,361450.0,1,Bac+2,Marié(e),172,8,4,3,1,4,1,1,13
+9596,Réguliers,2,50,45-54 ans,3,652950.0,0,Doctorat,Célibataire,664,19,3,13,3,1,0,0,19
+2891,Réguliers,2,47,45-54 ans,3,681180.0,1,Licence,Divorcé(e),928,21,8,4,9,2,0,0,51
+4910,Réguliers,2,25,Moins de 35 ans,1,687430.0,0,Licence,Divorcé(e),2074,29,11,13,5,1,0,0,81
+75,Petits budgets,4,23,Moins de 35 ans,1,410390.0,0,Bac+2,En couple,467,14,8,5,1,1,0,0,32
+10120,Petits budgets,4,39,35-44 ans,2,389460.0,1,Licence,En couple,257,10,3,6,1,2,0,0,84
+6327,Réguliers,2,56,55-64 ans,4,657770.0,0,Licence,En couple,1146,16,2,6,8,1,0,0,87
+10142,Réguliers,2,35,35-44 ans,2,664760.0,1,Doctorat,Divorcé(e),689,18,5,11,2,2,0,0,99
+9826,Réguliers,2,36,35-44 ans,2,868570.0,0,Doctorat,Célibataire,2114,21,5,10,6,1,0,1,96
+10767,Premium,1,44,35-44 ans,2,778450.0,0,Doctorat,En couple,1346,20,3,12,5,1,2,1,40
+7279,Réguliers,2,23,Moins de 35 ans,1,694760.0,0,Doctorat,En couple,1044,14,4,4,6,1,0,0,3
+7230,Réguliers,2,27,Moins de 35 ans,1,506110.0,1,Doctorat,Divorcé(e),493,16,4,7,5,6,1,1,98
+143,Réguliers,2,31,Moins de 35 ans,1,612090.0,0,Licence,Célibataire,957,12,5,4,3,1,0,0,73
+450,Petits budgets,4,34,Moins de 35 ans,1,423150.0,1,Master,En couple,270,9,1,4,4,3,0,0,90
+9316,Petits budgets,4,25,Moins de 35 ans,1,130840.0,0,Bac,En couple,29,4,1,3,0,1,0,0,29
+6379,Familles,3,21,Moins de 35 ans,1,475700.0,2,Master,Veuf/Veuve,121,6,2,2,2,3,0,1,3
+9239,Familles,3,37,35-44 ans,2,619230.0,2,Master,Marié(e),126,7,2,4,1,1,0,0,94
+8315,Petits budgets,4,26,Moins de 35 ans,1,348240.0,0,Licence,Célibataire,23,3,1,2,0,1,0,0,65
+2868,Familles,3,36,35-44 ans,2,265180.0,2,Doctorat,Célibataire,57,5,2,3,0,3,0,1,33
+10888,Réguliers,2,22,Moins de 35 ans,1,459380.0,0,Licence,Célibataire,636,18,8,6,4,2,0,0,46
+1277,Premium,1,33,Moins de 35 ans,1,784680.0,0,Licence,En couple,1004,27,10,10,7,1,1,1,29
+9977,Réguliers,2,34,Moins de 35 ans,1,789010.0,1,Licence,Divorcé(e),734,17,9,5,3,3,0,0,99
+10196,Réguliers,2,19,Moins de 35 ans,1,714270.0,2,Licence,Marié(e),614,18,8,8,2,2,0,0,26
+6384,Réguliers,2,28,Moins de 35 ans,1,710220.0,1,Licence,Divorcé(e),1453,18,5,11,2,3,1,1,30
+8029,Premium,1,22,Moins de 35 ans,1,902470.0,0,Master,Célibataire,1621,14,3,7,4,1,3,1,27
+968,Petits budgets,4,20,Moins de 35 ans,1,413350.0,1,Master,Divorcé(e),187,9,4,4,1,3,0,0,24
+6988,Premium,1,64,55-64 ans,4,719520.0,1,Licence,Marié(e),1443,20,8,8,4,2,2,1,93
+4472,Petits budgets,4,27,Moins de 35 ans,1,356820.0,1,Doctorat,Divorcé(e),57,5,1,3,1,1,0,0,34
+6991,Réguliers,2,47,45-54 ans,3,431850.0,1,Licence,Divorcé(e),637,18,9,6,3,2,0,0,88
+3336,Réguliers,2,25,Moins de 35 ans,1,663750.0,1,Doctorat,En couple,948,11,2,5,4,3,1,1,96
+4301,Petits budgets,4,40,35-44 ans,2,351780.0,1,Master,Marié(e),59,4,1,2,1,1,1,1,10
+1940,Petits budgets,4,44,35-44 ans,2,252520.0,1,Licence,Marié(e),18,3,1,2,0,1,0,0,26
+1272,Réguliers,2,37,35-44 ans,2,552500.0,1,Master,Célibataire,903,22,7,10,5,4,0,0,49
+1388,Petits budgets,4,32,Moins de 35 ans,1,332490.0,1,Licence,Célibataire,112,6,2,3,1,2,0,0,11
+1044,Réguliers,2,30,Moins de 35 ans,1,583980.0,0,Licence,En couple,596,17,5,8,4,3,0,0,44
+6969,Petits budgets,4,28,Moins de 35 ans,1,502720.0,1,Licence,En couple,233,10,4,5,1,3,0,0,75
+10479,Réguliers,2,56,55-64 ans,4,766180.0,0,Doctorat,Marié(e),1511,10,3,5,2,1,0,0,64
+3619,Premium,1,48,45-54 ans,3,873050.0,0,Bac+2,Divorcé(e),1152,16,5,8,3,1,1,1,19
+1715,Petits budgets,4,59,55-64 ans,4,258510.0,1,Licence,En couple,48,5,2,3,0,2,0,0,45
+10159,Réguliers,2,21,Moins de 35 ans,1,587100.0,1,Licence,Divorcé(e),1185,25,11,9,5,6,0,0,77
+1463,Familles,3,42,35-44 ans,2,451600.0,2,Licence,Célibataire,21,3,1,2,0,1,0,0,9
+5114,Réguliers,2,57,55-64 ans,4,748060.0,1,Master,Marié(e),965,14,5,5,4,2,0,0,1
+4990,Réguliers,2,23,Moins de 35 ans,1,591110.0,0,Licence,Marié(e),869,20,11,8,1,1,0,0,90
+4329,Petits budgets,4,20,Moins de 35 ans,1,189880.0,1,Doctorat,Marié(e),16,4,1,3,0,2,0,0,43
+10936,Réguliers,2,43,35-44 ans,2,721900.0,0,Licence,Marié(e),1947,15,5,4,6,1,0,0,79
+4692,Petits budgets,4,36,35-44 ans,2,75000.0,1,Licence,Marié(e),71,7,4,2,1,5,1,1,19
+7212,Petits budgets,4,48,45-54 ans,3,447940.0,1,Licence,Marié(e),65,5,2,3,0,1,0,0,99
+6086,Premium,1,22,Moins de 35 ans,1,803950.0,0,Licence,Marié(e),1380,23,6,12,5,1,1,1,62
+437,Réguliers,2,46,45-54 ans,3,750120.0,0,Master,Divorcé(e),1027,22,3,11,8,1,0,0,41
+11171,Familles,3,24,Moins de 35 ans,1,569620.0,3,Master,Marié(e),411,14,6,5,3,7,0,0,60
+11101,Premium,1,23,Moins de 35 ans,1,898910.0,0,Licence,En couple,836,25,11,8,6,1,1,1,17
+5329,Familles,3,23,Moins de 35 ans,1,359460.0,2,Doctorat,Divorcé(e),11,3,0,3,0,1,0,0,24
+610,Familles,3,47,45-54 ans,3,535930.0,2,Doctorat,En couple,480,15,7,6,2,8,0,0,60
+9384,Familles,3,39,35-44 ans,2,663730.0,2,Licence,Marié(e),606,16,4,10,2,7,0,0,57
+5956,Familles,3,34,Moins de 35 ans,1,450720.0,3,Doctorat,Divorcé(e),284,11,6,4,1,5,0,0,74
+10430,Premium,1,29,Moins de 35 ans,1,896940.0,2,Licence,Divorcé(e),1472,11,4,4,3,3,3,1,22
+7875,Premium,1,51,45-54 ans,3,720250.0,0,Licence,Marié(e),1677,25,4,13,8,1,3,1,46
+7072,Réguliers,2,30,Moins de 35 ans,1,674320.0,1,Licence,Marié(e),1335,17,8,4,5,2,0,0,69
+6255,Réguliers,2,47,45-54 ans,3,705450.0,1,Master,En couple,334,12,4,7,1,1,0,0,29
+6516,Petits budgets,4,31,Moins de 35 ans,1,174870.0,1,Bac,Marié(e),18,3,1,2,0,1,0,0,37
+5564,Réguliers,2,29,Moins de 35 ans,1,628820.0,1,Licence,En couple,1338,18,7,6,5,2,0,0,26
+5682,Réguliers,2,32,Moins de 35 ans,1,641080.0,1,Doctorat,Célibataire,1099,26,6,11,9,4,0,0,8
+7458,Familles,3,27,Moins de 35 ans,1,349410.0,2,Master,En couple,97,6,3,3,0,2,0,0,26
+5237,Familles,3,43,35-44 ans,2,487670.0,3,Doctorat,Célibataire,63,6,2,3,1,3,0,0,79
+7761,Petits budgets,4,33,Moins de 35 ans,1,387020.0,1,Bac+2,En couple,109,7,3,4,0,2,0,0,71
+5278,Premium,1,25,Moins de 35 ans,1,822240.0,0,Licence,Marié(e),902,20,6,5,9,1,1,1,83
+3560,Premium,1,53,45-54 ans,3,838440.0,0,Licence,En couple,1574,19,4,11,4,1,1,1,57
+7235,Petits budgets,4,29,Moins de 35 ans,1,170030.0,1,Bac+2,Marié(e),38,6,2,4,0,3,0,0,37
+10548,Réguliers,2,35,35-44 ans,2,711630.0,0,Licence,Célibataire,960,23,3,12,8,1,0,0,30
+2281,Petits budgets,4,54,45-54 ans,3,336970.0,1,Licence,Célibataire,28,3,1,2,0,1,1,1,34
+4073,Premium,1,38,35-44 ans,2,635640.0,0,Bac+2,Marié(e),1215,27,10,7,10,1,1,1,0
+6974,Réguliers,2,21,Moins de 35 ans,1,834430.0,0,Doctorat,En couple,1497,21,6,5,10,1,0,0,89
+7938,Réguliers,2,57,55-64 ans,4,515180.0,1,Doctorat,En couple,449,15,3,10,2,2,0,0,92
+7094,Réguliers,2,38,35-44 ans,2,583300.0,1,Licence,Veuf/Veuve,1064,23,6,13,4,1,0,0,87
+3667,Premium,1,28,Moins de 35 ans,1,809520.0,0,Licence,Marié(e),1757,24,8,11,5,1,3,1,20
+7723,Réguliers,2,22,Moins de 35 ans,1,755070.0,0,Licence,En couple,1440,20,8,6,6,1,0,0,56
+3870,Réguliers,2,46,45-54 ans,3,638550.0,0,Bac+2,En couple,1006,23,7,13,3,1,0,0,28
+4012,Réguliers,2,37,35-44 ans,2,622200.0,1,Doctorat,En couple,1226,18,7,5,6,5,0,1,55
+5909,Réguliers,2,34,Moins de 35 ans,1,585120.0,1,Licence,Marié(e),1171,15,3,8,4,5,0,0,25
+10470,Petits budgets,4,52,45-54 ans,3,406620.0,1,Master,Marié(e),92,6,2,3,1,2,0,0,0
+6488,Petits budgets,4,45,45-54 ans,3,388290.0,1,Doctorat,Marié(e),99,7,3,2,2,1,0,0,86
+10270,Petits budgets,4,22,Moins de 35 ans,1,355230.0,1,Bac+2,Marié(e),66,6,3,3,0,2,0,0,8
+6887,Réguliers,2,27,Moins de 35 ans,1,791460.0,2,Licence,Célibataire,564,17,8,8,1,2,0,0,33
+6406,Réguliers,2,25,Moins de 35 ans,1,782850.0,0,Master,Marié(e),1427,20,6,10,4,1,0,0,13
+7573,Petits budgets,4,43,35-44 ans,2,316260.0,1,Doctorat,Célibataire,86,5,2,2,1,1,1,1,12
+4508,Réguliers,2,18,Moins de 35 ans,1,751270.0,0,Licence,Célibataire,833,18,2,5,11,1,0,0,92
+221,Petits budgets,4,36,35-44 ans,2,487260.0,1,Licence,Marié(e),242,9,3,4,2,3,0,0,90
+5331,Réguliers,2,44,35-44 ans,2,749850.0,0,Licence,Marié(e),1869,16,3,7,6,1,0,0,8
+1911,Réguliers,2,51,45-54 ans,3,674300.0,0,Licence,En couple,1364,28,11,12,5,1,0,0,6
+20,Petits budgets,4,28,Moins de 35 ans,1,468910.0,1,Bac+2,Marié(e),183,7,2,4,1,1,0,0,91
+8786,Réguliers,2,47,45-54 ans,3,620580.0,1,Master,Marié(e),450,14,6,7,1,4,0,0,52
+10582,Réguliers,2,21,Moins de 35 ans,1,720630.0,1,Licence,Marié(e),758,19,5,12,2,2,0,0,3
+1915,Réguliers,2,49,45-54 ans,3,789390.0,0,Doctorat,Marié(e),1507,19,8,6,5,1,0,0,57
+8897,Familles,3,21,Moins de 35 ans,1,427200.0,2,Licence,Célibataire,654,17,7,7,3,8,0,1,9
+2371,Familles,3,30,Moins de 35 ans,1,336220.0,2,Licence,Marié(e),81,6,2,4,0,3,0,0,22
+4303,Petits budgets,4,46,45-54 ans,3,68350.0,1,Doctorat,En couple,137,1,0,1,0,0,0,0,76
+6825,Familles,3,22,Moins de 35 ans,1,414520.0,2,Licence,En couple,16,3,1,2,0,1,0,0,86
+1072,Petits budgets,4,25,Moins de 35 ans,1,407600.0,1,Doctorat,Célibataire,93,6,2,3,1,2,0,0,64
+4964,Réguliers,2,42,35-44 ans,2,742500.0,0,Doctorat,En couple,1158,17,2,4,11,1,0,0,90
+2461,Familles,3,42,35-44 ans,2,511240.0,2,Master,Célibataire,43,4,1,3,0,2,0,0,79
+10736,Réguliers,2,38,35-44 ans,2,722580.0,1,Licence,Célibataire,1525,20,6,5,9,2,0,0,28
+3194,Réguliers,2,40,35-44 ans,2,714660.0,0,Doctorat,Célibataire,1230,18,4,10,4,1,0,0,86
+10839,Familles,3,35,35-44 ans,2,362830.0,2,Licence,En couple,29,4,1,3,0,2,0,0,42
+49,Petits budgets,4,25,Moins de 35 ans,1,205870.0,1,Licence,Célibataire,25,4,1,2,1,1,0,0,39
+4290,Petits budgets,4,28,Moins de 35 ans,1,304670.0,1,Licence,Marié(e),24,3,1,2,0,1,0,0,8
+10219,Petits budgets,4,23,Moins de 35 ans,1,315900.0,1,Licence,En couple,38,4,1,3,0,1,0,0,40
+4211,Petits budgets,4,54,45-54 ans,3,204250.0,1,Bac,Marié(e),57,5,2,3,0,2,0,0,5
+1135,Familles,3,36,35-44 ans,2,171440.0,2,Master,En couple,47,7,3,4,0,5,0,0,96
+6299,Réguliers,2,30,Moins de 35 ans,1,425640.0,1,Doctorat,Divorcé(e),813,18,6,4,8,6,1,1,28
+10846,Réguliers,2,32,Moins de 35 ans,1,437830.0,1,Master,Marié(e),629,16,7,8,1,6,1,1,22
+347,Petits budgets,4,57,55-64 ans,4,407800.0,1,Licence,Divorcé(e),377,13,7,5,1,4,0,0,30
+6543,Réguliers,2,22,Moins de 35 ans,1,628470.0,0,Master,En couple,1612,13,3,4,6,1,0,0,45
+10446,Premium,1,36,35-44 ans,2,820170.0,0,Doctorat,Marié(e),729,16,5,7,4,1,3,1,58
+3479,Petits budgets,4,33,Moins de 35 ans,1,168130.0,0,Licence,Célibataire,50,5,2,3,0,1,1,1,49
+11075,Familles,3,37,35-44 ans,2,512670.0,2,Licence,Marié(e),270,11,3,5,3,4,0,0,37
+4442,Petits budgets,4,17,Moins de 35 ans,1,465240.0,1,Licence,Célibataire,177,7,1,5,1,2,0,0,70
+199,Petits budgets,4,50,45-54 ans,3,451830.0,0,Master,Célibataire,315,12,4,7,1,1,1,1,33
+6722,Réguliers,2,56,55-64 ans,4,704210.0,1,Doctorat,Marié(e),767,20,10,7,3,3,0,0,98
+796,Réguliers,2,36,35-44 ans,2,601610.0,1,Bac+2,Divorcé(e),1071,23,11,8,4,3,0,0,17
+3749,Réguliers,2,40,35-44 ans,2,739260.0,0,Licence,En couple,1580,23,6,12,5,1,0,0,54
+8523,Petits budgets,4,55,55-64 ans,4,193290.0,1,Licence,Marié(e),60,7,4,3,0,3,0,0,39
+310,Réguliers,2,41,35-44 ans,2,618720.0,1,Master,Marié(e),573,17,4,9,4,4,0,0,81
+8629,Familles,3,22,Moins de 35 ans,1,469840.0,2,Licence,Veuf/Veuve,41,4,1,3,0,1,0,0,71
+236,Familles,3,36,35-44 ans,2,348380.0,2,Licence,Marié(e),170,7,2,4,1,3,0,0,62
+9930,Réguliers,2,37,35-44 ans,2,827160.0,0,Doctorat,Célibataire,1167,27,6,13,8,1,0,0,8
+3483,Premium,1,31,Moins de 35 ans,1,481920.0,0,Licence,Marié(e),1526,22,2,12,8,3,3,1,76
+4599,Familles,3,43,35-44 ans,2,496810.0,2,Master,Marié(e),458,15,7,7,1,6,0,0,66
+7326,Petits budgets,4,56,55-64 ans,4,568500.0,1,Master,Marié(e),63,5,1,3,1,1,0,0,83
+7352,Petits budgets,4,55,55-64 ans,4,552670.0,1,Licence,Marié(e),405,13,3,6,4,4,0,0,28
+2350,Familles,3,32,Moins de 35 ans,1,596660.0,2,Licence,Marié(e),1027,13,3,8,2,7,1,1,87
+9145,Réguliers,2,21,Moins de 35 ans,1,725040.0,1,Licence,Célibataire,1478,20,5,6,9,2,0,0,43
+2964,Petits budgets,4,63,55-64 ans,4,268720.0,0,Licence,Marié(e),72,4,1,2,1,1,0,0,0
+5585,Petits budgets,4,48,45-54 ans,3,213590.0,1,Licence,Célibataire,48,5,2,3,0,2,0,1,1
+9687,Réguliers,2,21,Moins de 35 ans,1,731700.0,0,Licence,Célibataire,726,15,5,6,4,1,0,0,1
+3732,Réguliers,2,55,55-64 ans,4,527500.0,1,Master,Marié(e),860,21,5,9,7,6,0,0,72
+6303,Réguliers,2,50,45-54 ans,3,918200.0,0,Doctorat,En couple,1497,22,5,12,5,0,0,0,72
+11176,Réguliers,2,34,Moins de 35 ans,1,659680.0,1,Doctorat,En couple,495,16,5,7,4,2,0,0,12
+2986,Familles,3,36,35-44 ans,2,307720.0,2,Licence,Marié(e),20,3,1,2,0,1,0,0,89
+7462,Petits budgets,4,30,Moins de 35 ans,1,225070.0,0,Licence,Célibataire,570,16,10,4,2,3,0,0,67
+3900,Réguliers,2,19,Moins de 35 ans,1,656850.0,1,Licence,Marié(e),769,20,9,9,2,1,0,0,54
+7034,Petits budgets,4,28,Moins de 35 ans,1,258040.0,1,Bac+2,Marié(e),55,5,2,3,0,2,0,0,34
+9493,Premium,1,46,45-54 ans,3,764120.0,0,Doctorat,Célibataire,1808,17,5,8,4,1,2,1,15
+1143,Petits budgets,4,16,Moins de 35 ans,1,220630.0,1,Licence,Marié(e),55,5,2,3,0,2,0,0,43
+1,Réguliers,2,28,Moins de 35 ans,1,570910.0,0,Licence,Célibataire,577,17,7,7,3,1,1,1,0
+3855,Petits budgets,4,30,Moins de 35 ans,1,224190.0,0,Licence,Marié(e),162,7,3,2,2,1,0,0,74
+5536,Premium,1,35,35-44 ans,2,877710.0,1,Licence,En couple,1957,19,5,4,10,1,4,1,61
+5989,Réguliers,2,55,55-64 ans,4,783530.0,1,Bac+2,Divorcé(e),1576,23,10,11,2,1,0,0,51
+9499,Premium,1,28,Moins de 35 ans,1,934040.0,3,Licence,Marié(e),1616,14,3,7,4,3,2,1,97
+6768,Familles,3,28,Moins de 35 ans,1,378590.0,3,Licence,Divorcé(e),36,4,1,3,0,2,0,0,75
+2150,Réguliers,2,43,35-44 ans,2,809950.0,1,Doctorat,Veuf/Veuve,1482,21,8,4,9,1,0,0,83
+6646,Petits budgets,4,32,Moins de 35 ans,1,165290.0,1,Licence,En couple,22,4,1,3,0,1,0,0,23
+4887,Familles,3,24,Moins de 35 ans,1,554120.0,2,Doctorat,Divorcé(e),63,5,2,3,0,1,0,0,65
+8560,Réguliers,2,32,Moins de 35 ans,1,487890.0,0,Licence,Célibataire,680,17,6,7,4,1,0,0,94
+3321,Familles,3,22,Moins de 35 ans,1,565750.0,2,Doctorat,En couple,542,17,7,7,3,3,0,0,42
+11003,Petits budgets,4,23,Moins de 35 ans,1,251300.0,1,Bac+2,En couple,50,5,2,3,0,2,0,0,10
+10402,Familles,3,33,Moins de 35 ans,1,354410.0,2,Licence,Marié(e),39,4,1,3,0,2,0,0,94
+9904,Réguliers,2,30,Moins de 35 ans,1,713910.0,1,Licence,Marié(e),1043,23,6,12,5,5,0,0,50
+6141,Petits budgets,4,54,45-54 ans,3,494940.0,1,Master,Célibataire,385,12,6,5,1,2,0,0,46
+5687,Réguliers,2,29,Moins de 35 ans,1,817020.0,0,Licence,Divorcé(e),1633,26,7,12,7,1,0,0,98
+10856,Petits budgets,4,36,35-44 ans,2,458890.0,1,Bac+2,Célibataire,46,4,1,3,0,1,0,0,42
+5121,Réguliers,2,38,35-44 ans,2,566280.0,1,Licence,Célibataire,761,18,7,5,6,2,1,1,30
+4186,Familles,3,16,Moins de 35 ans,1,340260.0,2,Licence,En couple,76,6,2,3,1,3,0,0,11
+368,Petits budgets,4,39,35-44 ans,2,400490.0,1,Licence,Marié(e),290,11,3,6,2,3,0,0,61
+3312,Petits budgets,4,23,Moins de 35 ans,1,341760.0,1,Licence,Célibataire,89,7,3,4,0,4,0,0,12
+11121,Petits budgets,4,59,55-64 ans,4,194190.0,1,Licence,Marié(e),70,7,4,3,0,4,0,0,76
+5332,Réguliers,2,22,Moins de 35 ans,1,825040.0,0,Bac+2,Marié(e),1066,16,3,7,6,1,0,0,2
+5848,Premium,1,30,Moins de 35 ans,1,812050.0,0,Licence,En couple,2009,18,5,7,6,1,3,1,43
+10343,Réguliers,2,20,Moins de 35 ans,1,616180.0,0,Bac+2,Célibataire,1345,17,3,8,6,2,0,0,27
+5935,Réguliers,2,65,65 ans et plus,5,552840.0,1,Master,Célibataire,764,20,7,8,5,3,0,0,60
+2895,Petits budgets,4,33,Moins de 35 ans,1,499800.0,1,Licence,Célibataire,195,9,3,5,1,2,0,0,79
+10262,Familles,3,37,35-44 ans,2,150720.0,2,Licence,Marié(e),53,7,3,3,1,4,0,0,96
+7848,Petits budgets,4,20,Moins de 35 ans,1,491660.0,1,Licence,Célibataire,368,11,5,3,3,2,0,0,17
+9477,Réguliers,2,43,35-44 ans,2,653240.0,1,Doctorat,Marié(e),544,17,6,9,2,3,0,0,0
+4856,Premium,1,24,Moins de 35 ans,1,823470.0,0,Bac+2,Marié(e),1853,24,7,10,7,1,2,1,38
+7186,Familles,3,53,45-54 ans,3,308430.0,2,Doctorat,En couple,35,4,1,2,1,2,1,1,43
+5794,Premium,1,24,Moins de 35 ans,1,463740.0,1,Doctorat,Marié(e),446,15,7,7,1,3,2,1,1
+1456,Réguliers,2,23,Moins de 35 ans,1,604740.0,1,Licence,Célibataire,1180,24,10,12,2,7,0,0,25
+4877,Petits budgets,4,18,Moins de 35 ans,1,385760.0,1,Master,Marié(e),41,4,1,3,0,1,0,0,2
+425,Réguliers,2,32,Moins de 35 ans,1,553570.0,2,Licence,Marié(e),727,19,6,11,2,3,0,0,66
+3007,Familles,3,36,35-44 ans,2,377580.0,2,Licence,En couple,40,4,1,3,0,2,0,0,49
+1031,Premium,1,20,Moins de 35 ans,1,857100.0,0,Bac+2,Marié(e),1062,25,6,10,9,1,1,1,5
+4297,Petits budgets,4,45,45-54 ans,3,232280.0,1,Licence,En couple,40,5,2,3,0,2,0,0,71
+807,Familles,3,32,Moins de 35 ans,1,446020.0,2,Master,En couple,292,11,6,4,1,6,0,0,35
+9553,Petits budgets,4,34,Moins de 35 ans,1,75000.0,0,Licence,Marié(e),15,3,0,3,0,1,0,0,94
+4271,Petits budgets,4,31,Moins de 35 ans,1,386830.0,1,Bac+2,En couple,341,11,4,6,1,6,0,0,80
+4120,Petits budgets,4,30,Moins de 35 ans,1,495140.0,1,Bac+2,Célibataire,369,11,6,4,1,2,0,0,61
+2036,Réguliers,2,35,35-44 ans,2,579060.0,1,Doctorat,En couple,401,14,4,8,2,3,0,0,29
+115,Petits budgets,4,22,Moins de 35 ans,1,434560.0,1,Master,Célibataire,393,14,5,8,1,3,0,0,0
+4259,Familles,3,23,Moins de 35 ans,1,194850.0,2,Master,Célibataire,10,3,1,2,0,1,0,0,80
+8687,Petits budgets,4,49,45-54 ans,3,531720.0,1,Licence,En couple,486,13,2,8,3,3,0,0,54
+2447,Petits budgets,4,57,55-64 ans,4,305450.0,1,Licence,En couple,69,5,2,3,0,2,0,0,71
+10140,Premium,1,29,Moins de 35 ans,1,701230.0,0,Doctorat,En couple,1727,16,5,4,7,1,2,1,27
+9353,Réguliers,2,26,Moins de 35 ans,1,624500.0,1,Licence,Célibataire,995,14,5,4,5,2,1,1,61
+3623,Petits budgets,4,38,35-44 ans,2,216750.0,1,Licence,En couple,45,7,4,3,0,3,0,0,55
+738,Familles,3,30,Moins de 35 ans,1,423950.0,2,Bac+2,Célibataire,182,8,3,4,1,4,0,0,35
+7631,Réguliers,2,17,Moins de 35 ans,1,613460.0,1,Master,En couple,989,22,5,10,7,1,0,0,34
+4789,Premium,1,22,Moins de 35 ans,1,808120.0,0,Licence,En couple,1677,17,4,5,8,1,3,1,95
+773,Familles,3,41,35-44 ans,2,428350.0,2,Master,Divorcé(e),595,16,6,4,6,7,0,0,64
+10602,Petits budgets,4,39,35-44 ans,2,399220.0,1,Licence,Marié(e),156,7,3,4,0,2,0,0,30
+1446,Réguliers,2,17,Moins de 35 ans,1,864240.0,0,Master,Célibataire,1226,27,6,12,9,1,0,0,12
+3270,Petits budgets,4,24,Moins de 35 ans,1,171170.0,1,Bac+2,En couple,128,7,3,3,1,4,0,0,96
+8443,Petits budgets,4,25,Moins de 35 ans,1,247620.0,1,Licence,Célibataire,86,6,3,2,1,3,1,1,16
+9653,Petits budgets,4,39,35-44 ans,2,357970.0,1,Licence,Marié(e),68,5,2,3,0,2,0,0,16
+8916,Familles,3,17,Moins de 35 ans,1,366270.0,2,Licence,Divorcé(e),16,3,0,3,0,1,0,0,78
+8017,Familles,3,21,Moins de 35 ans,1,511110.0,2,Bac+2,Marié(e),55,5,2,3,0,2,0,0,83
+5830,Réguliers,2,46,45-54 ans,3,868570.0,0,Doctorat,Célibataire,2114,21,5,10,6,1,0,1,96
+4597,Réguliers,2,23,Moins de 35 ans,1,820720.0,0,Doctorat,En couple,2018,18,3,13,2,1,0,0,67
+7023,Familles,3,39,35-44 ans,2,462310.0,3,Doctorat,Célibataire,263,11,6,4,1,4,0,0,87
+8086,Familles,3,25,Moins de 35 ans,1,422430.0,2,Licence,Marié(e),55,5,2,3,0,2,0,0,34
+8825,Familles,3,21,Moins de 35 ans,1,511950.0,2,Licence,En couple,564,16,9,5,2,8,0,0,46
+2930,Réguliers,2,25,Moins de 35 ans,1,680920.0,0,Master,Célibataire,1281,18,2,10,6,2,0,0,7
+1928,Petits budgets,4,42,35-44 ans,2,318140.0,1,Licence,Marié(e),83,5,2,3,0,2,1,1,73
+7108,Familles,3,49,45-54 ans,3,513900.0,2,Master,Veuf/Veuve,353,12,5,5,2,6,0,0,54
+10925,Réguliers,2,48,45-54 ans,3,766300.0,0,Licence,Marié(e),1003,24,3,11,10,1,0,0,93
+9960,Petits budgets,4,30,Moins de 35 ans,1,268680.0,1,Bac,Célibataire,14,3,1,2,0,1,0,0,52
+8800,Réguliers,2,39,35-44 ans,2,489480.0,0,Doctorat,Divorcé(e),902,22,7,5,10,2,1,1,53
+9224,Réguliers,2,24,Moins de 35 ans,1,552600.0,1,Doctorat,Célibataire,1139,23,8,5,10,2,0,0,81
+5519,Réguliers,2,27,Moins de 35 ans,1,640900.0,1,Licence,En couple,797,19,6,4,9,1,0,1,8
+5046,Réguliers,2,53,45-54 ans,3,783310.0,1,Licence,Divorcé(e),1638,23,10,7,6,2,0,0,97
+7037,Petits budgets,4,16,Moins de 35 ans,1,370870.0,1,Doctorat,Marié(e),401,14,4,8,2,3,0,0,50
+905,Petits budgets,4,20,Moins de 35 ans,1,218460.0,1,Licence,Divorcé(e),84,7,4,3,0,4,0,0,38
+8624,Réguliers,2,24,Moins de 35 ans,1,813200.0,0,Licence,Marié(e),928,17,4,10,3,1,0,0,61
+8945,Petits budgets,4,17,Moins de 35 ans,1,541370.0,1,Licence,Divorcé(e),203,9,4,4,1,2,0,0,46
+6445,Réguliers,2,23,Moins de 35 ans,1,668250.0,0,Licence,En couple,858,15,4,6,5,1,0,0,73
+2727,Réguliers,2,36,35-44 ans,2,571000.0,0,Licence,En couple,409,12,3,6,3,1,0,0,19
+6404,Familles,3,31,Moins de 35 ans,1,589170.0,3,Licence,En couple,282,11,4,6,1,5,0,0,10
+11074,Réguliers,2,52,45-54 ans,3,850720.0,0,Licence,Célibataire,1423,17,3,10,4,1,0,0,94
+10150,Premium,1,47,45-54 ans,3,864290.0,0,Licence,Célibataire,1449,18,7,7,4,0,1,1,10
+1968,Petits budgets,4,28,Moins de 35 ans,1,456840.0,1,Licence,Veuf/Veuve,28,3,1,2,0,1,0,0,37
+6534,Petits budgets,4,25,Moins de 35 ans,1,478890.0,1,Licence,En couple,67,5,2,3,0,1,0,0,94
+9485,Petits budgets,4,29,Moins de 35 ans,1,459210.0,0,Doctorat,Marié(e),199,9,2,6,1,1,0,0,23
+7053,Réguliers,2,36,35-44 ans,2,784200.0,0,Doctorat,Célibataire,1453,21,3,8,10,1,0,0,75
+4654,Réguliers,2,26,Moins de 35 ans,1,751140.0,0,Licence,En couple,1253,18,3,5,10,1,0,0,40
+9760,Réguliers,2,38,35-44 ans,2,522780.0,1,Doctorat,Veuf/Veuve,1198,25,10,10,5,6,0,1,24
+1048,Petits budgets,4,30,Moins de 35 ans,1,356410.0,1,Master,Marié(e),178,8,3,4,1,2,0,1,11
+10619,Premium,1,35,35-44 ans,2,955290.0,0,Licence,Célibataire,1990,17,7,7,3,1,1,1,29
+9308,Réguliers,2,31,Moins de 35 ans,1,628200.0,0,Licence,Marié(e),976,13,3,6,4,1,0,0,51
+10505,Réguliers,2,27,Moins de 35 ans,1,731130.0,0,Master,En couple,1001,14,3,7,4,1,0,0,86
+8362,Premium,1,58,55-64 ans,4,841690.0,0,Doctorat,Marié(e),1919,19,7,6,6,1,2,1,9
+2625,Petits budgets,4,44,35-44 ans,2,426070.0,1,Bac+2,Célibataire,350,12,3,7,2,2,0,0,30
+4637,Premium,1,22,Moins de 35 ans,1,746370.0,0,Doctorat,Célibataire,1650,24,6,9,9,1,1,1,73
+9972,Familles,3,50,45-54 ans,3,460150.0,2,Doctorat,En couple,46,4,1,3,0,1,2,1,25
+4483,Réguliers,2,33,Moins de 35 ans,1,723540.0,0,Licence,Célibataire,1228,18,2,6,10,1,0,0,67
+4487,Petits budgets,4,52,45-54 ans,3,398580.0,1,Master,Célibataire,95,6,2,4,0,1,0,1,67
+4988,Familles,3,46,45-54 ans,3,344690.0,2,Doctorat,Marié(e),62,6,1,4,1,3,0,0,58
+8931,Premium,1,31,Moins de 35 ans,1,830330.0,1,Licence,En couple,1761,25,11,10,4,1,1,1,82
+5871,Petits budgets,4,17,Moins de 35 ans,1,244010.0,0,Master,En couple,467,13,6,6,1,3,0,0,98
+2008,Premium,1,26,Moins de 35 ans,1,775830.0,0,Licence,Marié(e),1149,18,4,9,5,1,1,1,93
+3139,Premium,1,35,35-44 ans,2,741160.0,0,Bac+2,Célibataire,2052,18,4,10,4,1,1,1,53
+10037,Réguliers,2,38,35-44 ans,2,742930.0,0,Licence,Célibataire,1127,15,5,6,4,1,0,0,66
+10673,Réguliers,2,25,Moins de 35 ans,1,683970.0,1,Doctorat,Marié(e),1416,20,6,5,9,1,0,0,6
+5303,Réguliers,2,22,Moins de 35 ans,1,796320.0,0,Doctorat,En couple,1113,19,6,9,4,1,0,0,42
+538,Petits budgets,4,48,45-54 ans,3,461070.0,1,Licence,Célibataire,125,6,1,4,1,1,0,0,78
+7922,Réguliers,2,63,55-64 ans,4,649500.0,1,Doctorat,Célibataire,966,23,11,10,2,2,1,1,29
+5692,Petits budgets,4,34,Moins de 35 ans,1,254430.0,1,Bac,Marié(e),32,4,1,3,0,1,0,0,82
+4843,Réguliers,2,23,Moins de 35 ans,1,751270.0,0,Licence,Célibataire,833,18,2,5,11,1,0,0,92
+6383,Petits budgets,4,26,Moins de 35 ans,1,328920.0,1,Doctorat,En couple,46,6,3,3,0,2,0,0,78
+1628,Réguliers,2,17,Moins de 35 ans,1,717960.0,0,Licence,En couple,960,16,9,4,3,1,0,0,54
+1204,Premium,1,54,45-54 ans,3,675360.0,1,Doctorat,Marié(e),1829,27,11,11,5,3,1,1,45
+3673,Réguliers,2,21,Moins de 35 ans,1,552390.0,1,Licence,Célibataire,779,23,7,11,5,3,0,0,59
+760,Réguliers,2,36,35-44 ans,2,605540.0,1,Doctorat,Divorcé(e),811,21,8,9,4,2,0,0,8
+8957,Réguliers,2,26,Moins de 35 ans,1,648310.0,2,Bac+2,Célibataire,1120,14,6,5,3,8,0,0,51
+4128,Réguliers,2,35,35-44 ans,2,560670.0,1,Doctorat,En couple,725,18,7,7,4,2,0,0,51
+6810,Premium,1,39,35-44 ans,2,820250.0,0,Licence,Divorcé(e),1187,11,3,6,2,1,1,1,76
+5386,Premium,1,48,45-54 ans,3,943840.0,0,Licence,En couple,2302,18,5,5,8,0,3,1,62
+8700,Petits budgets,4,24,Moins de 35 ans,1,149060.0,0,Bac,Célibataire,66,6,2,3,1,3,0,0,86
+3202,Premium,1,16,Moins de 35 ans,1,515630.0,0,Doctorat,Marié(e),1250,18,4,10,4,1,2,1,60
+1328,Réguliers,2,22,Moins de 35 ans,1,579370.0,1,Bac+2,Marié(e),683,17,4,9,4,3,0,0,56
+8405,Familles,3,53,45-54 ans,3,682740.0,2,Licence,Divorcé(e),305,11,4,5,2,2,0,0,83
+6515,Petits budgets,4,50,45-54 ans,3,397710.0,1,Licence,En couple,50,5,2,3,0,1,0,0,92
+2882,Réguliers,2,37,35-44 ans,2,678930.0,1,Bac+2,Divorcé(e),995,14,3,9,2,2,0,0,31
+7574,Petits budgets,4,37,35-44 ans,2,279220.0,1,Doctorat,En couple,41,5,2,3,0,1,0,0,80
+6387,Familles,3,39,35-44 ans,2,521900.0,2,Doctorat,En couple,77,6,2,3,1,3,1,1,39
+5320,Familles,3,23,Moins de 35 ans,1,440510.0,2,Master,Divorcé(e),171,8,3,4,1,4,0,1,20
+5048,Familles,3,54,45-54 ans,3,427670.0,2,Doctorat,Célibataire,131,6,3,2,1,1,0,0,53
+8146,Familles,3,30,Moins de 35 ans,1,461060.0,2,Master,En couple,54,4,1,2,1,1,0,0,84
+10031,Familles,3,29,Moins de 35 ans,1,169270.0,2,Doctorat,Marié(e),53,7,3,4,0,5,0,0,50
+5748,Réguliers,2,34,Moins de 35 ans,1,597540.0,1,Licence,Marié(e),475,13,5,6,2,3,0,1,96
+2134,Réguliers,2,18,Moins de 35 ans,1,537000.0,1,Licence,Célibataire,694,18,5,8,5,4,0,0,94
+1523,Familles,3,23,Moins de 35 ans,1,590410.0,2,Licence,Marié(e),96,6,2,4,0,2,0,0,25
+9665,Petits budgets,4,43,35-44 ans,2,542370.0,1,Doctorat,Divorcé(e),361,12,5,5,2,4,0,0,48
+4640,Réguliers,2,20,Moins de 35 ans,1,706470.0,1,Licence,Divorcé(e),1079,24,4,13,7,2,0,0,65
+3635,Réguliers,2,37,35-44 ans,2,525970.0,1,Doctorat,Célibataire,578,17,6,8,3,3,0,0,69
+3547,Petits budgets,4,25,Moins de 35 ans,1,410210.0,1,Master,En couple,64,5,2,3,0,2,0,1,12
+2456,Petits budgets,4,29,Moins de 35 ans,1,402330.0,1,Doctorat,Marié(e),149,8,2,5,1,5,0,0,84
+5633,Familles,3,26,Moins de 35 ans,1,501830.0,2,Licence,Marié(e),231,10,3,6,1,7,0,0,47
+7801,Réguliers,2,28,Moins de 35 ans,1,547530.0,1,Licence,En couple,728,18,5,11,2,3,0,0,87
+10489,Premium,1,42,35-44 ans,2,929550.0,0,Licence,Marié(e),1778,22,6,9,7,1,2,1,35
+7011,Petits budgets,4,27,Moins de 35 ans,1,334710.0,1,Licence,Marié(e),93,7,3,4,0,3,0,0,47
+2620,Petits budgets,4,36,35-44 ans,2,345960.0,1,Doctorat,Marié(e),23,3,1,2,0,1,0,1,48
+3933,Réguliers,2,32,Moins de 35 ans,1,440100.0,1,Licence,En couple,662,18,10,6,2,6,0,0,46
+10981,Réguliers,2,39,35-44 ans,2,842190.0,0,Licence,Marié(e),1198,17,3,10,4,1,0,0,27
+1734,Familles,3,56,55-64 ans,4,407060.0,3,Doctorat,En couple,81,7,3,4,0,4,0,0,37
+10995,Petits budgets,4,42,35-44 ans,2,157160.0,1,Bac+2,Marié(e),92,7,3,4,0,3,0,0,8
+6357,Réguliers,2,24,Moins de 35 ans,1,590520.0,1,Bac+2,Divorcé(e),491,15,7,7,1,3,0,0,29
+9209,Réguliers,2,17,Moins de 35 ans,1,805730.0,0,Master,En couple,1564,23,4,13,6,1,0,0,85
+10286,Réguliers,2,26,Moins de 35 ans,1,837150.0,0,Licence,Marié(e),926,23,2,13,8,1,0,0,2
+2611,Premium,1,37,35-44 ans,2,825760.0,0,Master,En couple,1910,18,2,12,4,1,1,1,66
+1600,Familles,3,19,Moins de 35 ans,1,569620.0,3,Master,Marié(e),411,14,6,5,3,7,0,0,60
+3308,Familles,3,33,Moins de 35 ans,1,357040.0,2,Licence,Marié(e),94,6,2,4,0,3,0,0,54
+5407,Réguliers,2,37,35-44 ans,2,531030.0,1,Licence,En couple,1085,23,10,7,6,5,1,1,70
+2166,Familles,3,28,Moins de 35 ans,1,467790.0,2,Bac+2,Veuf/Veuve,23,3,0,2,1,1,0,0,55
+3955,Petits budgets,4,44,35-44 ans,2,48610.0,0,Licence,Divorcé(e),6,0,0,0,0,0,0,0,20
+6634,Petits budgets,4,21,Moins de 35 ans,1,334620.0,1,Master,Divorcé(e),54,5,2,3,0,1,0,0,78
+3056,Réguliers,2,20,Moins de 35 ans,1,636930.0,1,Licence,Divorcé(e),1150,26,11,9,6,3,0,0,63
+5718,Premium,1,42,35-44 ans,2,807630.0,0,Licence,Marié(e),1415,22,5,6,11,1,2,1,17
+6872,Réguliers,2,33,Moins de 35 ans,1,653520.0,1,Doctorat,Marié(e),405,14,4,8,2,2,0,0,43
+8164,Réguliers,2,40,35-44 ans,2,821700.0,0,Doctorat,Marié(e),1908,18,5,7,6,1,0,0,13
+4580,Premium,1,31,Moins de 35 ans,1,757590.0,0,Licence,Marié(e),2486,25,9,9,7,1,3,1,46
+9305,Réguliers,2,25,Moins de 35 ans,1,796890.0,0,Bac+2,Célibataire,1315,26,4,13,9,1,0,0,65
+453,Familles,3,47,45-54 ans,3,353400.0,2,Doctorat,Veuf/Veuve,45,5,2,3,0,2,0,0,1
+8545,Premium,1,46,45-54 ans,3,856830.0,0,Licence,Divorcé(e),1789,16,2,10,4,1,4,1,6
+9850,Petits budgets,4,40,35-44 ans,2,248840.0,1,Bac+2,Marié(e),19,3,0,3,0,1,0,0,32
+7378,Réguliers,2,26,Moins de 35 ans,1,420210.0,1,Master,En couple,573,17,10,6,1,5,1,1,34
+7646,Réguliers,2,36,35-44 ans,2,644490.0,1,Licence,Célibataire,805,20,5,12,3,4,0,0,70
+1640,Familles,3,29,Moins de 35 ans,1,645870.0,2,Licence,Divorcé(e),108,6,1,4,1,2,0,0,49
+5184,Petits budgets,4,20,Moins de 35 ans,1,348240.0,0,Licence,Célibataire,23,3,1,2,0,1,0,0,65
+8492,Premium,1,55,55-64 ans,4,754370.0,0,Licence,En couple,1493,22,8,10,4,1,1,1,25
+11188,Familles,3,22,Moins de 35 ans,1,260910.0,2,Licence,En couple,89,6,2,3,1,3,0,0,84
+1212,Réguliers,2,58,55-64 ans,4,528450.0,1,Licence,Marié(e),936,22,8,6,8,3,1,1,7
+9097,Petits budgets,4,31,Moins de 35 ans,1,460860.0,1,Licence,Divorcé(e),343,12,3,8,1,4,0,0,34
+10473,Premium,1,23,Moins de 35 ans,1,780280.0,1,Doctorat,Veuf/Veuve,528,19,6,9,4,1,2,1,38
+7962,Premium,1,35,35-44 ans,2,951690.0,0,Doctorat,Célibataire,1901,11,4,4,3,1,2,1,1
+9984,Premium,1,50,45-54 ans,3,563370.0,2,Bac+2,Marié(e),724,17,8,4,5,5,2,1,25
+5527,Petits budgets,4,42,35-44 ans,2,224340.0,1,Licence,En couple,58,5,2,3,0,2,0,0,25
+6374,Petits budgets,4,46,45-54 ans,3,369300.0,1,Doctorat,Marié(e),297,11,5,4,2,5,0,0,50
+7453,Petits budgets,4,39,35-44 ans,2,361300.0,1,Licence,Célibataire,488,15,3,4,8,6,1,1,46
+8952,Réguliers,2,40,35-44 ans,2,655690.0,1,Master,Marié(e),859,21,6,10,5,2,0,0,96
+241,Premium,1,49,45-54 ans,3,838440.0,0,Licence,En couple,1574,19,4,11,4,1,1,1,57
+8975,Familles,3,25,Moins de 35 ans,1,195140.0,2,Licence,Marié(e),69,6,3,2,1,4,1,1,47
+6119,Familles,3,33,Moins de 35 ans,1,367360.0,2,Doctorat,Célibataire,17,3,1,2,0,1,0,0,52
+5236,Premium,1,24,Moins de 35 ans,1,775680.0,1,Licence,En couple,2194,20,10,8,2,1,3,1,30
+5723,Petits budgets,4,63,55-64 ans,4,491870.0,1,Doctorat,En couple,116,7,1,5,1,1,0,0,63
+1710,Petits budgets,4,57,55-64 ans,4,301680.0,1,Licence,Célibataire,279,11,6,4,1,7,0,0,51
+1970,Petits budgets,4,18,Moins de 35 ans,1,340530.0,1,Master,En couple,103,6,3,3,0,1,0,0,14
+5313,Familles,3,41,35-44 ans,2,381960.0,2,Master,Marié(e),44,6,2,4,0,3,0,0,20
+10634,Réguliers,2,55,55-64 ans,4,594120.0,0,Master,Marié(e),406,14,4,8,2,1,0,0,56
+7010,Premium,1,23,Moins de 35 ans,1,709240.0,0,Bac+2,Marié(e),1363,19,6,7,6,1,1,1,41
+8562,Petits budgets,4,36,35-44 ans,2,541650.0,0,Licence,En couple,236,10,2,7,1,1,0,0,72
+3158,Petits budgets,4,54,45-54 ans,3,323000.0,1,Licence,Marié(e),39,4,1,3,0,1,0,0,1
+4436,Petits budgets,4,18,Moins de 35 ans,1,201800.0,0,Licence,Célibataire,137,7,2,4,1,1,0,0,27
+5287,Petits budgets,4,40,35-44 ans,2,349610.0,1,Licence,Marié(e),79,7,3,3,1,3,0,0,77
+2445,Petits budgets,4,27,Moins de 35 ans,1,284400.0,1,Doctorat,En couple,63,5,2,3,0,1,0,0,87
+6059,Familles,3,55,55-64 ans,4,645040.0,3,Doctorat,En couple,1314,18,11,4,3,7,0,1,81
+4550,Petits budgets,4,60,55-64 ans,4,335640.0,1,Master,En couple,71,5,1,3,1,1,0,0,51
+4240,Petits budgets,4,57,55-64 ans,4,173450.0,1,Licence,Marié(e),58,5,2,2,1,2,0,0,79
+8911,Réguliers,2,32,Moins de 35 ans,1,563200.0,1,Doctorat,Marié(e),702,18,5,9,4,3,0,0,11
+3706,Petits budgets,4,49,45-54 ans,3,286470.0,1,Licence,Célibataire,94,6,2,2,2,1,1,1,54
+3628,Petits budgets,4,48,45-54 ans,3,150380.0,1,Bac,Célibataire,80,5,2,2,1,2,0,0,93
+10175,Petits budgets,4,27,Moins de 35 ans,1,321730.0,1,Doctorat,Divorcé(e),22,4,1,3,0,1,0,0,0
+8985,Réguliers,2,48,45-54 ans,3,683160.0,1,Bac+2,En couple,1211,27,10,10,7,5,0,0,54
+5204,Premium,1,18,Moins de 35 ans,1,745380.0,0,Licence,En couple,1461,21,8,5,8,1,1,1,21
+9220,Réguliers,2,37,35-44 ans,2,917000.0,0,Licence,Célibataire,1968,19,8,5,6,1,0,1,58
+9888,Réguliers,2,25,Moins de 35 ans,1,686950.0,0,Licence,En couple,1091,15,4,7,4,1,0,0,3
+5263,Petits budgets,4,21,Moins de 35 ans,1,310560.0,1,Bac+2,Marié(e),55,4,1,3,0,1,0,0,99
+1020,Premium,1,20,Moins de 35 ans,1,795930.0,0,Licence,Marié(e),1366,18,5,7,6,1,1,1,70
+9503,Petits budgets,4,40,35-44 ans,2,280710.0,0,Licence,Célibataire,313,11,5,5,1,2,0,0,65
+10613,Familles,3,28,Moins de 35 ans,1,373340.0,2,Doctorat,En couple,62,7,3,4,0,4,0,0,44
+67,Familles,3,42,35-44 ans,2,464230.0,2,Master,Célibataire,92,6,2,4,0,3,0,0,6
+6019,Petits budgets,4,20,Moins de 35 ans,1,371260.0,1,Doctorat,Marié(e),72,5,1,2,2,1,1,1,9
+5863,Réguliers,2,27,Moins de 35 ans,1,477030.0,1,Licence,Marié(e),655,17,6,8,3,4,0,0,95
+3717,Réguliers,2,35,35-44 ans,2,611800.0,1,Licence,Marié(e),704,16,5,6,5,2,1,1,70
+6730,Familles,3,46,45-54 ans,3,389980.0,2,Licence,Marié(e),54,5,2,3,0,3,0,0,92
+10749,Petits budgets,4,27,Moins de 35 ans,1,80280.0,0,Licence,Célibataire,178,1,0,0,1,15,0,0,62
+4998,Premium,1,38,35-44 ans,2,760810.0,0,Licence,En couple,1033,13,4,4,5,1,1,1,85
+6287,Petits budgets,4,52,45-54 ans,3,347280.0,1,Licence,En couple,36,4,1,2,1,1,0,1,2
+5985,Petits budgets,4,37,35-44 ans,2,331680.0,1,Master,Célibataire,122,7,2,4,1,3,0,0,0
+4754,Petits budgets,4,25,Moins de 35 ans,1,335850.0,1,Master,Marié(e),122,6,2,4,0,1,0,0,91
+4002,Réguliers,2,17,Moins de 35 ans,1,770370.0,1,Doctorat,Marié(e),1123,26,7,12,7,1,0,0,3
+8870,Petits budgets,4,50,45-54 ans,3,351960.0,1,Licence,En couple,497,12,6,5,1,6,0,1,68
+966,Réguliers,2,17,Moins de 35 ans,1,445290.0,1,Licence,Marié(e),691,19,6,11,2,6,1,1,98
+4767,Premium,1,51,45-54 ans,3,709240.0,0,Bac+2,Marié(e),1363,19,6,7,6,1,1,1,41
+9725,Familles,3,34,Moins de 35 ans,1,287640.0,2,Doctorat,En couple,12,3,1,2,0,1,1,1,16
+4475,Réguliers,2,57,55-64 ans,4,690980.0,0,Doctorat,Marié(e),2440,24,7,9,8,1,0,0,82
+5740,Familles,3,46,45-54 ans,3,259590.0,2,Bac+2,Divorcé(e),56,5,1,2,2,2,0,1,1
+5731,Petits budgets,4,65,65 ans et plus,5,271000.0,1,Master,Marié(e),37,4,1,3,0,1,0,0,64
+7290,Réguliers,2,28,Moins de 35 ans,1,705960.0,0,Licence,Célibataire,968,20,3,12,5,1,0,0,68
+3846,Petits budgets,4,44,35-44 ans,2,425570.0,1,Licence,Marié(e),270,11,6,4,1,4,0,0,98
+8104,Petits budgets,4,30,Moins de 35 ans,1,533120.0,0,Doctorat,Marié(e),278,11,5,5,1,1,0,0,32
+4507,Réguliers,2,33,Moins de 35 ans,1,722280.0,0,Licence,Célibataire,1250,21,6,8,7,1,0,0,87
+11013,Réguliers,2,38,35-44 ans,2,676050.0,0,Licence,En couple,938,16,2,6,8,1,0,0,84
+4491,Réguliers,2,50,45-54 ans,3,628450.0,2,Master,Marié(e),1178,17,3,10,4,11,1,1,3
+3759,Réguliers,2,62,55-64 ans,4,651960.0,2,Licence,En couple,1155,24,7,11,6,2,1,1,34
+1162,Réguliers,2,44,35-44 ans,2,420000.0,0,Doctorat,Célibataire,653,18,5,11,2,2,0,1,23
+2055,Familles,3,30,Moins de 35 ans,1,358600.0,2,Doctorat,Divorcé(e),49,4,1,2,1,2,1,1,37
+10766,Réguliers,2,31,Moins de 35 ans,1,655260.0,1,Doctorat,Marié(e),506,16,4,8,4,1,0,0,22
+4415,Familles,3,43,35-44 ans,2,168600.0,2,Licence,Marié(e),38,5,1,3,1,3,0,0,19
+3005,Premium,1,25,Moins de 35 ans,1,835280.0,0,Licence,Célibataire,1650,22,4,8,10,1,2,1,7
+2223,Réguliers,2,21,Moins de 35 ans,1,641760.0,1,Bac+2,Divorcé(e),1826,25,8,8,9,8,0,0,52
+4817,Petits budgets,4,28,Moins de 35 ans,1,223040.0,0,Licence,Divorcé(e),18,3,1,2,0,1,0,0,91
+2875,Réguliers,2,26,Moins de 35 ans,1,670230.0,0,Licence,Marié(e),906,23,3,13,7,1,0,0,93
+10536,Petits budgets,4,27,Moins de 35 ans,1,328920.0,1,Doctorat,En couple,46,6,3,3,0,2,0,0,78
+11112,Réguliers,2,25,Moins de 35 ans,1,707130.0,1,Licence,En couple,1477,19,5,8,6,6,0,0,23
+3807,Réguliers,2,18,Moins de 35 ans,1,599250.0,1,Licence,En couple,766,20,9,9,2,3,0,0,83
+9197,Petits budgets,4,17,Moins de 35 ans,1,397220.0,1,Licence,Marié(e),47,5,2,3,0,2,0,0,92
+10832,Petits budgets,4,63,55-64 ans,4,466100.0,0,Licence,En couple,467,13,6,6,1,1,0,0,4
+6421,Premium,1,31,Moins de 35 ans,1,883470.0,0,Licence,En couple,2116,20,4,9,7,1,1,1,32
+4207,Premium,1,29,Moins de 35 ans,1,871710.0,0,Doctorat,Marié(e),1298,24,6,11,7,1,2,1,27
+577,Familles,3,39,35-44 ans,2,269070.0,2,Bac+2,En couple,22,4,1,3,0,2,0,0,10
+10855,Petits budgets,4,24,Moins de 35 ans,1,500140.0,1,Master,Célibataire,396,13,4,8,1,2,0,0,9
+3081,Petits budgets,4,58,55-64 ans,4,410140.0,1,Doctorat,Marié(e),20,3,1,2,0,1,0,0,65
+3535,Réguliers,2,45,45-54 ans,3,662940.0,0,Licence,Célibataire,967,12,4,5,3,1,0,0,68
+247,Petits budgets,4,20,Moins de 35 ans,1,367150.0,1,Licence,Marié(e),357,13,7,4,2,6,0,1,16
+8707,Réguliers,2,30,Moins de 35 ans,1,794560.0,0,Licence,Marié(e),1401,15,5,4,6,1,0,1,12
+9523,Petits budgets,4,51,45-54 ans,3,404790.0,1,Licence,En couple,15,3,0,3,0,1,0,0,95
+6072,Premium,1,57,55-64 ans,4,753450.0,0,Master,Célibataire,2087,19,5,6,8,1,1,1,16
+6295,Réguliers,2,32,Moins de 35 ans,1,542330.0,1,Licence,Marié(e),981,22,11,5,6,4,0,0,46
+10914,Familles,3,37,35-44 ans,2,241630.0,2,Licence,Célibataire,17,4,1,3,0,2,0,0,3
+1509,Premium,1,23,Moins de 35 ans,1,844600.0,0,Doctorat,En couple,523,22,9,4,9,0,4,1,80
+5577,Petits budgets,4,64,55-64 ans,4,437760.0,1,Licence,En couple,23,3,1,2,0,1,0,0,77
+7348,Réguliers,2,25,Moins de 35 ans,1,716910.0,0,Doctorat,Célibataire,1192,16,4,5,7,1,0,1,0
+1127,Premium,1,57,55-64 ans,4,858440.0,0,Doctorat,Marié(e),1958,19,6,7,6,1,1,1,62
+1833,Petits budgets,4,38,35-44 ans,2,391900.0,1,Doctorat,Célibataire,133,7,2,4,1,2,0,0,91
+4944,Réguliers,2,37,35-44 ans,2,713670.0,0,Licence,En couple,777,16,4,7,5,1,0,0,24
+9080,Familles,3,34,Moins de 35 ans,1,385780.0,2,Doctorat,Célibataire,73,6,3,3,0,3,0,0,2
+6466,Familles,3,25,Moins de 35 ans,1,572360.0,2,Doctorat,Marié(e),121,7,2,4,1,3,0,0,22
+9964,Réguliers,2,23,Moins de 35 ans,1,618250.0,1,Licence,Célibataire,424,14,4,8,2,1,0,0,56
+4790,Réguliers,2,24,Moins de 35 ans,1,798030.0,1,Licence,Divorcé(e),868,12,4,5,3,1,0,0,54
+10245,Réguliers,2,23,Moins de 35 ans,1,809100.0,0,Bac+2,Célibataire,756,14,3,8,3,1,0,0,71
+1109,Petits budgets,4,45,45-54 ans,3,275900.0,1,Master,En couple,12,3,1,2,0,1,0,0,38
+6001,Réguliers,2,28,Moins de 35 ans,1,567750.0,1,Licence,Marié(e),937,23,5,10,8,2,0,0,62
+5538,Premium,1,19,Moins de 35 ans,1,838290.0,0,Licence,Divorcé(e),1862,17,4,6,7,0,3,1,78
+10552,Petits budgets,4,60,55-64 ans,4,542100.0,1,Bac+2,Marié(e),367,12,4,7,1,2,0,0,18
+1545,Petits budgets,4,51,45-54 ans,3,385080.0,1,Licence,Marié(e),443,14,7,5,2,6,0,0,95
+7409,Petits budgets,4,56,55-64 ans,4,531870.0,1,Licence,En couple,267,11,4,6,1,2,0,0,66
+4444,Petits budgets,4,65,65 ans et plus,5,300230.0,1,Licence,Marié(e),61,5,2,3,0,1,0,0,28
+146,Premium,1,23,Moins de 35 ans,1,760450.0,0,Doctorat,Célibataire,1323,20,4,11,5,1,1,1,78
+6271,Petits budgets,4,30,Moins de 35 ans,1,508700.0,1,Doctorat,Marié(e),63,5,2,3,0,1,0,0,13
+10065,Petits budgets,4,44,35-44 ans,2,153150.0,0,Bac+2,Marié(e),64,6,2,4,0,2,0,0,27
+4741,Réguliers,2,40,35-44 ans,2,654630.0,1,Bac+2,Marié(e),562,17,6,9,2,2,1,1,17
+246,Familles,3,22,Moins de 35 ans,1,664800.0,2,Licence,Marié(e),312,12,4,7,1,7,0,0,71
+375,Réguliers,2,47,45-54 ans,3,767730.0,0,Licence,Divorcé(e),1156,15,2,11,2,1,0,0,79
+1524,Premium,1,24,Moins de 35 ans,1,816980.0,0,Bac+2,Célibataire,1104,15,8,5,2,1,1,1,1
+10022,Familles,3,24,Moins de 35 ans,1,544660.0,2,Doctorat,Célibataire,16,3,1,2,0,1,0,0,78
+7451,Premium,1,35,35-44 ans,2,987770.0,0,Master,Célibataire,2008,19,4,9,6,0,1,1,23
+11010,Petits budgets,4,36,35-44 ans,2,162690.0,1,Doctorat,Célibataire,44,6,3,3,0,3,0,0,75
+4356,Premium,1,36,35-44 ans,2,718190.0,1,Licence,En couple,1574,11,3,5,3,3,2,1,70
+3885,Petits budgets,4,20,Moins de 35 ans,1,335690.0,1,Doctorat,Marié(e),63,4,1,2,1,1,1,1,10
+1175,Petits budgets,4,51,45-54 ans,3,362620.0,0,Master,Marié(e),426,11,3,3,5,1,1,1,24
+880,Petits budgets,4,26,Moins de 35 ans,1,226340.0,0,Bac,En couple,96,5,2,2,1,1,0,0,47
+2320,Réguliers,2,22,Moins de 35 ans,1,470250.0,1,Bac+2,Marié(e),635,18,11,6,1,5,0,0,98
+850,Réguliers,2,52,45-54 ans,3,705660.0,1,Licence,Célibataire,757,20,6,9,5,2,0,0,4
+4713,Petits budgets,4,58,55-64 ans,4,316050.0,1,Doctorat,Marié(e),125,7,2,4,1,2,0,0,15
+675,Familles,3,49,45-54 ans,3,520340.0,2,Master,Divorcé(e),332,11,4,5,2,5,0,0,67
+5025,Petits budgets,4,47,45-54 ans,3,485260.0,1,Licence,Célibataire,135,7,2,4,1,1,0,0,32
+2308,Petits budgets,4,39,35-44 ans,2,467340.0,1,Licence,Marié(e),330,12,6,5,1,2,0,0,40
+5995,Familles,3,35,35-44 ans,2,395520.0,2,Licence,Divorcé(e),384,13,6,5,2,7,0,1,54
+6749,Réguliers,2,20,Moins de 35 ans,1,863580.0,2,Licence,Célibataire,1722,14,5,6,3,4,0,0,78
+1010,Familles,3,30,Moins de 35 ans,1,469310.0,3,Licence,En couple,78,5,1,3,1,2,0,0,94
+8977,Petits budgets,4,29,Moins de 35 ans,1,165810.0,0,Bac,Célibataire,24,3,0,3,0,1,0,0,51
+4756,Réguliers,2,25,Moins de 35 ans,1,639980.0,0,Bac+2,Divorcé(e),1168,24,7,11,6,1,0,1,42
+3412,Réguliers,2,42,35-44 ans,2,673810.0,1,Master,Marié(e),957,13,2,9,2,4,1,1,67
+606,Familles,3,33,Moins de 35 ans,1,259300.0,2,Licence,Célibataire,15,3,1,2,0,1,0,0,87
+5961,Petits budgets,4,20,Moins de 35 ans,1,426930.0,1,Licence,Marié(e),57,4,1,3,0,1,0,0,29
+2975,Premium,1,24,Moins de 35 ans,1,856060.0,1,Licence,En couple,1956,22,6,9,7,2,1,1,89
+2894,Premium,1,40,35-44 ans,2,729030.0,0,Licence,Célibataire,2013,20,7,8,5,1,3,1,74
+7613,Petits budgets,4,20,Moins de 35 ans,1,496690.0,1,Bac+2,En couple,326,12,5,6,1,2,0,0,97
+10542,Familles,3,49,45-54 ans,3,367780.0,2,Doctorat,Marié(e),77,6,3,3,0,3,0,0,63
+8015,Réguliers,2,33,Moins de 35 ans,1,856960.0,0,Doctorat,Divorcé(e),1313,19,4,9,6,1,0,1,88
+10617,Petits budgets,4,33,Moins de 35 ans,1,109790.0,0,Master,Divorcé(e),30,6,3,3,0,2,0,0,34
+11166,Petits budgets,4,36,35-44 ans,2,496780.0,1,Licence,Marié(e),315,12,6,4,2,2,0,0,81
+849,Réguliers,2,47,45-54 ans,3,561290.0,1,Master,En couple,660,18,6,10,2,4,0,0,65
+523,Petits budgets,4,28,Moins de 35 ans,1,371550.0,1,Licence,Marié(e),74,6,2,4,0,1,0,0,51
+4066,Petits budgets,4,39,35-44 ans,2,212820.0,1,Bac+2,Divorcé(e),46,5,2,2,1,2,0,0,76
+8414,Petits budgets,4,36,35-44 ans,2,334190.0,1,Doctorat,Célibataire,86,6,2,4,0,2,0,0,76
+819,Réguliers,2,26,Moins de 35 ans,1,632850.0,0,Licence,Veuf/Veuve,1103,24,6,13,5,1,0,0,84
+4961,Petits budgets,4,51,45-54 ans,3,212550.0,1,Master,En couple,61,7,2,4,1,4,0,0,56
+749,Petits budgets,4,46,45-54 ans,3,421620.0,1,Licence,En couple,145,7,3,3,1,2,1,1,31
+5430,Réguliers,2,39,35-44 ans,2,544500.0,2,Licence,En couple,684,19,9,8,2,12,0,0,0
+7755,Réguliers,2,49,45-54 ans,3,577440.0,1,Doctorat,Marié(e),411,14,9,4,1,2,0,0,91
+10525,Petits budgets,4,50,45-54 ans,3,265760.0,1,Licence,Célibataire,27,3,1,2,0,1,1,1,40
+1453,Réguliers,2,41,35-44 ans,2,575130.0,0,Doctorat,Veuf/Veuve,1060,25,9,13,3,2,0,0,59
+8310,Réguliers,2,48,45-54 ans,3,681420.0,1,Licence,En couple,1459,21,10,7,4,3,0,0,96
+10710,Petits budgets,4,40,35-44 ans,2,75000.0,1,Licence,Marié(e),18,3,1,2,0,1,0,0,61
+5031,Premium,1,40,35-44 ans,2,831450.0,0,Licence,En couple,1833,25,5,11,9,1,1,1,14
+2613,Petits budgets,4,37,35-44 ans,2,541970.0,1,Master,Marié(e),237,10,1,6,3,2,0,0,16
+213,Familles,3,43,35-44 ans,2,230910.0,2,Doctorat,Célibataire,48,6,2,3,1,4,0,0,98
+967,Familles,3,22,Moins de 35 ans,1,460490.0,2,Licence,Marié(e),515,16,5,9,2,10,0,1,11
+1077,Réguliers,2,51,45-54 ans,3,567150.0,0,Licence,En couple,1020,14,7,4,3,1,0,0,52
+7959,Réguliers,2,50,45-54 ans,3,794100.0,0,Licence,Marié(e),1370,10,3,5,2,1,0,0,19
+640,Réguliers,2,17,Moins de 35 ans,1,573040.0,1,Licence,Marié(e),1026,23,7,10,6,2,0,0,61
+4252,Petits budgets,4,47,45-54 ans,3,443750.0,1,Licence,Marié(e),301,11,4,6,1,1,0,0,73
+8432,Réguliers,2,22,Moins de 35 ans,1,544500.0,2,Licence,En couple,684,19,9,8,2,12,0,0,0
+6218,Réguliers,2,28,Moins de 35 ans,1,595940.0,1,Licence,Marié(e),499,16,8,7,1,1,1,1,74
+6905,Réguliers,2,43,35-44 ans,2,806850.0,0,Licence,En couple,1004,20,6,10,4,1,0,0,55
+5922,Petits budgets,4,22,Moins de 35 ans,1,403440.0,1,Doctorat,Marié(e),218,10,4,5,1,2,0,0,48
+3598,Réguliers,2,47,45-54 ans,3,627100.0,1,Licence,Marié(e),606,18,4,12,2,4,0,0,53
+6116,Petits budgets,4,48,45-54 ans,3,489850.0,1,Bac+2,Marié(e),75,5,1,3,1,1,0,0,13
+6263,Familles,3,34,Moins de 35 ans,1,353220.0,3,Licence,En couple,106,6,2,4,0,3,0,0,34
+10486,Réguliers,2,16,Moins de 35 ans,1,771420.0,0,Licence,Marié(e),990,16,4,8,4,1,0,0,54
+2410,Réguliers,2,26,Moins de 35 ans,1,816570.0,0,Licence,Célibataire,1097,15,3,8,4,1,0,0,69
+193,Petits budgets,4,37,35-44 ans,2,144210.0,0,Bac,Marié(e),16,3,1,2,0,1,1,1,81
+3363,Petits budgets,4,62,55-64 ans,4,201300.0,0,Bac+2,Marié(e),34,4,1,3,0,1,0,0,99
+8278,Réguliers,2,38,35-44 ans,2,742140.0,0,Doctorat,Marié(e),1711,15,8,5,2,1,0,0,3
+10660,Familles,3,25,Moins de 35 ans,1,667260.0,2,Master,Marié(e),438,14,8,4,2,3,1,1,61
+8686,Petits budgets,4,38,35-44 ans,2,237240.0,1,Bac,En couple,75,5,2,3,0,2,0,0,65
+1604,Petits budgets,4,35,35-44 ans,2,473530.0,1,Master,Marié(e),225,10,2,6,2,3,0,0,93
+5907,Familles,3,45,45-54 ans,3,334440.0,2,Master,Marié(e),18,3,1,2,0,1,0,0,24
+10669,Réguliers,2,21,Moins de 35 ans,1,543860.0,1,Licence,Marié(e),470,15,3,10,2,2,0,0,8
+2918,Familles,3,44,35-44 ans,2,285100.0,2,Licence,Divorcé(e),91,6,2,4,0,3,0,0,72
+5735,Premium,1,35,35-44 ans,2,906380.0,0,Master,Célibataire,2525,17,3,10,4,1,1,1,29
+359,Réguliers,2,59,55-64 ans,4,480700.0,1,Licence,En couple,504,16,8,6,2,3,0,0,33
+8387,Petits budgets,4,28,Moins de 35 ans,1,431400.0,1,Licence,Marié(e),235,10,4,5,1,1,0,0,68
+1829,Réguliers,2,38,35-44 ans,2,549590.0,1,Doctorat,Divorcé(e),1232,18,9,4,5,3,1,1,55
+3839,Familles,3,56,55-64 ans,4,150560.0,2,Bac,Célibataire,88,7,2,3,2,5,0,0,76
+9392,Petits budgets,4,21,Moins de 35 ans,1,269540.0,1,Licence,Célibataire,17,3,1,2,0,1,0,0,17
+2292,Petits budgets,4,57,55-64 ans,4,223270.0,1,Licence,Célibataire,24,4,1,3,0,1,0,0,94
+10466,Familles,3,40,35-44 ans,2,443930.0,2,Licence,Marié(e),60,5,1,4,0,2,0,0,86
+9855,Réguliers,2,20,Moins de 35 ans,1,620000.0,1,Doctorat,Célibataire,1020,25,6,13,6,1,1,1,25
+4088,Petits budgets,4,27,Moins de 35 ans,1,314970.0,1,Doctorat,En couple,155,8,3,4,1,2,0,0,22
+5231,Familles,3,41,35-44 ans,2,458940.0,2,Bac+2,Marié(e),51,4,1,3,0,1,0,0,15
+590,Réguliers,2,20,Moins de 35 ans,1,785790.0,0,Master,Divorcé(e),1812,15,5,4,6,1,0,1,35
+8732,Premium,1,36,35-44 ans,2,673690.0,1,Master,Veuf/Veuve,1461,21,7,10,4,4,2,1,81
+2315,Petits budgets,4,28,Moins de 35 ans,1,584010.0,1,Licence,Divorcé(e),96,5,1,2,2,1,0,0,55
+3515,Petits budgets,4,37,35-44 ans,2,623070.0,1,Licence,Célibataire,160,8,4,4,0,1,0,0,94
+2245,Familles,3,18,Moins de 35 ans,1,436410.0,2,Master,Marié(e),139,7,2,4,1,3,0,0,50
+6283,Réguliers,2,50,45-54 ans,3,638410.0,1,Master,Divorcé(e),908,21,9,9,3,1,0,0,64
+2246,Petits budgets,4,60,55-64 ans,4,468910.0,1,Bac+2,Marié(e),183,7,2,4,1,1,0,0,91
+6606,Réguliers,2,60,55-64 ans,4,700910.0,1,Master,Marié(e),1161,17,5,10,2,2,1,1,11
+5545,Réguliers,2,43,35-44 ans,2,780750.0,0,Doctorat,Marié(e),988,13,3,5,5,1,0,0,72
+7342,Réguliers,2,22,Moins de 35 ans,1,591840.0,1,Bac+2,Veuf/Veuve,1072,24,6,12,6,3,0,0,6
+837,Familles,3,44,35-44 ans,2,548090.0,2,Licence,Marié(e),174,8,2,5,1,4,0,0,0
+9500,Réguliers,2,17,Moins de 35 ans,1,581130.0,1,Licence,Marié(e),758,19,9,8,2,3,0,0,66
+3602,Petits budgets,4,17,Moins de 35 ans,1,514120.0,1,Master,Marié(e),195,9,3,4,2,2,0,0,42
+234,Petits budgets,4,27,Moins de 35 ans,1,152870.0,1,Licence,Divorcé(e),31,4,1,2,1,2,1,1,60
+2995,Réguliers,2,33,Moins de 35 ans,1,666360.0,0,Master,En couple,1084,16,3,9,4,1,0,0,64
+1118,Réguliers,2,44,35-44 ans,2,509650.0,1,Master,Marié(e),685,19,10,5,4,3,1,1,87
+7789,Premium,1,40,35-44 ans,2,846180.0,0,Doctorat,Marié(e),1672,25,6,10,9,1,1,1,96
+3068,Petits budgets,4,31,Moins de 35 ans,1,183510.0,0,Licence,Marié(e),43,5,2,3,0,1,0,0,1
+8955,Familles,3,26,Moins de 35 ans,1,404510.0,2,Doctorat,En couple,49,4,1,2,1,1,1,1,54
+945,Petits budgets,4,65,65 ans et plus,5,363170.0,1,Licence,En couple,133,7,3,4,0,2,0,0,53
+5644,Petits budgets,4,31,Moins de 35 ans,1,422130.0,1,Licence,En couple,363,13,5,7,1,2,1,1,96
+7192,Réguliers,2,32,Moins de 35 ans,1,657480.0,1,Licence,En couple,545,16,2,10,4,2,0,0,58
+2324,Réguliers,2,23,Moins de 35 ans,1,770440.0,1,Licence,En couple,1065,29,7,11,11,2,1,1,12
+697,Premium,1,46,45-54 ans,3,749180.0,0,Licence,En couple,2047,20,5,6,9,1,1,1,78
+3439,Familles,3,40,35-44 ans,2,567210.0,2,Licence,Marié(e),296,10,4,5,1,5,0,0,64
+1506,Familles,3,24,Moins de 35 ans,1,421600.0,2,Licence,Célibataire,140,7,2,4,1,4,0,1,26
+232,Réguliers,2,20,Moins de 35 ans,1,615590.0,1,Licence,Célibataire,530,16,4,10,2,1,0,0,8
+8876,Familles,3,40,35-44 ans,2,336290.0,2,Doctorat,En couple,152,8,3,4,1,5,0,0,49
+4500,Réguliers,2,39,35-44 ans,2,686820.0,0,Doctorat,En couple,1598,23,4,10,9,1,0,0,56
+9739,Petits budgets,4,26,Moins de 35 ans,1,343770.0,1,Licence,Célibataire,114,6,2,2,2,2,0,0,55
+10395,Petits budgets,4,58,55-64 ans,4,89400.0,1,Bac,Célibataire,101,7,3,3,1,3,0,0,25
+1176,Petits budgets,4,22,Moins de 35 ans,1,262280.0,1,Licence,Marié(e),25,3,1,2,0,1,0,0,50
+1627,Réguliers,2,31,Moins de 35 ans,1,772970.0,0,Bac+2,Divorcé(e),789,21,5,9,7,1,1,1,84
+938,Familles,3,57,55-64 ans,4,402110.0,2,Licence,Marié(e),87,5,2,2,1,2,1,1,30
+2740,Familles,3,30,Moins de 35 ans,1,334380.0,2,Doctorat,Veuf/Veuve,90,7,2,4,1,4,0,0,81
+257,Réguliers,2,38,35-44 ans,2,750320.0,1,Doctorat,Marié(e),1215,18,5,9,4,2,0,0,74
+4058,Réguliers,2,30,Moins de 35 ans,1,612840.0,0,Doctorat,Célibataire,811,21,11,8,2,1,1,1,76
+7736,Petits budgets,4,26,Moins de 35 ans,1,225180.0,1,Licence,Marié(e),61,5,2,2,1,2,1,1,36
+8210,Petits budgets,4,62,55-64 ans,4,547300.0,1,Master,Marié(e),405,13,4,8,1,5,0,0,64
+833,Familles,3,30,Moins de 35 ans,1,384520.0,2,Master,Marié(e),72,6,3,3,0,3,0,0,62
+6230,Familles,3,52,45-54 ans,3,444210.0,2,Licence,Divorcé(e),189,9,5,4,0,5,0,0,53
+7325,Petits budgets,4,25,Moins de 35 ans,1,381970.0,1,Doctorat,En couple,40,4,1,3,0,1,0,0,86
+1307,Petits budgets,4,24,Moins de 35 ans,1,419860.0,1,Licence,Divorcé(e),63,7,3,4,0,3,0,0,15
+1502,Petits budgets,4,17,Moins de 35 ans,1,284270.0,1,Licence,En couple,52,5,2,3,0,2,0,0,67
+6211,Petits budgets,4,39,35-44 ans,2,373950.0,1,Doctorat,En couple,39,4,1,3,0,1,0,0,47
+843,Réguliers,2,29,Moins de 35 ans,1,647220.0,1,Licence,Marié(e),805,21,8,11,2,4,0,0,47
+4174,Petits budgets,4,50,45-54 ans,3,552490.0,1,Master,En couple,130,7,2,4,1,1,0,0,81
+9757,Premium,1,32,Moins de 35 ans,1,849060.0,0,Licence,En couple,1631,23,5,12,6,1,3,1,98
+6918,Petits budgets,4,59,55-64 ans,4,286910.0,1,Licence,Marié(e),34,4,1,3,0,1,0,0,56
+286,Familles,3,23,Moins de 35 ans,1,442130.0,2,Licence,Célibataire,152,8,2,5,1,4,0,0,48
+11086,Petits budgets,4,50,45-54 ans,3,257070.0,1,Bac,Célibataire,21,4,1,3,0,1,0,0,18
+1921,Familles,3,45,45-54 ans,3,590620.0,3,Doctorat,Marié(e),71,5,2,3,0,2,0,0,74
+4138,Réguliers,2,44,35-44 ans,2,766240.0,1,Licence,Célibataire,899,22,5,7,10,1,1,1,68
+7718,Réguliers,2,48,45-54 ans,3,660000.0,0,Master,En couple,711,9,1,5,3,1,0,0,36
+1291,Petits budgets,4,44,35-44 ans,2,276830.0,1,Doctorat,En couple,351,12,6,4,2,4,0,0,90
+6862,Petits budgets,4,38,35-44 ans,2,17300.0,0,Licence,Divorcé(e),8,0,0,0,0,15,0,0,65
+4136,Petits budgets,4,22,Moins de 35 ans,1,75000.0,1,Bac,Célibataire,119,7,3,2,2,4,0,0,63
+803,Familles,3,18,Moins de 35 ans,1,405210.0,2,Licence,En couple,21,3,0,2,1,1,0,0,82
+4298,Petits budgets,4,55,55-64 ans,4,204270.0,1,Doctorat,En couple,10,3,1,2,0,1,0,0,63
+10833,Réguliers,2,37,35-44 ans,2,651060.0,1,Licence,Marié(e),973,24,8,13,3,3,1,1,55
+9606,Premium,1,46,45-54 ans,3,699690.0,0,Doctorat,Marié(e),1536,12,4,6,2,1,2,1,64
+8534,Réguliers,2,33,Moins de 35 ans,1,674330.0,2,Licence,Marié(e),992,24,6,13,5,4,1,1,51
+5153,Premium,1,21,Moins de 35 ans,1,777660.0,1,Doctorat,Marié(e),1529,32,11,11,10,2,1,1,97
+961,Réguliers,2,21,Moins de 35 ans,1,747160.0,1,Licence,Marié(e),860,15,7,5,3,2,0,0,92
+5011,Réguliers,2,40,35-44 ans,2,681180.0,1,Licence,Divorcé(e),928,21,8,4,9,2,0,0,51
+6653,Familles,3,31,Moins de 35 ans,1,551580.0,2,Doctorat,Marié(e),418,14,7,5,2,4,0,1,72
+9094,Réguliers,2,24,Moins de 35 ans,1,629720.0,1,Bac+2,Marié(e),587,14,7,3,4,2,0,1,39
+810,Réguliers,2,33,Moins de 35 ans,1,741900.0,1,Licence,Marié(e),641,17,4,11,2,2,0,0,49
+5493,Familles,3,20,Moins de 35 ans,1,393560.0,2,Licence,Marié(e),23,3,1,2,0,1,1,1,21
+2147,Premium,1,36,35-44 ans,2,766530.0,0,Licence,En couple,2279,22,4,11,7,1,2,1,91
+5107,Familles,3,26,Moins de 35 ans,1,358600.0,2,Doctorat,Divorcé(e),49,4,1,2,1,2,1,1,37
+3979,Premium,1,46,45-54 ans,3,906870.0,0,Doctorat,Divorcé(e),1779,16,6,8,2,1,1,1,98
+6049,Premium,1,27,Moins de 35 ans,1,734500.0,0,Master,En couple,1804,26,7,11,8,1,2,1,85
+8147,Familles,3,32,Moins de 35 ans,1,314540.0,2,Licence,Marié(e),48,5,2,3,0,3,0,0,40
+1857,Familles,3,16,Moins de 35 ans,1,471390.0,2,Licence,Célibataire,83,5,2,2,1,2,0,1,2
+3910,Premium,1,20,Moins de 35 ans,1,838290.0,0,Licence,Divorcé(e),1862,17,4,6,7,0,3,1,78
+5207,Réguliers,2,30,Moins de 35 ans,1,533780.0,2,Doctorat,Marié(e),793,19,9,6,4,10,0,1,41
+11114,Petits budgets,4,33,Moins de 35 ans,1,196560.0,1,Licence,En couple,84,6,2,3,1,3,0,0,94
+5429,Petits budgets,4,37,35-44 ans,2,455790.0,1,Doctorat,Marié(e),183,9,4,4,1,1,0,0,10
+9400,Réguliers,2,26,Moins de 35 ans,1,854850.0,0,Bac+2,Célibataire,1383,18,6,6,6,1,0,0,73
+1740,Réguliers,2,40,35-44 ans,2,559560.0,0,Licence,Marié(e),999,14,7,4,3,2,1,1,22
+7488,Réguliers,2,49,45-54 ans,3,641910.0,1,Master,Célibataire,825,21,5,13,3,3,0,0,30
+195,Petits budgets,4,45,45-54 ans,3,388080.0,1,Licence,Célibataire,246,10,5,4,1,4,1,1,21
+635,Familles,3,18,Moins de 35 ans,1,571830.0,2,Master,Marié(e),610,17,9,7,1,8,0,0,51
+7527,Petits budgets,4,33,Moins de 35 ans,1,237480.0,1,Master,Divorcé(e),76,6,2,3,1,3,0,0,97
+10319,Réguliers,2,21,Moins de 35 ans,1,663030.0,1,Licence,Marié(e),1286,18,3,11,4,4,1,1,56
+2296,Petits budgets,4,25,Moins de 35 ans,1,373680.0,1,Master,Marié(e),30,3,1,2,0,1,1,1,4
+10637,Familles,3,63,55-64 ans,4,408000.0,3,Licence,Marié(e),99,6,3,3,0,2,0,0,77
+2931,Premium,1,22,Moins de 35 ans,1,718470.0,0,Licence,Divorcé(e),1192,22,6,9,7,0,1,1,95
+907,Petits budgets,4,33,Moins de 35 ans,1,461490.0,1,Licence,Marié(e),362,13,5,7,1,5,0,0,36
+3698,Premium,1,37,35-44 ans,2,786870.0,0,Licence,En couple,2130,18,4,8,6,1,1,1,13
+9516,Premium,1,41,35-44 ans,2,491180.0,0,Bac+2,Divorcé(e),1229,26,9,10,7,2,2,1,90
+679,Familles,3,35,35-44 ans,2,376330.0,2,Doctorat,Marié(e),38,4,1,3,0,2,0,0,49
+7384,Petits budgets,4,16,Moins de 35 ans,1,397670.0,0,Master,En couple,485,15,7,7,1,2,0,0,18
+5043,Petits budgets,4,28,Moins de 35 ans,1,269970.0,0,Bac,Marié(e),434,11,4,5,2,2,0,0,89
+5267,Petits budgets,4,34,Moins de 35 ans,1,339860.0,1,Licence,Divorcé(e),44,4,1,3,0,1,0,0,43
+339,Réguliers,2,20,Moins de 35 ans,1,570910.0,1,Doctorat,Marié(e),496,16,9,5,2,2,1,1,82
+2516,Familles,3,28,Moins de 35 ans,1,468310.0,2,Bac+2,Marié(e),78,5,1,2,2,2,0,0,84
+9010,Premium,1,18,Moins de 35 ans,1,831510.0,0,Master,Marié(e),2346,22,5,10,7,1,3,1,80
+378,Réguliers,2,20,Moins de 35 ans,1,525310.0,0,Licence,Marié(e),794,19,7,10,2,2,0,0,68
+4808,Petits budgets,4,30,Moins de 35 ans,1,157590.0,0,Licence,Marié(e),17,3,1,2,0,1,0,0,12
+5068,Petits budgets,4,22,Moins de 35 ans,1,228040.0,1,Licence,Célibataire,26,4,2,2,0,1,0,0,75
+7628,Petits budgets,4,36,35-44 ans,2,430500.0,1,Bac+2,Marié(e),76,6,2,4,0,2,0,0,10
+7128,Familles,3,40,35-44 ans,2,429970.0,2,Doctorat,Célibataire,15,3,1,2,0,1,0,0,91
+2811,Familles,3,46,45-54 ans,3,489180.0,2,Doctorat,Célibataire,62,5,1,4,0,2,0,0,21
+3551,Petits budgets,4,24,Moins de 35 ans,1,600330.0,1,Master,En couple,198,8,2,5,1,2,0,0,28
+1663,Petits budgets,4,23,Moins de 35 ans,1,340430.0,1,Doctorat,En couple,49,4,2,2,0,1,0,0,97
+5543,Réguliers,2,21,Moins de 35 ans,1,578110.0,1,Licence,En couple,802,20,7,11,2,5,1,1,49
+1577,Premium,1,38,35-44 ans,2,785690.0,0,Licence,Marié(e),1736,14,4,4,6,1,1,1,14
+10641,Familles,3,41,35-44 ans,2,75000.0,2,Licence,Célibataire,57,6,2,3,1,4,0,0,5
+6024,Premium,1,56,55-64 ans,4,943840.0,0,Licence,En couple,2302,18,5,5,8,0,3,1,62
+1878,Petits budgets,4,19,Moins de 35 ans,1,231480.0,0,Bac+2,Marié(e),37,5,2,3,0,1,0,0,83
+3099,Familles,3,35,35-44 ans,2,442670.0,2,Licence,Divorcé(e),310,11,5,4,2,5,0,0,48
+6055,Premium,1,41,35-44 ans,2,716260.0,0,Licence,Marié(e),1305,18,5,8,5,1,1,1,94
+5841,Réguliers,2,50,45-54 ans,3,608940.0,1,Licence,En couple,832,21,10,8,3,5,0,0,61
+3972,Familles,3,41,35-44 ans,2,502000.0,2,Licence,En couple,401,13,7,5,1,6,0,0,70
+4394,Premium,1,46,45-54 ans,3,810510.0,0,Doctorat,Marié(e),1501,22,5,12,5,1,2,1,43
+5758,Premium,1,28,Moins de 35 ans,1,651690.0,0,Licence,Marié(e),1189,27,10,13,4,1,4,1,23
+6658,Réguliers,2,47,45-54 ans,3,598680.0,1,Licence,En couple,1194,25,11,12,2,7,0,0,37
+4603,Réguliers,2,20,Moins de 35 ans,1,656950.0,1,Doctorat,Marié(e),656,19,5,10,4,2,0,0,50
+8427,Réguliers,2,52,45-54 ans,3,648570.0,0,Master,Célibataire,1540,22,7,10,5,1,0,0,78
+10260,Petits budgets,4,35,35-44 ans,2,451430.0,1,Master,En couple,311,12,6,5,1,3,0,0,74
+7143,Réguliers,2,47,45-54 ans,3,748050.0,1,Bac+2,En couple,820,21,4,10,7,5,0,0,14
+8789,Petits budgets,4,32,Moins de 35 ans,1,590600.0,1,Bac+2,Marié(e),274,11,3,7,1,3,0,0,77
+6197,Familles,3,38,35-44 ans,2,272380.0,2,Doctorat,Célibataire,57,6,3,3,0,3,0,0,39
+4554,Petits budgets,4,34,Moins de 35 ans,1,470090.0,1,Licence,En couple,448,13,3,8,2,4,0,0,89
+4937,Familles,3,42,35-44 ans,2,460940.0,2,Bac+2,Marié(e),44,4,1,3,0,1,0,0,62
+1920,Familles,3,20,Moins de 35 ans,1,403210.0,2,Licence,Marié(e),102,6,3,3,0,2,0,0,59
+8749,Petits budgets,4,19,Moins de 35 ans,1,372350.0,1,Licence,En couple,61,4,1,2,1,1,0,0,68
+1650,Réguliers,2,25,Moins de 35 ans,1,818430.0,0,Master,Marié(e),1643,26,5,12,9,1,0,0,13
+10377,Petits budgets,4,22,Moins de 35 ans,1,466920.0,1,Master,En couple,397,12,6,5,1,3,0,0,37
+9206,Réguliers,2,50,45-54 ans,3,773820.0,1,Licence,En couple,1121,24,5,12,7,2,1,1,36
+10971,Familles,3,24,Moins de 35 ans,1,377740.0,2,Licence,Célibataire,473,12,7,3,2,4,1,1,28
+6398,Petits budgets,4,61,55-64 ans,4,183930.0,1,Bac,Marié(e),50,6,3,3,0,2,0,0,2
+9212,Réguliers,2,28,Moins de 35 ans,1,728280.0,1,Master,Marié(e),1678,22,6,13,3,6,0,0,17
+7937,Petits budgets,4,23,Moins de 35 ans,1,247110.0,0,Licence,Marié(e),58,6,3,3,0,1,0,0,86
+839,Petits budgets,4,45,45-54 ans,3,455030.0,1,Doctorat,Marié(e),170,8,3,4,1,1,0,0,54
+4246,Petits budgets,4,39,35-44 ans,2,65600.0,0,Master,Célibataire,373,2,1,1,0,0,0,0,2
+158,Premium,1,33,Moins de 35 ans,1,716040.0,0,Doctorat,En couple,1196,16,8,5,3,1,1,1,3
+4832,Petits budgets,4,35,35-44 ans,2,272440.0,1,Licence,Marié(e),101,6,2,2,2,2,0,0,84
+5621,Familles,3,42,35-44 ans,2,487520.0,2,Licence,Marié(e),316,12,6,5,1,5,0,1,8
+1945,Premium,1,25,Moins de 35 ans,1,714340.0,1,Licence,Marié(e),1400,18,7,7,4,3,2,1,4
+5147,Réguliers,2,65,65 ans et plus,5,908420.0,0,Licence,Célibataire,1424,26,4,13,9,1,0,0,57
+2535,Premium,1,61,55-64 ans,4,880970.0,1,Master,Marié(e),844,19,6,8,5,1,3,1,24
+11039,Petits budgets,4,38,35-44 ans,2,519480.0,1,Licence,Marié(e),311,11,5,4,2,2,0,0,51
+9495,Réguliers,2,24,Moins de 35 ans,1,718530.0,0,Licence,En couple,1149,16,2,6,8,1,0,0,29
+9635,Petits budgets,4,40,35-44 ans,2,358760.0,0,Master,Marié(e),129,7,3,3,1,1,0,0,13
+2173,Petits budgets,4,20,Moins de 35 ans,1,400490.0,1,Licence,Veuf/Veuve,32,4,1,3,0,1,0,0,23
+942,Petits budgets,4,17,Moins de 35 ans,1,396600.0,1,Licence,Célibataire,299,11,7,3,1,3,0,1,36
+9386,Petits budgets,4,25,Moins de 35 ans,1,501270.0,1,Licence,En couple,320,12,5,6,1,1,1,1,88
+5510,Petits budgets,4,32,Moins de 35 ans,1,432630.0,1,Master,Marié(e),441,13,5,6,2,3,0,0,2
+873,Réguliers,2,50,45-54 ans,3,628450.0,2,Master,Marié(e),1178,17,3,10,4,11,1,1,3
+2253,Petits budgets,4,42,35-44 ans,2,189290.0,0,Licence,Marié(e),85,5,1,4,0,1,0,0,15
+5181,Petits budgets,4,43,35-44 ans,2,243670.0,1,Bac,Célibataire,24,3,1,2,0,1,0,0,58
+979,Petits budgets,4,31,Moins de 35 ans,1,332490.0,1,Licence,Célibataire,112,6,2,3,1,2,0,0,11
+10390,Petits budgets,4,28,Moins de 35 ans,1,268870.0,1,Bac+2,Marié(e),30,4,1,3,0,1,0,0,27
+4698,Réguliers,2,29,Moins de 35 ans,1,501500.0,0,Doctorat,Marié(e),410,14,5,7,2,2,0,0,32
+7793,Réguliers,2,63,55-64 ans,4,620610.0,1,Licence,En couple,800,21,10,7,4,3,1,1,12
+1745,Réguliers,2,18,Moins de 35 ans,1,856960.0,0,Doctorat,Divorcé(e),1313,19,4,9,6,1,0,1,88
+10590,Réguliers,2,50,45-54 ans,3,765420.0,0,Doctorat,En couple,1483,22,4,10,8,1,0,0,91
+5080,Réguliers,2,36,35-44 ans,2,705150.0,0,Licence,Célibataire,1258,16,6,4,6,1,0,1,12
+8369,Petits budgets,4,31,Moins de 35 ans,1,182270.0,1,Licence,En couple,28,3,0,2,1,1,0,0,21
+5232,Petits budgets,4,42,35-44 ans,2,691390.0,1,Licence,Marié(e),227,10,4,5,1,1,0,0,23
+2407,Premium,1,33,Moins de 35 ans,1,691090.0,0,Licence,Marié(e),1555,19,6,7,6,1,1,1,10
+3834,Réguliers,2,50,45-54 ans,3,696270.0,1,Licence,Célibataire,861,21,8,11,2,2,0,0,35
+7912,Petits budgets,4,53,45-54 ans,3,381360.0,1,Licence,Marié(e),103,6,3,2,1,2,1,1,69
+7712,Réguliers,2,31,Moins de 35 ans,1,621590.0,0,Doctorat,Célibataire,634,18,6,10,2,1,0,0,68
+1065,Réguliers,2,26,Moins de 35 ans,1,806950.0,0,Licence,Célibataire,1918,18,5,5,8,1,0,0,85
+7275,Familles,3,36,35-44 ans,2,333160.0,2,Master,Célibataire,131,7,2,4,1,3,0,0,34
+1343,Familles,3,54,45-54 ans,3,585540.0,2,Licence,En couple,586,16,8,6,2,6,0,0,55
+1384,Petits budgets,4,24,Moins de 35 ans,1,172560.0,1,Bac,Marié(e),62,5,2,2,1,2,1,1,10
+9967,Familles,3,38,35-44 ans,2,530340.0,2,Licence,Divorcé(e),447,14,6,7,1,8,0,0,30
+6181,Réguliers,2,38,35-44 ans,2,522030.0,0,Bac+2,En couple,939,26,8,11,7,1,0,0,36
+10507,Réguliers,2,42,35-44 ans,2,596010.0,1,Bac+2,Divorcé(e),797,11,2,7,2,4,1,1,14
+2674,Réguliers,2,22,Moins de 35 ans,1,751540.0,1,Master,Célibataire,1143,15,6,6,3,1,0,1,79
+2698,Petits budgets,4,41,35-44 ans,2,470250.0,1,Licence,Célibataire,415,14,6,5,3,3,0,0,52
+3231,Petits budgets,4,54,45-54 ans,3,379710.0,1,Licence,Marié(e),30,4,1,3,0,1,0,0,97
+4096,Petits budgets,4,23,Moins de 35 ans,1,413350.0,1,Master,Divorcé(e),187,9,4,4,1,3,0,0,24
+10476,Petits budgets,4,25,Moins de 35 ans,1,672670.0,1,Licence,Marié(e),251,10,3,5,2,1,0,0,0
+5948,Petits budgets,4,60,55-64 ans,4,573380.0,1,Licence,Célibataire,237,10,4,5,1,2,0,0,96
+9140,Familles,3,23,Moins de 35 ans,1,505230.0,2,Bac+2,En couple,91,6,2,4,0,2,0,0,89
+10258,Familles,3,49,45-54 ans,3,357910.0,3,Master,Célibataire,35,4,1,3,0,2,0,0,94
+5675,Réguliers,2,33,Moins de 35 ans,1,506110.0,1,Doctorat,Divorcé(e),493,16,4,7,5,6,1,1,98
+4743,Réguliers,2,25,Moins de 35 ans,1,562420.0,1,Doctorat,Marié(e),971,23,8,11,4,5,0,0,72
+8805,Petits budgets,4,50,45-54 ans,3,489040.0,1,Licence,Célibataire,371,13,7,4,2,4,0,0,1
+1542,Familles,3,31,Moins de 35 ans,1,562430.0,3,Licence,Célibataire,396,14,4,8,2,6,0,0,26
+6770,Petits budgets,4,34,Moins de 35 ans,1,213550.0,1,Licence,Marié(e),68,5,2,2,1,2,1,1,5
+8773,Petits budgets,4,29,Moins de 35 ans,1,574200.0,1,Master,En couple,322,12,5,6,1,3,1,1,22
+10420,Petits budgets,4,23,Moins de 35 ans,1,463900.0,1,Master,Divorcé(e),222,9,4,3,2,1,0,0,56
+7514,Familles,3,30,Moins de 35 ans,1,543420.0,2,Bac+2,En couple,177,8,3,4,1,4,0,0,74
+793,Petits budgets,4,39,35-44 ans,2,208950.0,1,Licence,Marié(e),45,5,2,3,0,1,0,0,24
+10909,Premium,1,27,Moins de 35 ans,1,923440.0,0,Licence,Marié(e),1899,20,5,5,10,0,2,1,9
+8702,Familles,3,22,Moins de 35 ans,1,269070.0,2,Bac+2,En couple,22,4,1,3,0,2,0,0,10
+4791,Familles,3,60,55-64 ans,4,449640.0,2,Licence,En couple,41,4,1,3,0,1,0,0,35
+2963,Réguliers,2,32,Moins de 35 ans,1,755070.0,0,Licence,En couple,1440,20,8,6,6,1,0,0,56
+8216,Familles,3,25,Moins de 35 ans,1,537610.0,2,Master,Marié(e),325,11,4,3,4,6,0,0,7
+8140,Petits budgets,4,20,Moins de 35 ans,1,226820.0,1,Licence,En couple,95,7,2,4,1,3,0,0,51
+10146,Petits budgets,4,23,Moins de 35 ans,1,388870.0,1,Doctorat,En couple,42,4,1,3,0,1,0,0,17
+5289,Familles,3,34,Moins de 35 ans,1,416580.0,2,Bac+2,Célibataire,72,4,1,2,1,2,0,0,30
+2587,Petits budgets,4,28,Moins de 35 ans,1,297910.0,1,Doctorat,Marié(e),20,5,2,3,0,2,0,0,21
+4405,Réguliers,2,48,45-54 ans,3,639150.0,2,Master,Marié(e),789,21,6,12,3,2,0,0,2
+8663,Familles,3,31,Moins de 35 ans,1,399960.0,2,Licence,Divorcé(e),15,3,1,2,0,1,0,0,85
+2589,Petits budgets,4,25,Moins de 35 ans,1,267590.0,1,Licence,Divorcé(e),59,6,2,3,1,2,0,0,65
+3421,Réguliers,2,37,35-44 ans,2,638410.0,1,Master,Divorcé(e),908,21,9,9,3,1,0,0,64
+10490,Familles,3,41,35-44 ans,2,510390.0,2,Doctorat,Marié(e),417,12,6,4,2,2,0,0,11
+4094,Familles,3,23,Moins de 35 ans,1,605440.0,2,Licence,Marié(e),289,11,5,5,1,4,0,0,92
+9958,Réguliers,2,23,Moins de 35 ans,1,656850.0,1,Licence,Marié(e),769,20,9,9,2,1,0,0,54
+2534,Petits budgets,4,18,Moins de 35 ans,1,377160.0,1,Licence,Marié(e),188,8,4,3,1,2,0,0,4
+4188,Petits budgets,4,43,35-44 ans,2,368640.0,1,Licence,Célibataire,354,11,5,4,2,3,0,1,53
+6613,Réguliers,2,39,35-44 ans,2,445110.0,1,Master,Marié(e),727,20,8,8,4,6,0,0,39
+10827,Familles,3,32,Moins de 35 ans,1,369470.0,2,Doctorat,Marié(e),146,7,3,4,0,4,0,0,49
+5491,Petits budgets,4,48,45-54 ans,3,473520.0,1,Master,En couple,319,12,6,5,1,4,0,0,70
+8402,Réguliers,2,46,45-54 ans,3,670870.0,1,Master,Marié(e),794,20,7,8,5,2,0,0,40
+8783,Réguliers,2,36,35-44 ans,2,570450.0,1,Licence,Marié(e),454,15,4,9,2,3,0,0,40
+10010,Familles,3,50,45-54 ans,3,369570.0,2,Doctorat,Divorcé(e),152,7,3,2,2,4,0,1,43
+618,Réguliers,2,24,Moins de 35 ans,1,693890.0,1,Doctorat,Marié(e),797,21,7,12,2,1,0,0,17
+9121,Premium,1,21,Moins de 35 ans,1,801340.0,1,Licence,Marié(e),1690,14,5,6,3,2,3,1,40
+361,Familles,3,26,Moins de 35 ans,1,431420.0,2,Master,Marié(e),20,3,1,2,0,1,0,0,84
+4310,Premium,1,19,Moins de 35 ans,1,805890.0,0,Licence,Marié(e),1428,20,5,5,10,1,1,1,25
+2678,Petits budgets,4,34,Moins de 35 ans,1,344120.0,1,Licence,Célibataire,209,8,5,3,0,3,0,0,62
+6376,Réguliers,2,56,55-64 ans,4,575370.0,1,Licence,Célibataire,545,15,4,8,3,4,0,0,83
+524,Petits budgets,4,18,Moins de 35 ans,1,226340.0,0,Bac,En couple,96,5,2,2,1,1,0,0,47
+10341,Petits budgets,4,21,Moins de 35 ans,1,513150.0,0,Licence,En couple,222,9,2,5,2,1,0,0,45
+5654,Familles,3,32,Moins de 35 ans,1,360260.0,3,Licence,Marié(e),61,5,2,3,0,2,0,0,34
+4098,Familles,3,56,55-64 ans,4,246390.0,2,Licence,Marié(e),44,6,2,4,0,3,0,0,3
+5824,Familles,3,27,Moins de 35 ans,1,345780.0,3,Doctorat,En couple,8,3,1,2,0,1,0,0,1
+7000,Réguliers,2,34,Moins de 35 ans,1,657040.0,0,Bac+2,Célibataire,817,22,2,10,10,1,0,0,18
+2561,Réguliers,2,18,Moins de 35 ans,1,638100.0,1,Licence,Célibataire,1371,19,4,12,3,4,1,1,45
+5229,Petits budgets,4,22,Moins de 35 ans,1,541320.0,1,Doctorat,En couple,42,4,1,3,0,1,0,0,81
+4086,Petits budgets,4,63,55-64 ans,4,186900.0,0,Licence,Marié(e),60,4,1,2,1,1,0,0,77
+2428,Petits budgets,4,59,55-64 ans,4,281640.0,1,Licence,Marié(e),78,6,2,4,0,3,0,0,23
+8254,Petits budgets,4,16,Moins de 35 ans,1,345960.0,1,Doctorat,Marié(e),23,3,1,2,0,1,0,0,48
+2836,Petits budgets,4,58,55-64 ans,4,432690.0,1,Doctorat,Marié(e),19,3,1,2,0,1,0,0,61
+8418,Familles,3,38,35-44 ans,2,387410.0,2,Bac+2,Célibataire,61,5,2,3,0,2,0,0,60
+1362,Petits budgets,4,50,45-54 ans,3,319070.0,0,Licence,Célibataire,449,13,6,6,1,1,0,0,75
+7152,Petits budgets,4,32,Moins de 35 ans,1,271000.0,1,Master,Marié(e),37,4,1,3,0,1,0,0,64
+10033,Petits budgets,4,34,Moins de 35 ans,1,311630.0,1,Bac+2,Divorcé(e),38,4,1,3,0,1,0,0,54
+9349,Premium,1,33,Moins de 35 ans,1,925330.0,0,Licence,Marié(e),1131,22,6,11,5,1,2,1,84
+274,Familles,3,39,35-44 ans,2,348530.0,2,Licence,Célibataire,34,5,2,3,0,2,0,0,75
+3388,Familles,3,22,Moins de 35 ans,1,708440.0,2,Licence,Divorcé(e),294,12,6,5,1,5,0,0,16
+922,Familles,3,17,Moins de 35 ans,1,310860.0,2,Bac+2,Marié(e),48,4,1,2,1,2,1,1,79
+8588,Familles,3,27,Moins de 35 ans,1,605440.0,2,Licence,Marié(e),289,11,5,5,1,4,0,0,92
+2518,Petits budgets,4,41,35-44 ans,2,204910.0,0,Bac+2,En couple,30,3,0,2,1,1,0,0,16
+574,Petits budgets,4,24,Moins de 35 ans,1,425230.0,0,Licence,Marié(e),125,6,1,4,1,1,0,0,96
+3220,Petits budgets,4,39,35-44 ans,2,399220.0,1,Licence,Marié(e),156,7,3,4,0,2,0,0,30
+5967,Familles,3,60,55-64 ans,4,334020.0,2,Licence,En couple,70,6,2,3,1,3,0,0,60
+1183,Familles,3,20,Moins de 35 ans,1,364080.0,2,Master,Marié(e),22,3,1,2,0,1,0,0,11
+6856,Petits budgets,4,39,35-44 ans,2,216450.0,1,Licence,En couple,65,6,3,3,0,3,0,1,75
+4530,Premium,1,31,Moins de 35 ans,1,784270.0,0,Master,Veuf/Veuve,1930,20,3,10,7,3,1,1,36
+1553,Premium,1,50,45-54 ans,3,826570.0,0,Licence,En couple,2283,22,7,10,5,1,2,1,71
+4682,Petits budgets,4,23,Moins de 35 ans,1,518760.0,0,Licence,Marié(e),310,12,2,8,2,1,0,0,88
+8204,Réguliers,2,40,35-44 ans,2,780410.0,0,Bac+2,Marié(e),1319,17,4,9,4,1,0,0,93
+5221,Réguliers,2,48,45-54 ans,3,528520.0,1,Licence,Marié(e),879,22,10,5,7,4,1,1,93
+1232,Réguliers,2,57,55-64 ans,4,700380.0,0,Doctorat,En couple,1244,16,4,8,4,1,0,0,54
+1927,Réguliers,2,40,35-44 ans,2,694010.0,1,Bac+2,En couple,690,13,4,5,4,4,0,0,41
+5788,Petits budgets,4,33,Moins de 35 ans,1,460530.0,1,Licence,En couple,209,9,3,4,2,3,0,0,46
+6652,Réguliers,2,37,35-44 ans,2,773430.0,0,Licence,Marié(e),1134,16,3,9,4,1,0,0,28
+6246,Réguliers,2,50,45-54 ans,3,738920.0,0,Licence,Célibataire,1507,22,3,8,11,1,0,1,40
+5975,Petits budgets,4,36,35-44 ans,2,403040.0,1,Doctorat,Célibataire,57,5,2,3,0,1,0,0,82
+6875,Petits budgets,4,17,Moins de 35 ans,1,327270.0,0,Doctorat,En couple,529,15,7,5,3,2,0,0,38
+4399,Réguliers,2,56,55-64 ans,4,686950.0,0,Licence,En couple,1091,15,4,7,4,1,0,0,3
+4042,Petits budgets,4,40,35-44 ans,2,433000.0,1,Licence,Divorcé(e),180,8,4,4,0,3,0,1,87
+2157,Familles,3,39,35-44 ans,2,262900.0,2,Licence,En couple,77,6,2,4,0,4,0,0,49
+10133,Premium,1,24,Moins de 35 ans,1,937900.0,0,Licence,Célibataire,2349,25,6,12,7,0,3,1,16
+2525,Petits budgets,4,39,35-44 ans,2,384100.0,0,Doctorat,Marié(e),534,16,5,9,2,2,0,1,65
+8233,Réguliers,2,30,Moins de 35 ans,1,648660.0,1,Master,Veuf/Veuve,556,17,7,7,3,4,1,1,9
+9483,Réguliers,2,39,35-44 ans,2,579570.0,1,Licence,En couple,637,18,4,8,6,7,0,0,24
+2945,Familles,3,21,Moins de 35 ans,1,460150.0,2,Doctorat,En couple,46,4,1,3,0,1,2,1,25
+10403,Petits budgets,4,39,35-44 ans,2,165310.0,1,Licence,En couple,44,6,3,3,0,3,0,0,43
+5074,Petits budgets,4,65,65 ans et plus,5,280720.0,1,Master,Marié(e),47,4,1,3,0,1,0,0,10
+10524,Réguliers,2,19,Moins de 35 ans,1,494760.0,1,Master,Divorcé(e),795,18,2,5,11,4,0,0,29
+4690,Réguliers,2,61,55-64 ans,4,507250.0,1,Licence,Marié(e),586,17,8,8,1,4,0,0,45
+7521,Premium,1,30,Moins de 35 ans,1,838440.0,0,Licence,En couple,1574,19,4,11,4,1,1,1,57
+7196,Familles,3,50,45-54 ans,3,411450.0,2,Doctorat,Marié(e),13,3,0,3,0,1,0,0,20
+4406,Réguliers,2,45,45-54 ans,3,674190.0,1,Licence,En couple,1471,21,9,8,4,4,0,0,29
+9672,Familles,3,36,35-44 ans,2,231620.0,2,Bac+2,Marié(e),65,5,1,3,1,3,0,0,82
+4864,Petits budgets,4,43,35-44 ans,2,343800.0,1,Licence,Marié(e),175,8,4,3,1,4,0,0,68
+4706,Petits budgets,4,51,45-54 ans,3,347040.0,1,Licence,Célibataire,40,4,1,3,0,1,0,0,65
+4070,Premium,1,30,Moins de 35 ans,1,948710.0,2,Doctorat,Marié(e),1078,17,8,4,5,1,2,1,99
+25,Réguliers,2,28,Moins de 35 ans,1,651480.0,1,Licence,Marié(e),1115,19,6,7,6,2,0,0,9
+3697,Petits budgets,4,39,35-44 ans,2,398980.0,1,Licence,En couple,134,7,3,4,0,2,0,0,20
+217,Réguliers,2,46,45-54 ans,3,648570.0,0,Master,Célibataire,1540,22,7,10,5,1,0,0,78
+4220,Petits budgets,4,44,35-44 ans,2,598920.0,1,Doctorat,Marié(e),87,6,2,3,1,1,0,0,26
+5286,Petits budgets,4,46,45-54 ans,3,410200.0,0,Master,Célibataire,217,9,3,4,2,1,0,0,68
+9559,Réguliers,2,31,Moins de 35 ans,1,570720.0,1,Doctorat,Marié(e),1034,25,7,13,5,2,1,1,79
+2849,Réguliers,2,47,45-54 ans,3,604740.0,1,Licence,Célibataire,1180,24,10,12,2,7,0,0,25
+7787,Réguliers,2,21,Moins de 35 ans,1,628070.0,1,Licence,En couple,819,20,5,12,3,3,0,0,83
+3102,Petits budgets,4,35,35-44 ans,2,194140.0,1,Bac+2,En couple,32,4,1,3,0,1,0,0,32
+5868,Petits budgets,4,16,Moins de 35 ans,1,191070.0,1,Licence,Marié(e),46,4,1,3,0,2,0,0,49
+8370,Réguliers,2,27,Moins de 35 ans,1,754840.0,1,Bac+2,En couple,1159,16,7,6,3,2,0,0,50
+9988,Réguliers,2,29,Moins de 35 ans,1,703790.0,1,Master,Célibataire,860,22,6,13,3,3,0,0,84
+2939,Réguliers,2,30,Moins de 35 ans,1,794190.0,0,Master,En couple,1631,14,4,4,6,1,0,0,96
+5529,Familles,3,40,35-44 ans,2,640140.0,3,Doctorat,En couple,444,15,8,5,2,7,1,1,56
+9743,Premium,1,29,Moins de 35 ans,1,769980.0,1,Licence,Marié(e),1910,27,11,8,8,2,1,1,85
+5763,Petits budgets,4,31,Moins de 35 ans,1,498540.0,1,Master,En couple,380,13,6,5,2,5,0,0,63
+3478,Réguliers,2,25,Moins de 35 ans,1,605850.0,2,Doctorat,Marié(e),736,20,7,9,4,10,0,1,17
+7494,Familles,3,29,Moins de 35 ans,1,428730.0,2,Doctorat,Divorcé(e),269,11,6,4,1,4,0,0,11
+1763,Premium,1,25,Moins de 35 ans,1,876790.0,0,Licence,En couple,2524,28,7,10,11,1,3,1,62
+7250,Réguliers,2,20,Moins de 35 ans,1,578670.0,1,Licence,En couple,612,18,7,9,2,7,0,0,48
+2005,Petits budgets,4,37,35-44 ans,2,357650.0,1,Licence,Marié(e),75,6,2,4,0,2,0,0,86
+10770,Réguliers,2,39,35-44 ans,2,654920.0,0,Licence,Marié(e),1045,24,4,13,7,2,0,0,73
+6885,Petits budgets,4,37,35-44 ans,2,329520.0,1,Licence,Divorcé(e),55,5,2,3,0,1,0,0,36
+2072,Réguliers,2,32,Moins de 35 ans,1,533740.0,1,Doctorat,En couple,1064,15,4,9,2,6,1,1,34
+9463,Réguliers,2,29,Moins de 35 ans,1,717060.0,1,Licence,En couple,1443,21,9,7,5,4,0,0,16
+6318,Réguliers,2,49,45-54 ans,3,684870.0,0,Licence,Marié(e),1366,29,9,13,7,1,0,0,48
+4093,Familles,3,34,Moins de 35 ans,1,532530.0,2,Master,En couple,436,12,4,5,3,7,0,0,61
+5751,Petits budgets,4,33,Moins de 35 ans,1,311630.0,1,Bac+2,Divorcé(e),38,4,1,3,0,1,0,0,54
+3340,Petits budgets,4,17,Moins de 35 ans,1,420140.0,1,Licence,Marié(e),436,14,7,6,1,6,0,1,56
+3594,Réguliers,2,28,Moins de 35 ans,1,541080.0,2,Master,Marié(e),747,19,8,9,2,13,0,0,74
+3584,Premium,1,29,Moins de 35 ans,1,496670.0,0,Doctorat,Célibataire,1396,20,5,5,10,2,1,1,35
+3643,Réguliers,2,30,Moins de 35 ans,1,632060.0,0,Master,Marié(e),928,13,4,6,3,1,1,1,65
+851,Familles,3,36,35-44 ans,2,571360.0,2,Master,Marié(e),642,17,5,10,2,9,0,0,48
+7706,Réguliers,2,34,Moins de 35 ans,1,467720.0,1,Bac+2,En couple,1048,24,11,5,8,6,1,1,88
+3967,Réguliers,2,37,35-44 ans,2,789310.0,0,Doctorat,Marié(e),943,23,2,13,8,1,0,0,19
+10128,Réguliers,2,44,35-44 ans,2,539770.0,1,Licence,En couple,907,22,5,12,5,5,0,0,21
+486,Réguliers,2,47,45-54 ans,3,842190.0,0,Licence,Marié(e),1198,17,3,10,4,1,0,0,27
+9,Familles,3,42,35-44 ans,2,460980.0,2,Master,Célibataire,120,7,3,2,2,4,0,0,86
+9451,Réguliers,2,58,55-64 ans,4,735380.0,1,Licence,Marié(e),1658,23,10,9,4,3,0,0,92
+9264,Réguliers,2,17,Moins de 35 ans,1,795290.0,0,Licence,Marié(e),1638,21,4,9,8,1,0,0,1
+3865,Petits budgets,4,24,Moins de 35 ans,1,209810.0,0,Bac+2,En couple,73,6,3,2,1,1,0,1,14
+2853,Petits budgets,4,16,Moins de 35 ans,1,517660.0,1,Licence,Célibataire,275,10,4,4,2,2,0,0,74
+1490,Réguliers,2,38,35-44 ans,2,557590.0,1,Licence,Marié(e),854,21,10,8,3,5,0,0,84
+6310,Petits budgets,4,53,45-54 ans,3,330390.0,1,Licence,Marié(e),78,6,2,4,0,1,0,0,4
+10380,Petits budgets,4,25,Moins de 35 ans,1,377870.0,1,Master,Marié(e),106,6,3,3,0,1,0,0,50
+3887,Petits budgets,4,56,55-64 ans,4,272420.0,1,Licence,Célibataire,106,5,2,3,0,2,0,1,2
+4278,Réguliers,2,19,Moins de 35 ans,1,871880.0,0,Doctorat,Célibataire,1923,18,10,6,2,1,0,1,73
+8643,Réguliers,2,56,55-64 ans,4,699300.0,0,Licence,En couple,1662,21,4,12,5,1,0,0,21
+1998,Petits budgets,4,28,Moins de 35 ans,1,376970.0,1,Licence,Célibataire,84,6,2,3,1,1,0,0,82
+10795,Petits budgets,4,21,Moins de 35 ans,1,374010.0,1,Doctorat,Marié(e),48,5,2,3,0,2,0,0,14
+11110,Petits budgets,4,33,Moins de 35 ans,1,35020.0,1,Licence,Célibataire,5,0,0,0,0,0,0,0,56
+2408,Réguliers,2,25,Moins de 35 ans,1,585970.0,2,Licence,Marié(e),733,20,7,9,4,12,0,0,20
+202,Réguliers,2,26,Moins de 35 ans,1,820320.0,0,Doctorat,Veuf/Veuve,1234,17,4,7,6,0,0,0,54
+7998,Familles,3,27,Moins de 35 ans,1,280870.0,2,Licence,En couple,112,6,2,2,2,3,0,0,77
+830,Premium,1,46,45-54 ans,3,740040.0,0,Doctorat,Célibataire,1658,14,4,4,6,1,2,1,5
+3536,Petits budgets,4,35,35-44 ans,2,197400.0,1,Licence,En couple,55,5,1,3,1,2,0,0,65
+6050,Réguliers,2,27,Moins de 35 ans,1,570360.0,1,Bac+2,Marié(e),1513,22,6,13,3,4,1,1,33
+125,Familles,3,37,35-44 ans,2,530830.0,2,Bac+2,En couple,271,11,5,5,1,6,1,1,65
+3463,Réguliers,2,41,35-44 ans,2,692830.0,1,Doctorat,Marié(e),904,23,7,13,3,4,0,0,41
+2804,Familles,3,26,Moins de 35 ans,1,460980.0,2,Master,Célibataire,120,7,3,2,2,4,0,1,86
+3745,Petits budgets,4,30,Moins de 35 ans,1,233310.0,1,Bac+2,Marié(e),103,6,3,3,0,2,0,0,92
+9771,Petits budgets,4,21,Moins de 35 ans,1,233310.0,1,Bac+2,Célibataire,269,11,5,5,1,6,0,0,97
+451,Petits budgets,4,23,Moins de 35 ans,1,92550.0,1,Licence,Célibataire,22,4,1,2,1,1,0,0,91
+10530,Réguliers,2,40,35-44 ans,2,677860.0,0,Doctorat,Veuf/Veuve,1156,15,3,6,6,1,0,1,0
+1079,Réguliers,2,23,Moins de 35 ans,1,719690.0,1,Doctorat,Marié(e),1086,16,3,9,4,3,1,1,59
+8920,Réguliers,2,34,Moins de 35 ans,1,592350.0,1,Master,Célibataire,1128,25,11,12,2,3,0,0,4
+6678,Petits budgets,4,41,35-44 ans,2,319280.0,1,Licence,En couple,72,7,3,4,0,2,0,0,5
+3852,Réguliers,2,21,Moins de 35 ans,1,748810.0,2,Master,En couple,964,23,9,12,2,4,0,0,48
+528,Réguliers,2,36,35-44 ans,2,658190.0,0,Licence,Marié(e),1383,19,5,10,4,1,0,0,99
+73,Familles,3,25,Moins de 35 ans,1,514110.0,3,Doctorat,Célibataire,18,3,0,3,0,1,0,0,81
+5589,Réguliers,2,59,55-64 ans,4,519830.0,1,Licence,Divorcé(e),793,21,9,10,2,3,0,0,95
+10212,Petits budgets,4,33,Moins de 35 ans,1,423860.0,1,Master,En couple,100,6,3,3,0,1,0,0,43
+6365,Petits budgets,4,46,45-54 ans,3,303900.0,0,Bac+2,Marié(e),80,5,2,3,0,1,0,0,5
+5636,Petits budgets,4,35,35-44 ans,2,309830.0,0,Licence,Célibataire,167,7,4,3,0,1,0,1,50
+591,Réguliers,2,18,Moins de 35 ans,1,660330.0,1,Licence,Veuf/Veuve,677,18,8,7,3,2,0,0,76
+2217,Familles,3,38,35-44 ans,2,372840.0,2,Bac+2,Marié(e),23,3,0,3,0,1,0,0,46
+2544,Petits budgets,4,58,55-64 ans,4,575300.0,1,Master,Divorcé(e),92,6,1,4,1,1,0,0,68
+7725,Réguliers,2,37,35-44 ans,2,768000.0,0,Bac+2,Marié(e),641,15,4,7,4,1,0,0,33
+8091,Réguliers,2,47,45-54 ans,3,639430.0,1,Licence,Marié(e),1106,16,6,6,4,1,0,0,50
+7321,Premium,1,51,45-54 ans,3,760810.0,0,Licence,En couple,1033,13,4,4,5,1,1,1,85
+5462,Réguliers,2,25,Moins de 35 ans,1,674450.0,1,Licence,Marié(e),1174,27,9,12,6,5,0,0,63
+7791,Familles,3,24,Moins de 35 ans,1,370540.0,2,Master,Marié(e),25,4,1,3,0,2,0,0,89
+955,Familles,3,37,35-44 ans,2,471750.0,2,Master,En couple,240,10,4,4,2,7,1,1,81
+4037,Petits budgets,4,30,Moins de 35 ans,1,318590.0,1,Licence,Divorcé(e),20,3,1,2,0,1,0,0,77
+6642,Familles,3,48,45-54 ans,3,272150.0,3,Licence,Divorcé(e),102,7,2,4,1,4,0,0,50
+2793,Réguliers,2,53,45-54 ans,3,701790.0,1,Doctorat,Divorcé(e),1034,23,7,13,3,3,0,0,10
+5424,Petits budgets,4,28,Moins de 35 ans,1,399220.0,1,Licence,Marié(e),156,7,3,4,0,2,0,0,30
+879,Familles,3,25,Moins de 35 ans,1,496810.0,2,Master,Marié(e),458,15,7,7,1,6,0,0,66
+9530,Petits budgets,4,45,45-54 ans,3,246450.0,1,Licence,Marié(e),17,3,1,2,0,1,0,0,16
+4828,Réguliers,2,26,Moins de 35 ans,1,798650.0,1,Licence,Divorcé(e),792,20,5,5,10,1,0,0,12
+10699,Petits budgets,4,47,45-54 ans,3,443220.0,1,Licence,Marié(e),92,6,3,3,0,2,0,0,30
+1497,Petits budgets,4,31,Moins de 35 ans,1,479580.0,1,Licence,Célibataire,407,14,6,5,3,2,0,0,8
+7476,Réguliers,2,39,35-44 ans,2,639720.0,1,Master,Célibataire,1269,19,5,10,4,4,1,1,93
+4390,Réguliers,2,20,Moins de 35 ans,1,753150.0,1,Licence,En couple,841,21,5,12,4,2,0,0,14
+10478,Familles,3,38,35-44 ans,2,555170.0,2,Doctorat,Marié(e),633,18,11,6,1,5,0,1,53
+1081,Familles,3,32,Moins de 35 ans,1,752830.0,3,Doctorat,Marié(e),1019,14,6,5,3,11,0,0,26
+4261,Premium,1,36,35-44 ans,2,828000.0,0,Doctorat,Célibataire,1315,25,7,12,6,1,2,1,23
+9916,Familles,3,23,Moins de 35 ans,1,389980.0,2,Licence,Marié(e),54,5,2,3,0,3,0,0,92
+5350,Premium,1,43,35-44 ans,2,906380.0,0,Master,Célibataire,2525,17,3,10,4,1,1,1,29
+8135,Petits budgets,4,49,45-54 ans,3,271610.0,1,Master,Marié(e),52,4,1,3,0,1,0,0,41
+8685,Petits budgets,4,24,Moins de 35 ans,1,420140.0,1,Licence,Marié(e),436,14,7,6,1,6,0,1,56
+4967,Petits budgets,4,20,Moins de 35 ans,1,382010.0,1,Doctorat,En couple,268,11,5,5,1,4,0,0,19
+2130,Familles,3,17,Moins de 35 ans,1,452030.0,2,Licence,En couple,147,7,3,3,1,1,0,1,4
+9298,Premium,1,38,35-44 ans,2,815740.0,0,Doctorat,En couple,1798,17,4,8,5,1,2,1,89
+8175,Petits budgets,4,37,35-44 ans,2,349350.0,0,Licence,Marié(e),137,7,2,4,1,1,0,0,71
+6257,Réguliers,2,35,35-44 ans,2,604820.0,1,Master,Célibataire,507,16,7,7,2,1,0,0,81
+3790,Familles,3,25,Moins de 35 ans,1,346330.0,3,Licence,En couple,15,3,1,2,0,1,0,0,31
+9952,Réguliers,2,29,Moins de 35 ans,1,780930.0,0,Master,En couple,1105,16,4,5,7,1,0,0,53
+3503,Réguliers,2,37,35-44 ans,2,824600.0,0,Licence,Divorcé(e),974,14,5,6,3,1,0,0,78
+5223,Petits budgets,4,33,Moins de 35 ans,1,459030.0,1,Master,En couple,66,6,2,3,1,2,0,0,80
+4608,Réguliers,2,63,55-64 ans,4,813610.0,0,Licence,Divorcé(e),778,26,3,13,10,1,0,1,18
+1626,Familles,3,22,Moins de 35 ans,1,358600.0,2,Doctorat,Divorcé(e),49,4,1,2,1,2,1,1,37
+4764,Familles,3,40,35-44 ans,2,404420.0,2,Master,En couple,169,8,3,4,1,4,0,1,52
+2471,Petits budgets,4,30,Moins de 35 ans,1,614820.0,0,Licence,Marié(e),299,11,3,6,2,1,0,0,39
+5892,Petits budgets,4,31,Moins de 35 ans,1,349680.0,1,Licence,Marié(e),221,10,3,5,2,7,0,0,11
+2612,Premium,1,42,35-44 ans,2,757940.0,0,Licence,Marié(e),1682,24,7,12,5,1,1,1,33
+4971,Petits budgets,4,40,35-44 ans,2,314970.0,1,Doctorat,En couple,155,8,3,4,1,2,0,0,22
+5185,Réguliers,2,64,55-64 ans,4,742680.0,0,Licence,Marié(e),892,12,4,5,3,1,0,0,83
+10069,Petits budgets,4,21,Moins de 35 ans,1,137240.0,1,Bac,En couple,58,4,2,2,0,1,1,1,43
+2262,Petits budgets,4,21,Moins de 35 ans,1,451430.0,1,Master,En couple,311,12,6,5,1,3,0,0,74
+1131,Petits budgets,4,42,35-44 ans,2,525690.0,1,Doctorat,Célibataire,95,6,2,4,0,1,0,0,54
+1041,Petits budgets,4,36,35-44 ans,2,484320.0,1,Doctorat,Célibataire,424,14,7,6,1,5,0,1,3
+24,Familles,3,26,Moins de 35 ans,1,171440.0,2,Master,En couple,47,7,3,4,0,5,0,0,96
+3409,Petits budgets,4,20,Moins de 35 ans,1,361080.0,1,Licence,Célibataire,339,12,7,4,1,3,1,1,68
+7022,Réguliers,2,20,Moins de 35 ans,1,764450.0,1,Licence,Marié(e),1410,20,2,13,5,1,0,0,2
+7943,Petits budgets,4,52,45-54 ans,3,366630.0,1,Doctorat,Marié(e),35,5,1,3,1,1,0,0,40
+5272,Réguliers,2,23,Moins de 35 ans,1,538430.0,1,Master,Marié(e),562,16,8,3,5,4,0,0,64
+5453,Premium,1,27,Moins de 35 ans,1,902260.0,0,Master,Marié(e),2352,23,4,12,7,1,1,1,26
+2565,Premium,1,24,Moins de 35 ans,1,706380.0,0,Master,Divorcé(e),1334,19,4,10,5,1,1,1,69
+800,Familles,3,28,Moins de 35 ans,1,445120.0,2,Licence,En couple,32,4,1,3,0,2,0,0,57
+11092,Familles,3,20,Moins de 35 ans,1,271160.0,2,Licence,Marié(e),41,5,2,3,0,2,0,0,78
+5062,Familles,3,34,Moins de 35 ans,1,540720.0,2,Doctorat,Marié(e),39,4,2,2,0,1,0,0,71
+8969,Réguliers,2,20,Moins de 35 ans,1,718550.0,1,Licence,Marié(e),1141,21,5,11,5,4,0,0,59
+4656,Réguliers,2,46,45-54 ans,3,512500.0,1,Bac+2,Célibataire,710,19,10,4,5,5,1,1,28
+4480,Réguliers,2,25,Moins de 35 ans,1,604320.0,1,Master,Marié(e),401,14,7,5,2,5,0,0,61
+9971,Réguliers,2,35,35-44 ans,2,655260.0,1,Doctorat,Marié(e),506,16,4,8,4,1,0,0,22
+6729,Réguliers,2,51,45-54 ans,3,686550.0,0,Licence,Célibataire,1538,20,4,11,5,1,0,0,95
+1773,Petits budgets,4,38,35-44 ans,2,123930.0,0,Bac+2,Marié(e),57,5,2,3,0,1,0,0,38
+9242,Premium,1,34,Moins de 35 ans,1,645090.0,0,Licence,Célibataire,1722,18,6,9,3,1,1,1,19
+1764,Petits budgets,4,27,Moins de 35 ans,1,339550.0,1,Licence,Célibataire,270,11,5,5,1,4,0,0,92
+6215,Familles,3,28,Moins de 35 ans,1,313530.0,2,Licence,Marié(e),31,4,1,2,1,2,0,1,24
+10099,Réguliers,2,39,35-44 ans,2,554340.0,1,Licence,Marié(e),882,21,5,13,3,3,0,0,21
+5423,Petits budgets,4,64,55-64 ans,4,283590.0,1,Licence,En couple,16,3,1,2,0,1,0,0,35
+940,Petits budgets,4,39,35-44 ans,2,571000.0,1,Licence,Célibataire,311,12,3,7,2,2,0,0,9
+3011,Petits budgets,4,35,35-44 ans,2,691390.0,1,Licence,Marié(e),227,10,4,5,1,1,0,0,23
+3298,Réguliers,2,42,35-44 ans,2,529730.0,1,Master,Marié(e),1152,24,9,9,6,7,0,0,92
+8286,Petits budgets,4,32,Moins de 35 ans,1,517170.0,1,Doctorat,En couple,122,7,3,4,0,1,1,1,55
+9668,Petits budgets,4,19,Moins de 35 ans,1,187930.0,1,Licence,Marié(e),77,6,2,4,0,3,0,0,14
+5120,Réguliers,2,35,35-44 ans,2,666640.0,0,Bac+2,En couple,1289,18,5,6,7,1,0,0,78
+6097,Familles,3,58,55-64 ans,4,506640.0,2,Licence,Célibataire,561,15,8,6,1,9,0,0,64
+7019,Familles,3,23,Moins de 35 ans,1,544140.0,2,Licence,En couple,211,9,3,5,1,4,0,0,49
+7408,Petits budgets,4,40,35-44 ans,2,545490.0,1,Doctorat,Marié(e),233,10,5,4,1,2,0,0,8
+8041,Réguliers,2,24,Moins de 35 ans,1,471110.0,1,Doctorat,Veuf/Veuve,1092,15,3,10,2,6,0,0,35
+252,Réguliers,2,35,35-44 ans,2,410030.0,0,Doctorat,Divorcé(e),601,16,6,8,2,1,0,0,11
+9986,Petits budgets,4,21,Moins de 35 ans,1,194440.0,1,Licence,En couple,54,7,4,2,1,3,0,1,8
+3276,Petits budgets,4,32,Moins de 35 ans,1,363010.0,1,Bac+2,En couple,78,6,3,3,0,1,0,0,53
+3859,Réguliers,2,44,35-44 ans,2,730590.0,1,Doctorat,En couple,1095,25,9,13,3,1,0,0,36
+3570,Petits budgets,4,28,Moins de 35 ans,1,427310.0,1,Doctorat,En couple,244,10,4,5,1,3,0,0,64
+3783,Familles,3,39,35-44 ans,2,528540.0,2,Doctorat,Marié(e),116,7,2,4,1,2,0,0,43
+10207,Petits budgets,4,46,45-54 ans,3,227750.0,1,Licence,En couple,15,3,1,2,0,1,0,0,40
+10906,Familles,3,56,55-64 ans,4,466810.0,2,Doctorat,En couple,425,14,4,4,6,2,0,0,52
+3427,Réguliers,2,25,Moins de 35 ans,1,598210.0,1,Doctorat,Marié(e),734,20,11,7,2,6,0,0,11
+5209,Réguliers,2,30,Moins de 35 ans,1,500020.0,1,Licence,Divorcé(e),638,17,8,7,2,2,0,0,21
+10711,Réguliers,2,22,Moins de 35 ans,1,697550.0,0,Licence,Marié(e),894,21,3,12,6,1,0,0,23
+10785,Familles,3,64,55-64 ans,4,440780.0,2,Licence,Marié(e),41,5,2,3,0,2,0,0,17
+2814,Petits budgets,4,56,55-64 ans,4,305600.0,1,Master,En couple,31,4,1,3,0,1,0,0,6
+6866,Familles,3,35,35-44 ans,2,359240.0,2,Master,En couple,34,4,1,3,0,1,0,0,56
+1665,Premium,1,48,45-54 ans,3,641400.0,2,Doctorat,Divorcé(e),1750,13,2,6,5,5,3,1,71
+6575,Familles,3,34,Moins de 35 ans,1,563860.0,2,Licence,En couple,612,17,9,7,1,8,0,0,51
+3829,Petits budgets,4,38,35-44 ans,2,245940.0,1,Bac,En couple,29,4,1,3,0,1,0,0,94
+3091,Réguliers,2,20,Moins de 35 ans,1,757740.0,1,Bac+2,En couple,823,20,7,8,5,1,0,0,27
+10141,Petits budgets,4,44,35-44 ans,2,392280.0,0,Master,Divorcé(e),20,3,0,3,0,1,0,0,1
+5177,Réguliers,2,21,Moins de 35 ans,1,584940.0,1,Master,Marié(e),396,14,6,6,2,2,0,0,56
+7005,Réguliers,2,47,45-54 ans,3,586840.0,0,Licence,Célibataire,813,20,5,12,3,1,1,1,71
+6409,Réguliers,2,45,45-54 ans,3,571360.0,0,Licence,Divorcé(e),1179,19,7,7,5,1,0,1,18
+7485,Familles,3,41,35-44 ans,2,565510.0,2,Doctorat,Veuf/Veuve,138,7,2,4,1,3,0,0,48
+8079,Petits budgets,4,18,Moins de 35 ans,1,224480.0,1,Licence,Marié(e),55,6,2,3,1,3,0,0,86
+8395,Réguliers,2,27,Moins de 35 ans,1,820140.0,0,Licence,Célibataire,1511,21,3,12,6,1,0,1,48
+10352,Familles,3,26,Moins de 35 ans,1,342130.0,2,Licence,Veuf/Veuve,117,6,3,2,1,3,0,1,2
+13,Petits budgets,4,20,Moins de 35 ans,1,253580.0,1,Doctorat,Veuf/Veuve,32,4,1,3,0,2,0,0,57
+1834,Petits budgets,4,56,55-64 ans,4,355440.0,1,Master,Célibataire,67,5,2,3,0,1,0,0,77
+2285,Petits budgets,4,35,35-44 ans,2,366340.0,1,Master,En couple,335,12,5,5,2,3,0,0,0
+2295,Réguliers,2,27,Moins de 35 ans,1,626700.0,1,Doctorat,Marié(e),825,21,5,13,3,1,0,0,57
+1378,Réguliers,2,30,Moins de 35 ans,1,503340.0,1,Bac+2,En couple,694,17,7,6,4,6,0,0,24
+2781,Premium,1,31,Moins de 35 ans,1,720660.0,0,Licence,Célibataire,1792,16,4,6,6,1,2,1,55
+1165,Familles,3,37,35-44 ans,2,507290.0,2,Doctorat,Célibataire,496,15,6,7,2,9,0,0,62
+1404,Familles,3,34,Moins de 35 ans,1,349160.0,2,Licence,En couple,231,9,5,3,1,4,0,0,89
+6457,Réguliers,2,55,55-64 ans,4,648920.0,1,Licence,Divorcé(e),902,22,6,12,4,2,0,0,77
+2639,Familles,3,33,Moins de 35 ans,1,436020.0,2,Licence,Célibataire,68,6,3,2,1,3,0,0,45
+8299,Petits budgets,4,64,55-64 ans,4,339960.0,0,Doctorat,Célibataire,71,5,1,3,1,1,0,0,46
+6437,Petits budgets,4,49,45-54 ans,3,414730.0,1,Bac+2,Célibataire,76,5,2,3,0,1,0,0,80
+6912,Réguliers,2,24,Moins de 35 ans,1,632460.0,2,Doctorat,Marié(e),772,21,6,12,3,1,0,0,60
+7327,Familles,3,56,55-64 ans,4,367320.0,2,Doctorat,Marié(e),47,6,1,4,1,3,0,0,71
+5299,Réguliers,2,21,Moins de 35 ans,1,690840.0,1,Doctorat,Marié(e),1586,23,7,13,3,2,0,0,43
+4127,Premium,1,47,45-54 ans,3,777660.0,1,Doctorat,Marié(e),1529,32,11,11,10,2,1,1,97
+8143,Petits budgets,4,29,Moins de 35 ans,1,379290.0,0,Doctorat,Célibataire,265,11,4,5,2,2,2,1,49
+1964,Réguliers,2,51,45-54 ans,3,866100.0,0,Licence,En couple,1603,17,5,6,6,1,0,0,66
+3690,Premium,1,50,45-54 ans,3,801410.0,0,Master,Marié(e),2091,21,7,10,4,1,1,1,20
+3433,Premium,1,46,45-54 ans,3,726350.0,0,Bac+2,Marié(e),981,20,6,6,8,1,1,1,54
+3389,Réguliers,2,46,45-54 ans,3,690160.0,1,Licence,Marié(e),1533,30,8,13,9,4,0,0,61
+4712,Petits budgets,4,27,Moins de 35 ans,1,201930.0,0,Bac+2,En couple,82,6,1,4,1,1,0,0,18
+1170,Petits budgets,4,20,Moins de 35 ans,1,275730.0,1,Licence,Marié(e),244,10,5,4,1,4,0,0,45
+6347,Petits budgets,4,30,Moins de 35 ans,1,158620.0,1,Bac,Célibataire,36,4,1,3,0,1,0,0,26
+4065,Petits budgets,4,23,Moins de 35 ans,1,495440.0,1,Doctorat,Marié(e),404,14,5,8,1,2,0,0,0
+8230,Petits budgets,4,40,35-44 ans,2,332280.0,1,Licence,Marié(e),71,5,2,3,0,1,0,0,28
+1215,Premium,1,28,Moins de 35 ans,1,704400.0,0,Licence,En couple,1572,22,5,7,10,1,1,1,49
+5939,Familles,3,61,55-64 ans,4,382320.0,2,Licence,En couple,122,7,3,3,1,4,0,0,84
+2156,Familles,3,38,35-44 ans,2,225540.0,2,Doctorat,Marié(e),41,6,2,4,0,4,0,0,38
+7788,Petits budgets,4,47,45-54 ans,3,235360.0,1,Doctorat,Marié(e),10,3,0,3,0,1,0,0,53
+10323,Petits budgets,4,22,Moins de 35 ans,1,494130.0,1,Licence,Marié(e),304,11,4,5,2,2,0,0,88
+7947,Familles,3,49,45-54 ans,3,422310.0,2,Licence,Marié(e),37,4,1,3,0,1,0,0,99
+1891,Réguliers,2,55,55-64 ans,4,787890.0,0,Master,Divorcé(e),1754,15,4,5,6,1,0,1,12
+2570,Premium,1,33,Moins de 35 ans,1,565340.0,1,Licence,En couple,815,21,10,7,4,4,2,1,35
+9256,Réguliers,2,37,35-44 ans,2,583500.0,1,Licence,Célibataire,1001,23,8,12,3,4,0,0,5
+295,Réguliers,2,44,35-44 ans,2,812170.0,0,Licence,Célibataire,1157,21,3,11,7,1,0,0,77
+7397,Réguliers,2,23,Moins de 35 ans,1,490900.0,1,Licence,Célibataire,688,18,7,9,2,3,0,0,45
+6349,Réguliers,2,33,Moins de 35 ans,1,617870.0,0,Master,Divorcé(e),1319,18,8,6,4,1,0,0,71
+10790,Petits budgets,4,30,Moins de 35 ans,1,181690.0,1,Doctorat,Marié(e),21,3,1,2,0,1,0,0,40
+10398,Petits budgets,4,22,Moins de 35 ans,1,243360.0,1,Bac+2,Célibataire,31,3,1,2,0,1,0,0,82
+2431,Petits budgets,4,29,Moins de 35 ans,1,182220.0,0,Licence,Marié(e),67,5,2,3,0,1,0,0,70
+550,Réguliers,2,20,Moins de 35 ans,1,623350.0,1,Licence,Divorcé(e),708,19,3,13,3,2,0,0,87
+1890,Familles,3,17,Moins de 35 ans,1,420330.0,2,Bac+2,En couple,25,3,1,2,0,1,0,0,95
+10742,Premium,1,22,Moins de 35 ans,1,865800.0,0,Doctorat,Marié(e),746,11,4,5,2,0,1,1,72
+10356,Familles,3,59,55-64 ans,4,414370.0,2,Doctorat,Divorcé(e),32,4,1,3,0,1,0,0,5
+4676,Réguliers,2,35,35-44 ans,2,737050.0,2,Master,Veuf/Veuve,1695,23,9,8,6,2,0,0,86
+8852,Réguliers,2,59,55-64 ans,4,610640.0,1,Licence,Marié(e),1080,23,8,11,4,5,0,0,80
+3565,Familles,3,31,Moins de 35 ans,1,384520.0,2,Master,Marié(e),72,6,3,3,0,3,0,0,62
+5294,Petits budgets,4,27,Moins de 35 ans,1,183580.0,1,Licence,Célibataire,57,7,3,4,0,3,0,0,49
+1958,Réguliers,2,33,Moins de 35 ans,1,550120.0,1,Doctorat,En couple,660,19,8,9,2,6,0,0,85
+7349,Petits budgets,4,31,Moins de 35 ans,1,97220.0,1,Bac,En couple,103,7,3,3,1,4,0,1,7
+8799,Petits budgets,4,21,Moins de 35 ans,1,381750.0,1,Doctorat,Marié(e),153,8,3,4,1,3,0,0,6
+1351,Réguliers,2,38,35-44 ans,2,586560.0,1,Master,En couple,1220,28,7,13,8,4,1,1,25
+1045,Petits budgets,4,24,Moins de 35 ans,1,521170.0,1,Licence,En couple,279,11,5,4,2,2,0,0,55
+7732,Réguliers,2,37,35-44 ans,2,648130.0,1,Licence,Marié(e),745,19,7,10,2,1,0,0,81
+8070,Petits budgets,4,38,35-44 ans,2,542220.0,1,Doctorat,Marié(e),264,11,3,5,3,1,0,0,98
+477,Premium,1,22,Moins de 35 ans,1,835120.0,0,Licence,Marié(e),2157,21,4,10,7,1,4,1,31
+7832,Premium,1,19,Moins de 35 ans,1,775200.0,1,Master,Marié(e),1526,22,8,7,7,1,3,1,30
+2202,Petits budgets,4,45,45-54 ans,3,411540.0,1,Licence,En couple,69,5,1,4,0,1,0,0,98
+7396,Premium,1,32,Moins de 35 ans,1,803980.0,0,Licence,Marié(e),1597,25,5,12,8,1,1,1,92
+4055,Petits budgets,4,19,Moins de 35 ans,1,187460.0,1,Bac,Célibataire,64,6,3,3,0,2,0,0,41
+10340,Petits budgets,4,65,65 ans et plus,5,351960.0,1,Licence,En couple,497,12,6,5,1,6,0,0,68
+10091,Réguliers,2,19,Moins de 35 ans,1,602300.0,1,Licence,Célibataire,1067,15,6,6,3,2,0,0,78
+7629,Familles,3,40,35-44 ans,2,221080.0,2,Licence,Marié(e),31,5,2,3,0,2,0,0,46
+10640,Familles,3,62,55-64 ans,4,443920.0,2,Licence,En couple,211,9,4,4,1,5,0,0,71
+3498,Réguliers,2,25,Moins de 35 ans,1,554240.0,1,Doctorat,Marié(e),877,21,7,9,5,4,1,1,6
+6742,Petits budgets,4,22,Moins de 35 ans,1,176880.0,1,Licence,Marié(e),11,3,1,2,0,1,0,0,82
+1172,Premium,1,21,Moins de 35 ans,1,924910.0,0,Doctorat,Marié(e),2034,24,7,12,5,1,3,1,71
+569,Premium,1,27,Moins de 35 ans,1,902730.0,0,Licence,Célibataire,1991,18,5,7,6,1,3,1,32
+4686,Premium,1,21,Moins de 35 ans,1,825710.0,0,Doctorat,Veuf/Veuve,1686,24,6,13,5,0,1,1,28
+1381,Petits budgets,4,40,35-44 ans,2,385130.0,1,Doctorat,Célibataire,324,12,6,5,1,5,0,1,20
+2634,Petits budgets,4,19,Moins de 35 ans,1,166530.0,1,Master,Célibataire,69,6,2,3,1,3,0,1,10
+10905,Familles,3,34,Moins de 35 ans,1,425860.0,2,Licence,En couple,252,11,4,6,1,5,0,1,7
+1744,Petits budgets,4,65,65 ans et plus,5,235290.0,1,Bac,Célibataire,54,4,1,2,1,1,0,0,67
+1000,Réguliers,2,47,45-54 ans,3,748810.0,2,Master,En couple,964,23,9,12,2,4,0,0,48
+3828,Réguliers,2,37,35-44 ans,2,711070.0,1,Licence,Marié(e),1327,26,7,13,6,2,0,0,61
+8605,Familles,3,27,Moins de 35 ans,1,469100.0,2,Doctorat,En couple,68,5,2,3,0,2,0,0,36
+10304,Petits budgets,4,38,35-44 ans,2,186900.0,0,Licence,Marié(e),60,4,1,2,1,1,0,0,77
+4351,Familles,3,34,Moins de 35 ans,1,372440.0,2,Licence,Divorcé(e),55,4,1,2,1,1,1,1,90
+10129,Premium,1,31,Moins de 35 ans,1,824270.0,0,Licence,En couple,1456,20,3,12,5,1,1,1,35
+2499,Réguliers,2,22,Moins de 35 ans,1,753420.0,1,Bac+2,Célibataire,563,17,5,10,2,1,0,0,38
+10092,Réguliers,2,52,45-54 ans,3,700440.0,1,Licence,Divorcé(e),1504,22,7,5,10,4,0,0,46
+7500,Réguliers,2,32,Moins de 35 ans,1,791460.0,2,Licence,Célibataire,564,17,8,8,1,2,0,0,33
+5796,Premium,1,24,Moins de 35 ans,1,774370.0,0,Licence,Marié(e),1125,22,4,13,5,1,1,1,70
+10556,Petits budgets,4,29,Moins de 35 ans,1,549840.0,1,Licence,Marié(e),358,13,6,6,1,4,1,1,51
+1064,Petits budgets,4,30,Moins de 35 ans,1,424030.0,1,Doctorat,Marié(e),42,4,1,3,0,1,0,0,18
+48,Petits budgets,4,48,45-54 ans,3,557610.0,1,Licence,En couple,184,8,4,3,1,2,1,1,97
+7610,Petits budgets,4,42,35-44 ans,2,372920.0,1,Licence,En couple,460,14,6,5,3,5,0,0,32
+263,Petits budgets,4,44,35-44 ans,2,455760.0,0,Doctorat,Célibataire,145,7,3,3,1,1,0,1,9
+10814,Réguliers,2,16,Moins de 35 ans,1,703210.0,0,Licence,En couple,1376,24,6,13,5,1,0,1,6
+9710,Réguliers,2,30,Moins de 35 ans,1,580860.0,1,Doctorat,Divorcé(e),792,21,11,7,3,2,0,0,80
+9292,Réguliers,2,33,Moins de 35 ans,1,817950.0,0,Licence,Marié(e),1382,22,4,7,11,1,0,0,74
+10250,Petits budgets,4,17,Moins de 35 ans,1,283890.0,0,Bac,En couple,28,3,1,2,0,1,0,0,49
+7881,Réguliers,2,25,Moins de 35 ans,1,668350.0,0,Master,Marié(e),1033,23,6,13,4,1,0,0,21
+5847,Réguliers,2,44,35-44 ans,2,699010.0,1,Licence,Divorcé(e),882,20,7,10,3,3,0,0,95
+737,Premium,1,22,Moins de 35 ans,1,803600.0,0,Doctorat,Marié(e),2231,13,4,5,4,2,3,1,56
+3571,Réguliers,2,34,Moins de 35 ans,1,633420.0,1,Doctorat,En couple,1101,16,8,5,3,3,1,1,48
+7807,Petits budgets,4,24,Moins de 35 ans,1,449890.0,1,Licence,Marié(e),369,11,5,5,1,5,0,0,26
+3878,Petits budgets,4,16,Moins de 35 ans,1,318590.0,1,Bac+2,Célibataire,48,4,1,3,0,1,0,0,3
+5092,Réguliers,2,25,Moins de 35 ans,1,515690.0,1,Doctorat,Veuf/Veuve,467,15,7,7,1,4,1,1,39
+2154,Familles,3,61,55-64 ans,4,303720.0,2,Licence,Veuf/Veuve,44,5,2,3,0,3,0,0,33
+5394,Familles,3,46,45-54 ans,3,160140.0,2,Bac,Célibataire,38,6,1,4,1,4,0,0,42
+3798,Familles,3,59,55-64 ans,4,411200.0,2,Licence,Marié(e),81,6,2,3,1,3,0,0,80
+3524,Petits budgets,4,33,Moins de 35 ans,1,397630.0,1,Master,Célibataire,167,8,5,2,1,2,0,1,9
+5247,Familles,3,21,Moins de 35 ans,1,387250.0,2,Doctorat,Marié(e),45,5,1,4,0,2,0,0,52
+5883,Réguliers,2,35,35-44 ans,2,779810.0,1,Licence,Marié(e),664,18,7,7,4,3,0,0,78
+2118,Réguliers,2,32,Moins de 35 ans,1,629050.0,1,Bac+2,Marié(e),622,17,7,8,2,3,0,0,68
+8812,Petits budgets,4,48,45-54 ans,3,135330.0,1,Bac+2,Divorcé(e),48,5,2,3,0,2,0,0,45
+6616,Réguliers,2,21,Moins de 35 ans,1,594810.0,1,Licence,En couple,461,14,3,8,3,2,0,0,47
+2797,Réguliers,2,33,Moins de 35 ans,1,721170.0,1,Licence,Marié(e),1073,25,9,9,7,1,0,0,34
+4328,Petits budgets,4,22,Moins de 35 ans,1,219550.0,1,Bac+2,Marié(e),55,6,2,3,1,2,0,0,81
+9167,Réguliers,2,27,Moins de 35 ans,1,671310.0,1,Licence,Marié(e),976,23,9,12,2,3,0,0,72
+10560,Petits budgets,4,43,35-44 ans,2,368020.0,1,Doctorat,Célibataire,20,4,1,3,0,1,0,0,23
+2631,Réguliers,2,32,Moins de 35 ans,1,718530.0,0,Licence,En couple,1149,16,2,6,8,1,0,0,29
+8312,Petits budgets,4,29,Moins de 35 ans,1,282490.0,0,Bac,Marié(e),43,5,2,3,0,1,0,0,80
+5534,Petits budgets,4,30,Moins de 35 ans,1,478080.0,1,Master,Marié(e),224,8,3,3,2,2,1,1,30
+5093,Petits budgets,4,32,Moins de 35 ans,1,255090.0,1,Doctorat,Divorcé(e),101,6,3,3,0,3,0,1,15
+7592,Petits budgets,4,45,45-54 ans,3,510120.0,0,Doctorat,Marié(e),209,9,4,4,1,1,0,0,86
+8895,Réguliers,2,52,45-54 ans,3,705960.0,0,Licence,Célibataire,968,20,3,12,5,1,0,0,68
+8584,Réguliers,2,58,55-64 ans,4,854310.0,0,Doctorat,En couple,1165,16,2,7,7,1,0,0,54
+2694,Petits budgets,4,45,45-54 ans,3,426640.0,1,Licence,Marié(e),24,4,1,3,0,1,0,0,44
+8910,Familles,3,27,Moins de 35 ans,1,425860.0,2,Licence,En couple,252,11,4,6,1,5,0,1,7
+7433,Petits budgets,4,40,35-44 ans,2,297600.0,1,Licence,Célibataire,165,8,3,4,1,4,0,0,87
+164,Petits budgets,4,31,Moins de 35 ans,1,289730.0,0,Doctorat,Marié(e),269,11,5,5,1,2,0,0,59
+10477,Petits budgets,4,25,Moins de 35 ans,1,394350.0,1,Doctorat,En couple,102,6,3,2,1,1,0,0,16
+2681,Réguliers,2,48,45-54 ans,3,653700.0,0,Bac+2,Marié(e),461,18,2,13,3,1,0,0,1
+5150,Petits budgets,4,18,Moins de 35 ans,1,201940.0,1,Bac,Célibataire,47,5,2,3,0,2,0,0,64
+5283,Familles,3,53,45-54 ans,3,424730.0,2,Doctorat,Célibataire,144,7,2,4,1,3,0,0,72
+9645,Réguliers,2,32,Moins de 35 ans,1,645900.0,0,Licence,Marié(e),1338,23,9,10,4,1,0,0,98
+10678,Réguliers,2,38,35-44 ans,2,712320.0,1,Licence,En couple,917,23,11,10,2,2,0,0,91
+7261,Familles,3,39,35-44 ans,2,346000.0,2,Licence,En couple,318,12,5,5,2,5,0,1,8
+9648,Familles,3,53,45-54 ans,3,469040.0,2,Licence,Célibataire,253,10,5,4,1,4,0,0,20
+2870,Réguliers,2,38,35-44 ans,2,490940.0,1,Licence,Marié(e),502,15,6,6,3,5,0,0,6
+8008,Petits budgets,4,37,35-44 ans,2,360750.0,1,Licence,En couple,119,6,2,4,0,1,0,0,54
+1513,Réguliers,2,20,Moins de 35 ans,1,608390.0,2,Bac+2,En couple,1250,16,2,12,2,13,0,0,72
+6173,Réguliers,2,34,Moins de 35 ans,1,772980.0,1,Licence,En couple,969,23,6,11,6,1,0,0,46
+1419,Familles,3,22,Moins de 35 ans,1,340260.0,2,Licence,En couple,76,6,2,3,1,3,0,0,11
+9150,Familles,3,43,35-44 ans,2,489180.0,2,Doctorat,Célibataire,62,5,1,4,0,2,0,0,21
+7960,Premium,1,34,Moins de 35 ans,1,821220.0,0,Bac+2,En couple,1382,25,3,13,9,1,1,1,89
+1250,Petits budgets,4,40,35-44 ans,2,376970.0,1,Licence,Célibataire,84,6,2,3,1,1,0,0,82
+9905,Familles,3,18,Moins de 35 ans,1,340740.0,2,Licence,En couple,255,9,3,3,3,5,1,1,69
+10691,Familles,3,20,Moins de 35 ans,1,285200.0,2,Master,Marié(e),43,4,1,2,1,1,0,0,55
+7002,Réguliers,2,41,35-44 ans,2,625350.0,1,Licence,Célibataire,398,13,3,8,2,1,0,0,13
+2952,Petits budgets,4,20,Moins de 35 ans,1,362730.0,1,Master,Célibataire,76,6,3,3,0,2,0,0,80
+8439,Familles,3,20,Moins de 35 ans,1,634040.0,2,Licence,En couple,902,13,6,4,3,2,1,1,97
+762,Réguliers,2,16,Moins de 35 ans,1,757740.0,1,Bac+2,En couple,823,20,7,8,5,1,0,0,27
+2831,Réguliers,2,58,55-64 ans,4,784160.0,1,Licence,En couple,1179,24,7,10,7,2,0,0,99
+6977,Premium,1,43,35-44 ans,2,757020.0,1,Licence,En couple,1921,28,10,13,5,1,1,1,87
+6289,Familles,3,28,Moins de 35 ans,1,593850.0,2,Master,En couple,185,8,3,4,1,2,0,0,85
+4168,Familles,3,27,Moins de 35 ans,1,370700.0,2,Licence,Célibataire,433,14,5,8,1,9,0,1,30
+8397,Familles,3,28,Moins de 35 ans,1,446890.0,2,Licence,Marié(e),34,4,1,2,1,2,1,1,82
+9284,Réguliers,2,45,45-54 ans,3,539770.0,1,Licence,En couple,907,22,5,12,5,5,0,0,21
+6237,Familles,3,39,35-44 ans,2,71440.0,2,Doctorat,Célibataire,416,25,23,1,1,0,0,0,92
+3130,Familles,3,23,Moins de 35 ans,1,187010.0,2,Licence,Célibataire,44,6,2,4,0,4,0,0,95
+1619,Réguliers,2,23,Moins de 35 ans,1,903690.0,0,Licence,Marié(e),1588,16,4,6,6,1,0,1,2
+1990,Premium,1,21,Moins de 35 ans,1,631590.0,0,Doctorat,Célibataire,1797,16,3,8,5,1,1,1,74
+5513,Familles,3,39,35-44 ans,2,377580.0,2,Licence,En couple,40,4,1,3,0,2,0,0,49
+269,Réguliers,2,44,35-44 ans,2,467570.0,1,Doctorat,Célibataire,1143,15,4,7,4,6,0,0,71
+8093,Premium,1,26,Moins de 35 ans,1,797340.0,0,Master,Marié(e),914,13,4,6,3,1,1,1,72
+10513,Premium,1,17,Moins de 35 ans,1,632070.0,0,Licence,En couple,1502,11,2,6,3,1,1,1,68
+10177,Réguliers,2,20,Moins de 35 ans,1,720710.0,1,Licence,Divorcé(e),1338,17,5,8,4,3,0,0,4
+2549,Petits budgets,4,59,55-64 ans,4,218400.0,1,Doctorat,En couple,27,4,1,3,0,1,0,0,80
+5782,Réguliers,2,27,Moins de 35 ans,1,585820.0,1,Bac+2,En couple,763,20,9,9,2,2,1,1,15
+10057,Réguliers,2,44,35-44 ans,2,722820.0,0,Licence,Célibataire,1331,21,5,9,7,1,0,1,70
+10307,Familles,3,38,35-44 ans,2,503870.0,2,Licence,Marié(e),525,16,6,8,2,3,0,0,91
+8566,Familles,3,29,Moins de 35 ans,1,325830.0,2,Doctorat,En couple,9,3,1,2,0,1,0,0,10
+2415,Réguliers,2,24,Moins de 35 ans,1,625680.0,1,Licence,En couple,953,13,5,5,3,3,1,1,99
+5684,Familles,3,21,Moins de 35 ans,1,446350.0,2,Master,Divorcé(e),68,5,2,3,0,2,0,0,25
+8334,Familles,3,37,35-44 ans,2,333160.0,2,Master,Célibataire,131,7,2,4,1,3,0,0,34
+9166,Réguliers,2,45,45-54 ans,3,639670.0,1,Licence,Marié(e),882,20,4,12,4,3,0,0,57
+1440,Réguliers,2,38,35-44 ans,2,525130.0,0,Bac+2,En couple,1149,23,9,9,5,2,0,0,84
+78,Petits budgets,4,34,Moins de 35 ans,1,252930.0,1,Licence,Marié(e),37,4,1,2,1,1,0,0,51
+5441,Petits budgets,4,18,Moins de 35 ans,1,541110.0,1,Doctorat,Veuf/Veuve,388,13,5,6,2,2,0,0,97
+5302,Réguliers,2,59,55-64 ans,4,783940.0,0,Licence,En couple,1428,15,4,5,6,1,0,1,13
+4687,Réguliers,2,46,45-54 ans,3,807390.0,0,Master,Marié(e),1633,23,3,9,11,1,0,0,92
+1087,Petits budgets,4,27,Moins de 35 ans,1,226690.0,1,Master,En couple,173,7,4,2,1,3,0,1,30
+6859,Petits budgets,4,62,55-64 ans,4,292360.0,1,Licence,Célibataire,99,7,4,3,0,2,0,0,30
+9860,Petits budgets,4,37,35-44 ans,2,449110.0,1,Licence,En couple,215,9,4,4,1,3,0,0,11
+7129,Réguliers,2,36,35-44 ans,2,546930.0,1,Doctorat,Marié(e),929,23,6,13,4,8,0,0,72
+5866,Petits budgets,4,43,35-44 ans,2,481860.0,1,Licence,En couple,219,9,4,4,1,3,0,0,39
+10521,Familles,3,47,45-54 ans,3,548090.0,2,Licence,Marié(e),174,8,2,5,1,4,0,1,0
+7393,Familles,3,39,35-44 ans,2,415800.0,2,Licence,En couple,92,6,2,3,1,3,0,0,15
+7849,Réguliers,2,21,Moins de 35 ans,1,803360.0,0,Doctorat,Marié(e),1052,24,2,13,9,1,0,0,12
+332,Petits budgets,4,28,Moins de 35 ans,1,477430.0,1,Licence,Marié(e),275,11,4,6,1,3,1,1,56
+9847,Réguliers,2,56,55-64 ans,4,629720.0,1,Bac+2,Marié(e),587,14,7,3,4,2,0,0,39
+531,Réguliers,2,24,Moins de 35 ans,1,573330.0,1,Doctorat,Divorcé(e),1662,22,8,9,5,11,0,1,55
+9576,Petits budgets,4,29,Moins de 35 ans,1,323130.0,1,Doctorat,En couple,159,8,4,4,0,3,0,0,60
+6906,Premium,1,31,Moins de 35 ans,1,849530.0,0,Master,Veuf/Veuve,1024,17,3,4,10,1,3,1,73
+7419,Petits budgets,4,31,Moins de 35 ans,1,270710.0,1,Master,Divorcé(e),35,5,2,3,0,2,0,0,90
+3170,Réguliers,2,37,35-44 ans,2,681480.0,0,Master,En couple,1042,14,4,6,4,1,0,0,86
+8527,Familles,3,57,55-64 ans,4,657350.0,2,Master,En couple,395,14,6,6,2,5,0,0,37
+7872,Premium,1,25,Moins de 35 ans,1,868360.0,0,Doctorat,Marié(e),557,22,6,6,10,1,3,1,7
+9931,Familles,3,21,Moins de 35 ans,1,40230.0,2,Doctorat,Marié(e),9,0,0,0,0,15,0,0,29
+10595,Petits budgets,4,24,Moins de 35 ans,1,300930.0,0,Licence,Marié(e),69,5,2,3,0,1,0,0,19
+4609,Réguliers,2,52,45-54 ans,3,577050.0,1,Doctorat,Marié(e),486,15,8,6,1,3,0,0,14
+5010,Petits budgets,4,38,35-44 ans,2,250080.0,1,Licence,Célibataire,34,4,1,3,0,2,0,0,72
+4427,Premium,1,26,Moins de 35 ans,1,832570.0,0,Bac+2,Célibataire,1365,27,5,12,10,1,2,1,56
+11148,Petits budgets,4,47,45-54 ans,3,222800.0,1,Licence,En couple,13,3,1,2,0,1,0,0,85
+1168,Réguliers,2,49,45-54 ans,3,721590.0,0,Doctorat,Marié(e),1401,20,4,10,6,1,0,0,62
+9595,Réguliers,2,49,45-54 ans,3,642600.0,0,Licence,En couple,1574,13,4,4,5,1,0,1,1
+10163,Réguliers,2,55,55-64 ans,4,827330.0,0,Doctorat,Célibataire,1323,19,8,7,4,1,0,1,28
+2886,Premium,1,25,Moins de 35 ans,1,742900.0,1,Master,Divorcé(e),1217,28,10,10,8,4,2,1,70
+6710,Familles,3,44,35-44 ans,2,582170.0,3,Master,Célibataire,103,6,2,4,0,1,0,0,84
+5316,Petits budgets,4,32,Moins de 35 ans,1,210240.0,0,Master,En couple,84,6,2,4,0,1,0,0,89
+9029,Réguliers,2,48,45-54 ans,3,701160.0,0,Doctorat,Marié(e),1536,22,2,12,8,1,0,0,73
+521,Réguliers,2,42,35-44 ans,2,540060.0,1,Licence,En couple,581,16,8,7,1,2,0,0,42
+1459,Réguliers,2,45,45-54 ans,3,690630.0,1,Doctorat,Marié(e),928,13,5,5,3,1,0,0,16
+10241,Petits budgets,4,39,35-44 ans,2,114480.0,0,Bac+2,Divorcé(e),14,3,1,2,0,1,0,0,16
+1630,Réguliers,2,23,Moins de 35 ans,1,618250.0,1,Licence,Célibataire,424,14,4,8,2,1,0,0,56
+3254,Réguliers,2,35,35-44 ans,2,708860.0,1,Licence,Marié(e),960,13,5,4,4,1,0,0,65
+9064,Premium,1,63,55-64 ans,4,691090.0,0,Licence,Marié(e),1555,19,6,7,6,1,1,1,10
+3678,Réguliers,2,57,55-64 ans,4,602080.0,2,Licence,Veuf/Veuve,656,18,8,7,3,11,1,1,13
+4227,Familles,3,18,Moins de 35 ans,1,328890.0,2,Master,En couple,55,6,2,3,1,3,0,0,78
+9467,Petits budgets,4,23,Moins de 35 ans,1,347380.0,1,Licence,Célibataire,20,4,1,3,0,1,0,0,51
+8486,Petits budgets,4,22,Moins de 35 ans,1,305380.0,1,Master,En couple,367,13,9,4,0,4,0,0,27
+2186,Premium,1,42,35-44 ans,2,823260.0,0,Bac+2,En couple,2257,21,5,6,10,1,3,1,30
+3286,Petits budgets,4,47,45-54 ans,3,266420.0,1,Doctorat,Divorcé(e),42,5,2,3,0,2,0,0,71
+8602,Réguliers,2,24,Moins de 35 ans,1,699320.0,1,Licence,Divorcé(e),1049,24,7,11,6,2,0,0,97
+3722,Familles,3,33,Moins de 35 ans,1,445030.0,2,Licence,Célibataire,48,5,2,3,0,2,0,0,83
+6715,Réguliers,2,48,45-54 ans,3,602000.0,1,Doctorat,Célibataire,685,19,6,11,2,6,0,0,3
+4796,Petits budgets,4,42,35-44 ans,2,496380.0,1,Licence,Divorcé(e),39,4,1,3,0,1,0,0,71
+9612,Petits budgets,4,35,35-44 ans,2,238300.0,0,Bac+2,Célibataire,43,4,1,3,0,1,0,0,3
+3766,Réguliers,2,36,35-44 ans,2,330510.0,0,Master,Veuf/Veuve,835,18,9,8,1,3,0,1,15
+1399,Premium,1,34,Moins de 35 ans,1,729050.0,0,Licence,Marié(e),1515,19,3,9,7,1,1,1,52
+1570,Réguliers,2,27,Moins de 35 ans,1,697020.0,1,Doctorat,En couple,1039,24,7,10,7,2,0,0,8
+3426,Réguliers,2,36,35-44 ans,2,703000.0,1,Licence,Divorcé(e),1596,23,5,13,5,3,0,0,89
+3074,Réguliers,2,40,35-44 ans,2,706430.0,0,Doctorat,Marié(e),1828,17,5,4,8,1,0,1,66
+8341,Petits budgets,4,50,45-54 ans,3,303960.0,1,Doctorat,Marié(e),34,4,1,2,1,2,1,1,22
+5180,Petits budgets,4,38,35-44 ans,2,506160.0,1,Doctorat,Divorcé(e),149,8,4,4,0,2,0,0,56
+6461,Réguliers,2,44,35-44 ans,2,627720.0,1,Master,Célibataire,946,22,5,11,6,1,1,1,74
+7679,Petits budgets,4,22,Moins de 35 ans,1,302980.0,0,Doctorat,Célibataire,28,5,1,3,1,1,0,0,48
+10702,Réguliers,2,32,Moins de 35 ans,1,524130.0,1,Licence,Célibataire,450,15,7,7,1,2,0,0,67
+7505,Familles,3,16,Moins de 35 ans,1,441550.0,2,Doctorat,Marié(e),46,4,1,2,1,1,0,0,24
+5113,Premium,1,25,Moins de 35 ans,1,869790.0,0,Doctorat,Divorcé(e),1702,15,5,5,5,1,1,1,67
+10858,Réguliers,2,42,35-44 ans,2,765320.0,2,Licence,En couple,820,21,9,7,5,4,0,0,38
+2961,Petits budgets,4,64,55-64 ans,4,420810.0,1,Licence,Marié(e),382,13,6,4,3,2,1,1,86
+2747,Réguliers,2,21,Moins de 35 ans,1,675460.0,0,Doctorat,Marié(e),2126,19,4,5,10,1,0,0,90
+3010,Premium,1,30,Moins de 35 ans,1,884200.0,0,Master,En couple,2069,19,4,8,7,1,3,1,87
+5790,Petits budgets,4,46,45-54 ans,3,311580.0,1,Licence,Marié(e),72,5,2,3,0,2,0,0,62
+6892,Premium,1,24,Moins de 35 ans,1,616710.0,1,Licence,Divorcé(e),732,20,10,6,4,8,2,1,23
+1743,Réguliers,2,35,35-44 ans,2,697190.0,0,Licence,Célibataire,801,10,2,5,3,1,0,0,99
+3578,Petits budgets,4,42,35-44 ans,2,491600.0,1,Licence,Divorcé(e),236,10,3,6,1,2,0,0,29
+8462,Petits budgets,4,37,35-44 ans,2,248820.0,1,Bac,En couple,80,4,1,2,1,1,1,1,52
+5558,Premium,1,23,Moins de 35 ans,1,909330.0,0,Doctorat,Célibataire,1685,14,4,4,6,1,1,1,90
+8780,Réguliers,2,45,45-54 ans,3,592920.0,1,Doctorat,En couple,507,16,3,8,5,2,0,0,71
+10789,Familles,3,35,35-44 ans,2,457590.0,2,Doctorat,Marié(e),68,5,2,3,0,2,0,0,13
+10779,Petits budgets,4,16,Moins de 35 ans,1,221480.0,0,Licence,Célibataire,49,4,1,3,0,1,0,0,16
+5896,Réguliers,2,44,35-44 ans,2,733950.0,0,Master,Marié(e),397,14,4,6,4,1,0,0,94
+2337,Petits budgets,4,18,Moins de 35 ans,1,298190.0,1,Licence,Divorcé(e),39,6,3,3,0,3,0,0,77
+10951,Petits budgets,4,43,35-44 ans,2,456880.0,1,Licence,Marié(e),306,12,3,8,1,2,1,1,20
+544,Réguliers,2,24,Moins de 35 ans,1,628200.0,0,Licence,Marié(e),976,13,3,6,4,1,0,0,51
+17,Réguliers,2,59,55-64 ans,4,604910.0,1,Doctorat,Marié(e),1028,24,6,7,11,4,0,0,81
+10680,Petits budgets,4,29,Moins de 35 ans,1,332350.0,1,Licence,En couple,70,6,3,3,0,1,0,0,71
+3265,Petits budgets,4,28,Moins de 35 ans,1,357010.0,0,Licence,Marié(e),46,4,1,3,0,1,0,0,36
+5623,Petits budgets,4,22,Moins de 35 ans,1,315350.0,1,Master,Marié(e),51,4,1,2,1,1,1,1,95
+5832,Réguliers,2,27,Moins de 35 ans,1,925560.0,0,Bac+2,En couple,1263,21,3,13,5,0,0,0,32
+5544,Réguliers,2,51,45-54 ans,3,673840.0,1,Licence,Célibataire,1490,20,7,5,8,2,1,1,32
+6417,Réguliers,2,65,65 ans et plus,5,805730.0,0,Master,En couple,1564,23,4,13,6,1,0,0,85
+5831,Premium,1,29,Moins de 35 ans,1,778700.0,1,Licence,Marié(e),1815,15,5,5,5,3,2,1,93
+7101,Réguliers,2,31,Moins de 35 ans,1,522780.0,1,Doctorat,Veuf/Veuve,1198,25,10,10,5,6,0,0,24
+10176,Premium,1,42,35-44 ans,2,571070.0,1,Licence,Célibataire,416,16,4,8,4,7,2,1,44
+2326,Petits budgets,4,52,45-54 ans,3,189290.0,0,Licence,Marié(e),85,5,1,4,0,1,0,0,15
+4385,Petits budgets,4,36,35-44 ans,2,360380.0,1,Doctorat,Célibataire,47,6,3,3,0,2,0,0,82
+2929,Petits budgets,4,30,Moins de 35 ans,1,201800.0,0,Licence,Célibataire,137,7,2,4,1,1,0,0,27
+10686,Familles,3,30,Moins de 35 ans,1,342300.0,2,Doctorat,En couple,21,3,1,2,0,1,0,0,72
+2546,Petits budgets,4,40,35-44 ans,2,318780.0,1,Bac+2,Célibataire,70,5,1,4,0,1,0,0,7
+3283,Réguliers,2,16,Moins de 35 ans,1,709320.0,1,Bac+2,Marié(e),909,20,6,12,2,2,0,0,57
+3138,Premium,1,37,35-44 ans,2,912490.0,0,Licence,Célibataire,1676,22,7,6,9,0,4,1,84
+4994,Premium,1,28,Moins de 35 ans,1,775980.0,0,Master,Célibataire,1735,25,7,13,5,1,1,1,53
+7966,Réguliers,2,46,45-54 ans,3,809820.0,2,Licence,Célibataire,1191,27,11,11,5,3,0,0,48
+3112,Petits budgets,4,20,Moins de 35 ans,1,227010.0,1,Master,Marié(e),24,4,1,3,0,1,0,0,2
+10872,Premium,1,36,35-44 ans,2,552120.0,1,Doctorat,Marié(e),1182,17,4,11,2,3,2,1,65
+2181,Réguliers,2,33,Moins de 35 ans,1,706170.0,0,Licence,Marié(e),1280,13,3,7,3,1,0,0,45
+1867,Réguliers,2,38,35-44 ans,2,648490.0,0,Licence,Célibataire,1336,18,9,6,3,1,0,1,42
+1518,Réguliers,2,20,Moins de 35 ans,1,626940.0,2,Master,Marié(e),749,19,9,7,3,5,0,0,29
+5734,Familles,3,36,35-44 ans,2,619170.0,2,Doctorat,Marié(e),91,6,2,4,0,1,0,0,83
+2878,Réguliers,2,35,35-44 ans,2,674720.0,1,Doctorat,Marié(e),414,13,4,7,2,2,0,0,93
+1458,Petits budgets,4,35,35-44 ans,2,210590.0,1,Master,Marié(e),44,6,3,3,0,3,0,0,40
+7007,Familles,3,37,35-44 ans,2,295430.0,2,Master,Marié(e),63,6,3,2,1,2,0,0,47
+6200,Réguliers,2,39,35-44 ans,2,759030.0,1,Licence,Marié(e),901,21,6,9,6,2,0,0,50
+1403,Familles,3,46,45-54 ans,3,349840.0,2,Bac+2,En couple,38,4,1,3,0,2,0,0,40
+4827,Réguliers,2,26,Moins de 35 ans,1,549980.0,1,Doctorat,Célibataire,455,15,4,9,2,5,0,1,3
+6250,Réguliers,2,47,45-54 ans,3,543560.0,1,Doctorat,Veuf/Veuve,775,21,11,8,2,3,0,1,62
+9291,Petits budgets,4,33,Moins de 35 ans,1,342420.0,1,Master,Marié(e),15,3,0,3,0,1,0,0,25
+2478,Petits budgets,4,20,Moins de 35 ans,1,254100.0,1,Licence,Marié(e),38,5,1,4,0,1,0,0,48
+1139,Premium,1,19,Moins de 35 ans,1,733560.0,0,Doctorat,Marié(e),1512,21,5,5,11,1,3,1,56
+5138,Petits budgets,4,28,Moins de 35 ans,1,283200.0,1,Licence,En couple,43,4,1,3,0,1,0,0,68
+5393,Petits budgets,4,45,45-54 ans,3,237630.0,1,Licence,Célibataire,42,4,1,3,0,1,0,0,64
+10413,Réguliers,2,41,35-44 ans,2,725700.0,0,Licence,Marié(e),1089,22,4,12,6,1,0,0,67
+5015,Petits budgets,4,45,45-54 ans,3,345290.0,1,Master,Marié(e),162,7,2,3,2,2,0,0,94
+10868,Réguliers,2,34,Moins de 35 ans,1,707920.0,0,Licence,Veuf/Veuve,1272,17,3,10,4,2,0,0,82
+10676,Réguliers,2,31,Moins de 35 ans,1,632110.0,0,Licence,Marié(e),1173,18,3,7,8,2,0,1,3
+2495,Réguliers,2,22,Moins de 35 ans,1,838910.0,1,Master,Marié(e),816,21,4,10,7,1,0,0,24
+7842,Familles,3,28,Moins de 35 ans,1,360650.0,2,Licence,Célibataire,74,6,3,3,0,3,0,0,54
+9955,Petits budgets,4,31,Moins de 35 ans,1,398980.0,1,Licence,En couple,134,7,3,4,0,2,0,0,20
+6663,Petits budgets,4,20,Moins de 35 ans,1,511410.0,0,Doctorat,Célibataire,157,8,3,4,1,1,0,0,96
+2162,Réguliers,2,24,Moins de 35 ans,1,569390.0,1,Licence,Marié(e),561,16,3,10,3,2,0,0,19
+3434,Réguliers,2,37,35-44 ans,2,808720.0,0,Licence,Célibataire,1336,18,4,10,4,1,0,0,60
+7919,Réguliers,2,43,35-44 ans,2,723350.0,0,Doctorat,En couple,2092,22,10,8,4,1,0,1,2
+5626,Réguliers,2,65,65 ans et plus,5,617980.0,0,Doctorat,Célibataire,463,15,4,9,2,1,0,0,13
+6428,Réguliers,2,56,55-64 ans,4,768420.0,0,Doctorat,Veuf/Veuve,1130,16,1,7,8,1,0,0,37
+8514,Petits budgets,4,38,35-44 ans,2,294780.0,1,Licence,En couple,20,4,1,3,0,1,0,0,59
+10448,Petits budgets,4,31,Moins de 35 ans,1,469980.0,1,Licence,Célibataire,377,13,5,5,3,5,1,1,55
+2109,Premium,1,38,35-44 ans,2,968430.0,0,Licence,Célibataire,1544,27,6,10,11,1,1,1,60
+7530,Familles,3,45,45-54 ans,3,565510.0,2,Doctorat,Veuf/Veuve,138,7,2,4,1,3,0,0,48
+8925,Réguliers,2,21,Moins de 35 ans,1,700530.0,1,Master,Marié(e),1012,23,8,10,5,3,0,0,38
+3009,Premium,1,30,Moins de 35 ans,1,716700.0,0,Doctorat,Veuf/Veuve,1766,14,5,6,3,1,3,1,8
+6355,Familles,3,48,45-54 ans,3,443590.0,2,Licence,Marié(e),45,6,2,4,0,3,0,0,19
+3517,Familles,3,29,Moins de 35 ans,1,408870.0,2,Licence,Célibataire,161,7,3,3,1,3,0,1,32
+1158,Petits budgets,4,36,35-44 ans,2,488770.0,1,Licence,Divorcé(e),144,7,3,4,0,1,0,0,27
+6203,Réguliers,2,36,35-44 ans,2,744850.0,0,Licence,En couple,1734,25,6,12,7,1,0,0,58
+7165,Réguliers,2,23,Moins de 35 ans,1,644740.0,1,Licence,En couple,823,20,8,10,2,2,0,0,59
+3595,Réguliers,2,29,Moins de 35 ans,1,772260.0,1,Licence,En couple,1138,26,6,12,8,2,0,0,29
+8537,Premium,1,28,Moins de 35 ans,1,726430.0,0,Licence,Veuf/Veuve,1429,20,3,7,10,1,1,1,60
+4331,Premium,1,17,Moins de 35 ans,1,857380.0,0,Master,En couple,1371,20,3,11,6,1,2,1,41
+6281,Réguliers,2,17,Moins de 35 ans,1,556860.0,1,Licence,Divorcé(e),982,14,6,5,3,2,1,1,27
+4338,Petits budgets,4,48,45-54 ans,3,390620.0,1,Licence,Célibataire,44,4,1,3,0,1,1,1,28
+2452,Familles,3,26,Moins de 35 ans,1,346000.0,2,Licence,En couple,318,12,5,5,2,5,0,1,8
+9507,Petits budgets,4,34,Moins de 35 ans,1,407940.0,1,Licence,Marié(e),434,14,6,5,3,2,0,0,18
+8360,Familles,3,27,Moins de 35 ans,1,546900.0,2,Bac+2,Marié(e),198,9,3,5,1,3,0,0,76
+10311,Petits budgets,4,57,55-64 ans,4,44280.0,1,Licence,Marié(e),359,25,25,0,0,0,0,0,0
+5117,Petits budgets,4,25,Moins de 35 ans,1,326320.0,0,Bac+2,Marié(e),576,16,4,8,4,2,0,0,32
+4867,Familles,3,31,Moins de 35 ans,1,382360.0,2,Doctorat,Célibataire,88,7,3,4,0,4,0,0,2
+9289,Petits budgets,4,50,45-54 ans,3,367810.0,1,Licence,Marié(e),63,5,2,2,1,1,0,1,16
+10913,Petits budgets,4,48,45-54 ans,3,313850.0,1,Master,Célibataire,27,3,1,2,0,1,1,1,56
+3032,Petits budgets,4,23,Moins de 35 ans,1,245700.0,1,Licence,Marié(e),193,8,4,4,0,3,0,0,97
+8524,Petits budgets,4,46,45-54 ans,3,255090.0,1,Doctorat,Divorcé(e),101,6,3,3,0,3,0,1,15
+3334,Premium,1,32,Moins de 35 ans,1,946420.0,0,Licence,Marié(e),2211,21,5,9,7,0,2,1,35
+4470,Petits budgets,4,33,Moins de 35 ans,1,586460.0,1,Master,Marié(e),140,7,2,4,1,1,0,0,3
+1406,Familles,3,22,Moins de 35 ans,1,532010.0,2,Licence,Célibataire,415,14,6,5,3,8,0,0,49
+8619,Petits budgets,4,20,Moins de 35 ans,1,219940.0,1,Licence,En couple,22,3,0,3,0,1,0,0,4
+10821,Familles,3,42,35-44 ans,2,571130.0,2,Licence,Marié(e),263,10,4,5,1,6,0,0,45
+4552,Petits budgets,4,33,Moins de 35 ans,1,513730.0,0,Licence,Marié(e),393,11,3,3,5,1,0,0,37
+898,Petits budgets,4,31,Moins de 35 ans,1,234770.0,1,Licence,Marié(e),147,7,3,4,0,3,0,0,39
+9797,Réguliers,2,42,35-44 ans,2,581160.0,1,Licence,Marié(e),443,14,3,8,3,2,0,0,38
+10949,Premium,1,44,35-44 ans,2,729680.0,0,Doctorat,Divorcé(e),1958,18,5,8,5,1,1,1,8
+8212,Petits budgets,4,22,Moins de 35 ans,1,397910.0,1,Master,Marié(e),174,8,3,4,1,2,0,0,89
+6248,Premium,1,37,35-44 ans,2,917120.0,0,Master,Célibataire,2217,27,9,11,7,0,1,1,47
+10164,Premium,1,22,Moins de 35 ans,1,944720.0,1,Licence,Célibataire,1691,15,5,5,5,1,2,1,75
+4547,Familles,3,43,35-44 ans,2,136720.0,2,Licence,En couple,25,4,1,3,0,2,0,0,86
+6815,Premium,1,39,35-44 ans,2,965470.0,0,Bac+2,Marié(e),809,21,7,8,6,0,3,1,4
+4122,Premium,1,58,55-64 ans,4,792050.0,0,Licence,Marié(e),895,15,6,4,5,1,1,1,73
+10841,Réguliers,2,20,Moins de 35 ans,1,565590.0,1,Doctorat,En couple,484,15,4,8,3,3,0,0,46
+5370,Petits budgets,4,19,Moins de 35 ans,1,326440.0,1,Doctorat,Marié(e),413,14,7,6,1,4,1,1,38
+176,Réguliers,2,26,Moins de 35 ans,1,675060.0,1,Bac+2,Célibataire,331,11,4,6,1,1,0,0,73
+4860,Petits budgets,4,26,Moins de 35 ans,1,242060.0,1,Licence,Célibataire,25,4,1,3,0,1,0,0,66
+10757,Petits budgets,4,25,Moins de 35 ans,1,284200.0,1,Doctorat,Divorcé(e),13,3,1,2,0,1,0,0,36
+4023,Petits budgets,4,54,45-54 ans,3,229790.0,1,Licence,Marié(e),115,7,3,2,2,3,0,1,29
+6679,Petits budgets,4,25,Moins de 35 ans,1,332790.0,0,Licence,Célibataire,16,3,0,3,0,1,0,0,29
+9923,Familles,3,26,Moins de 35 ans,1,464230.0,2,Master,Célibataire,92,6,2,4,0,3,0,0,6
+7181,Petits budgets,4,44,35-44 ans,2,303680.0,1,Licence,Marié(e),52,5,2,3,0,2,0,0,97
+3599,Réguliers,2,32,Moins de 35 ans,1,636840.0,1,Licence,Marié(e),1464,20,8,8,4,3,0,0,61
+405,Petits budgets,4,45,45-54 ans,3,416380.0,1,Licence,Divorcé(e),441,13,5,3,5,4,1,1,68
+6870,Réguliers,2,20,Moins de 35 ans,1,688050.0,1,Doctorat,Divorcé(e),283,11,3,7,1,1,0,0,73
+832,Réguliers,2,33,Moins de 35 ans,1,658140.0,1,Doctorat,En couple,747,20,8,10,2,3,0,0,90
+2002,Réguliers,2,18,Moins de 35 ans,1,719640.0,0,Licence,Divorcé(e),1870,16,5,5,6,1,0,0,81
+3657,Petits budgets,4,19,Moins de 35 ans,1,391460.0,1,Licence,Célibataire,165,8,4,4,0,3,0,0,1
+500,Premium,1,54,45-54 ans,3,968760.0,0,Licence,En couple,1941,23,7,9,7,1,3,1,79
+1951,Réguliers,2,22,Moins de 35 ans,1,344450.0,0,Bac,Marié(e),839,21,11,8,2,6,0,0,92
+3262,Réguliers,2,34,Moins de 35 ans,1,682810.0,0,Licence,Célibataire,1655,24,2,13,9,1,0,1,31
+4102,Familles,3,30,Moins de 35 ans,1,372840.0,2,Bac+2,Marié(e),23,3,0,3,0,1,0,0,46
+7042,Petits budgets,4,28,Moins de 35 ans,1,367900.0,0,Licence,Marié(e),66,5,2,2,1,1,0,1,14
+10598,Familles,3,53,45-54 ans,3,279430.0,2,Licence,En couple,37,5,2,3,0,3,0,0,89
+255,Familles,3,17,Moins de 35 ans,1,222630.0,2,Licence,Divorcé(e),21,4,1,3,0,2,0,0,31
+2375,Familles,3,39,35-44 ans,2,302610.0,3,Licence,En couple,22,3,0,3,0,1,0,0,75
+9829,Petits budgets,4,59,55-64 ans,4,285870.0,1,Licence,En couple,78,6,2,4,0,3,0,0,42
+6214,Petits budgets,4,35,35-44 ans,2,438150.0,1,Master,Marié(e),79,5,2,3,0,1,0,0,53
+4954,Familles,3,56,55-64 ans,4,481950.0,2,Licence,Marié(e),265,11,4,5,2,6,0,0,53
+7861,Réguliers,2,19,Moins de 35 ans,1,770270.0,1,Master,Marié(e),1175,17,8,6,3,2,0,0,23
+4837,Réguliers,2,30,Moins de 35 ans,1,713220.0,1,Doctorat,Marié(e),1305,26,8,13,5,2,0,0,57
+9423,Petits budgets,4,26,Moins de 35 ans,1,327650.0,1,Master,Marié(e),46,6,2,4,0,2,0,0,49
+4198,Familles,3,42,35-44 ans,2,296720.0,2,Licence,En couple,25,3,0,3,0,1,0,0,6
+153,Petits budgets,4,62,55-64 ans,4,232720.0,0,Licence,Divorcé(e),46,4,1,3,0,1,0,0,29
+9323,Réguliers,2,25,Moins de 35 ans,1,499120.0,1,Master,En couple,874,22,10,7,5,4,1,1,5
+10001,Petits budgets,4,39,35-44 ans,2,75000.0,1,Bac+2,En couple,100,6,2,3,1,4,0,0,98
+3945,Réguliers,2,24,Moins de 35 ans,1,681170.0,1,Doctorat,Veuf/Veuve,930,23,11,4,8,2,1,1,80
+3799,Réguliers,2,36,35-44 ans,2,672250.0,1,Licence,Marié(e),868,20,7,11,2,3,0,0,4
+8625,Petits budgets,4,32,Moins de 35 ans,1,176490.0,1,Licence,Marié(e),45,6,3,3,0,3,0,0,70
+3491,Réguliers,2,60,55-64 ans,4,559140.0,1,Licence,En couple,1260,25,11,8,6,4,0,0,32
+983,Petits budgets,4,37,35-44 ans,2,400590.0,1,Licence,Marié(e),414,11,6,3,2,1,1,1,82
+9119,Réguliers,2,28,Moins de 35 ans,1,609050.0,1,Licence,En couple,392,13,3,7,3,2,0,0,27
+4786,Réguliers,2,21,Moins de 35 ans,1,753300.0,2,Licence,Marié(e),1109,25,10,12,3,4,0,0,94
+5872,Réguliers,2,22,Moins de 35 ans,1,606890.0,1,Licence,Célibataire,639,18,4,10,4,4,0,0,23
+6568,Petits budgets,4,24,Moins de 35 ans,1,386800.0,1,Licence,Marié(e),79,5,2,3,0,1,0,0,97
+5628,Premium,1,25,Moins de 35 ans,1,614160.0,0,Licence,En couple,1665,23,10,10,3,1,1,1,25
+5631,Réguliers,2,49,45-54 ans,3,497670.0,0,Licence,Célibataire,692,17,5,8,4,1,0,0,92
+4974,Réguliers,2,35,35-44 ans,2,832730.0,3,Licence,Célibataire,1392,19,4,9,6,10,0,0,98
+8416,Petits budgets,4,34,Moins de 35 ans,1,290090.0,1,Licence,Marié(e),44,5,2,3,0,2,0,0,19
+5454,Petits budgets,4,21,Moins de 35 ans,1,450570.0,1,Master,Marié(e),50,5,2,3,0,1,0,0,80
+4095,Petits budgets,4,49,45-54 ans,3,371500.0,1,Licence,Marié(e),467,13,4,6,3,8,0,0,80
+5474,Petits budgets,4,42,35-44 ans,2,430200.0,1,Licence,Célibataire,223,9,4,4,1,3,0,0,79
+4268,Petits budgets,4,20,Moins de 35 ans,1,531540.0,1,Licence,Marié(e),158,8,3,4,1,1,0,0,50
+10701,Premium,1,41,35-44 ans,2,653080.0,0,Licence,Marié(e),1211,27,7,12,8,1,2,1,60
+3507,Réguliers,2,35,35-44 ans,2,764670.0,1,Licence,Célibataire,1575,12,2,5,5,2,0,1,44
+2079,Réguliers,2,20,Moins de 35 ans,1,810440.0,0,Bac+2,Marié(e),1208,21,5,10,6,1,0,0,0
+626,Familles,3,32,Moins de 35 ans,1,328710.0,2,Licence,Marié(e),43,4,1,3,0,1,0,0,28
+4426,Familles,3,33,Moins de 35 ans,1,558010.0,2,Licence,Célibataire,527,15,7,6,2,6,1,1,35
+2591,Réguliers,2,23,Moins de 35 ans,1,763200.0,1,Licence,Veuf/Veuve,932,13,6,4,3,2,0,0,49
+10509,Familles,3,57,55-64 ans,4,369270.0,2,Master,Célibataire,71,6,3,3,0,2,0,0,46
+6382,Familles,3,49,45-54 ans,3,487940.0,2,Licence,En couple,54,4,1,3,0,1,0,0,97
+6673,Petits budgets,4,39,35-44 ans,2,234780.0,0,Licence,Célibataire,129,6,3,3,0,1,0,0,51
+7441,Réguliers,2,32,Moins de 35 ans,1,711280.0,1,Licence,Divorcé(e),1615,24,2,12,10,3,0,0,80
+1071,Réguliers,2,30,Moins de 35 ans,1,701790.0,1,Doctorat,Divorcé(e),1034,23,7,13,3,3,0,0,10
+10061,Réguliers,2,39,35-44 ans,2,594620.0,1,Licence,Marié(e),1088,23,9,12,2,2,0,0,29
+8775,Petits budgets,4,19,Moins de 35 ans,1,383610.0,1,Licence,En couple,137,7,3,3,1,3,0,0,74
+2345,Réguliers,2,46,45-54 ans,3,700380.0,0,Doctorat,En couple,1244,16,4,8,4,1,0,0,54
+322,Familles,3,32,Moins de 35 ans,1,425540.0,2,Licence,En couple,41,5,2,3,0,2,0,0,93
+10897,Réguliers,2,19,Moins de 35 ans,1,674450.0,1,Licence,Marié(e),1174,27,9,12,6,5,0,0,63
+123,Réguliers,2,45,45-54 ans,3,670460.0,1,Licence,Veuf/Veuve,993,13,4,4,5,2,0,0,92
+6103,Petits budgets,4,24,Moins de 35 ans,1,421920.0,0,Licence,Marié(e),100,6,2,3,1,1,0,0,40
+7899,Réguliers,2,25,Moins de 35 ans,1,776100.0,1,Doctorat,Marié(e),1680,15,4,4,7,2,0,0,70
+10500,Petits budgets,4,23,Moins de 35 ans,1,317610.0,1,Licence,Marié(e),98,7,3,4,0,2,0,0,96
+1655,Petits budgets,4,28,Moins de 35 ans,1,343500.0,1,Licence,En couple,48,4,1,3,0,1,0,0,81
+2406,Réguliers,2,44,35-44 ans,2,545910.0,1,Licence,En couple,519,16,6,8,2,3,0,0,63
+2712,Réguliers,2,34,Moins de 35 ans,1,718660.0,1,Licence,Marié(e),715,19,6,10,3,1,0,0,85
+5517,Petits budgets,4,24,Moins de 35 ans,1,252930.0,1,Licence,Marié(e),37,4,1,2,1,1,0,0,51
+10643,Réguliers,2,51,45-54 ans,3,420000.0,0,Doctorat,Célibataire,653,18,5,11,2,2,0,1,23
+2254,Réguliers,2,51,45-54 ans,3,695200.0,0,Licence,Marié(e),1455,20,9,5,6,1,0,0,95
+10281,Réguliers,2,50,45-54 ans,3,647130.0,1,Licence,Divorcé(e),602,17,5,7,5,2,0,1,11
+6958,Petits budgets,4,25,Moins de 35 ans,1,278890.0,1,Master,Marié(e),26,4,1,2,1,1,0,0,42
+954,Petits budgets,4,32,Moins de 35 ans,1,221230.0,0,Bac,Veuf/Veuve,102,6,2,3,1,1,0,0,77
+4643,Petits budgets,4,17,Moins de 35 ans,1,278030.0,1,Licence,Marié(e),176,7,3,4,0,2,0,0,40
+6497,Petits budgets,4,32,Moins de 35 ans,1,516510.0,1,Licence,Marié(e),433,13,6,5,2,4,0,0,32
+5396,Réguliers,2,54,45-54 ans,3,684870.0,0,Licence,Marié(e),1366,29,9,13,7,1,0,0,48
+1052,Réguliers,2,33,Moins de 35 ans,1,567960.0,1,Licence,Marié(e),1001,24,8,7,9,3,0,0,24
+2802,Réguliers,2,21,Moins de 35 ans,1,870000.0,0,Bac+2,Marié(e),961,17,4,7,6,1,0,0,61
+6343,Premium,1,39,35-44 ans,2,798230.0,1,Licence,Marié(e),1518,22,6,7,9,1,1,1,6
+6507,Petits budgets,4,47,45-54 ans,3,308280.0,1,Licence,Célibataire,56,6,1,4,1,2,0,0,16
+7901,Petits budgets,4,29,Moins de 35 ans,1,341090.0,1,Master,Marié(e),22,3,0,3,0,1,0,0,39
+4865,Familles,3,45,45-54 ans,3,533670.0,2,Master,Divorcé(e),400,14,5,8,1,7,0,1,2
+2686,Petits budgets,4,59,55-64 ans,4,223900.0,0,Bac,En couple,26,3,1,2,0,1,0,0,49
+3107,Réguliers,2,24,Moins de 35 ans,1,713220.0,1,Licence,En couple,350,12,4,7,1,1,0,0,31
+7734,Premium,1,34,Moins de 35 ans,1,792440.0,0,Licence,Célibataire,1216,21,4,7,10,1,2,1,58
+1146,Réguliers,2,26,Moins de 35 ans,1,499120.0,1,Master,En couple,874,22,10,7,5,4,1,1,5
+11031,Familles,3,46,45-54 ans,3,486990.0,2,Doctorat,Marié(e),40,4,1,3,0,1,0,0,90
+7428,Réguliers,2,36,35-44 ans,2,801440.0,0,Licence,En couple,1367,18,3,8,7,1,0,0,47
+975,Familles,3,38,35-44 ans,2,542520.0,2,Licence,Célibataire,264,10,4,5,1,5,0,0,25
+1103,Premium,1,46,45-54 ans,3,819290.0,1,Master,Marié(e),2053,18,4,10,4,2,2,1,60
+3422,Premium,1,30,Moins de 35 ans,1,760680.0,1,Licence,Marié(e),1376,9,2,4,3,1,2,1,67
+1055,Familles,3,54,45-54 ans,3,532040.0,2,Master,Marié(e),45,4,1,3,0,1,0,0,40
+6544,Réguliers,2,34,Moins de 35 ans,1,679110.0,1,Doctorat,En couple,976,24,6,11,7,3,0,0,63
+1241,Petits budgets,4,22,Moins de 35 ans,1,147960.0,1,Bac+2,Marié(e),51,4,1,3,0,2,0,1,1
+2909,Premium,1,40,35-44 ans,2,781280.0,1,Doctorat,Marié(e),1264,18,8,6,4,2,2,1,89
+5802,Petits budgets,4,46,45-54 ans,3,141880.0,0,Bac,Marié(e),75,6,2,4,0,1,0,0,40
+1407,Petits budgets,4,27,Moins de 35 ans,1,204250.0,1,Bac,Marié(e),57,5,2,3,0,2,0,0,5
+6183,Petits budgets,4,49,45-54 ans,3,586460.0,1,Master,Marié(e),140,7,2,4,1,1,0,0,3
+340,Réguliers,2,54,45-54 ans,3,729670.0,1,Licence,Divorcé(e),497,17,7,8,2,2,1,1,1
+5991,Petits budgets,4,26,Moins de 35 ans,1,481500.0,1,Master,Marié(e),266,10,5,4,1,3,0,0,24
+3104,Premium,1,62,55-64 ans,4,823320.0,0,Licence,Célibataire,2006,20,5,12,3,1,1,1,89
+9729,Familles,3,22,Moins de 35 ans,1,582750.0,2,Licence,Veuf/Veuve,615,17,8,7,2,6,0,0,48
+1008,Réguliers,2,24,Moins de 35 ans,1,449530.0,0,Doctorat,En couple,1021,23,7,13,3,1,1,1,31
+11091,Familles,3,23,Moins de 35 ans,1,345870.0,2,Licence,En couple,22,4,1,3,0,2,0,0,68
+3969,Petits budgets,4,52,45-54 ans,3,430180.0,1,Master,En couple,133,6,2,2,2,1,0,0,46
+1916,Petits budgets,4,39,35-44 ans,2,457360.0,1,Master,Marié(e),437,14,7,6,1,5,0,0,92
+9907,Réguliers,2,22,Moins de 35 ans,1,664760.0,1,Master,En couple,1013,24,6,10,8,2,0,0,80
+87,Petits budgets,4,31,Moins de 35 ans,1,277330.0,1,Bac+2,Marié(e),57,5,2,3,0,2,0,0,16
+8659,Réguliers,2,37,35-44 ans,2,698050.0,1,Doctorat,En couple,1038,25,6,11,8,2,0,0,50
+6262,Réguliers,2,20,Moins de 35 ans,1,722170.0,0,Master,Célibataire,1573,21,3,8,10,1,0,0,93
+6147,Petits budgets,4,51,45-54 ans,3,258180.0,1,Licence,Divorcé(e),28,3,0,2,1,1,0,0,51
+8832,Petits budgets,4,46,45-54 ans,3,375090.0,1,Master,En couple,123,7,3,4,0,2,0,0,24
+10067,Familles,3,33,Moins de 35 ans,1,251760.0,2,Bac+2,En couple,13,3,1,2,0,1,0,0,79
+7532,Petits budgets,4,59,55-64 ans,4,435860.0,1,Licence,Marié(e),132,7,3,4,0,3,0,0,26
+4915,Réguliers,2,30,Moins de 35 ans,1,532300.0,1,Bac+2,Marié(e),732,19,5,12,2,4,0,0,86
+2115,Familles,3,62,55-64 ans,4,501160.0,2,Licence,En couple,66,5,1,4,0,2,1,1,68
+2088,Premium,1,39,35-44 ans,2,849060.0,0,Licence,En couple,1631,23,5,12,6,1,3,1,98
+2493,Réguliers,2,38,35-44 ans,2,612860.0,1,Licence,Marié(e),608,16,7,8,1,2,0,0,34
+6292,Premium,1,23,Moins de 35 ans,1,823330.0,0,Doctorat,Marié(e),1822,17,4,10,3,1,1,1,60
+1631,Réguliers,2,51,45-54 ans,3,652200.0,0,Doctorat,En couple,1282,19,8,7,4,4,0,1,3
+10104,Familles,3,31,Moins de 35 ans,1,335900.0,3,Licence,En couple,8,3,1,2,0,1,0,0,65
+3006,Petits budgets,4,23,Moins de 35 ans,1,309920.0,1,Licence,Divorcé(e),43,4,1,3,0,1,0,0,83
+3919,Premium,1,16,Moins de 35 ans,1,723090.0,0,Master,Célibataire,1931,19,5,8,6,1,1,1,64
+642,Petits budgets,4,34,Moins de 35 ans,1,160050.0,1,Bac,Marié(e),103,5,2,2,1,3,0,0,69
+4369,Réguliers,2,42,35-44 ans,2,654870.0,0,Master,Célibataire,1169,14,3,6,5,3,0,0,48
+10127,Réguliers,2,52,45-54 ans,3,586920.0,1,Licence,Marié(e),395,14,8,4,2,1,0,0,21
+271,Familles,3,20,Moins de 35 ans,1,405900.0,2,Licence,Veuf/Veuve,258,10,3,3,4,5,1,1,30
+4973,Petits budgets,4,42,35-44 ans,2,205870.0,1,Licence,Célibataire,25,4,1,2,1,1,0,0,39
+2948,Petits budgets,4,23,Moins de 35 ans,1,626370.0,1,Master,Divorcé(e),185,9,2,5,2,1,0,0,76
+2715,Familles,3,49,45-54 ans,3,294350.0,2,Master,Divorcé(e),180,7,3,2,2,4,0,1,11
+10432,Petits budgets,4,47,45-54 ans,3,193460.0,1,Licence,Divorcé(e),22,4,1,3,0,1,0,0,26
+9216,Familles,3,35,35-44 ans,2,357880.0,2,Licence,Marié(e),44,5,2,3,0,2,0,0,34
+7124,Familles,3,41,35-44 ans,2,369970.0,2,Licence,Divorcé(e),94,7,2,4,1,5,0,0,72
+9727,Petits budgets,4,27,Moins de 35 ans,1,235390.0,0,Licence,Marié(e),81,6,2,4,0,1,0,0,13
+5136,Premium,1,32,Moins de 35 ans,1,653330.0,1,Licence,Célibataire,798,21,9,8,4,7,2,1,58
+9790,Premium,1,47,45-54 ans,3,784990.0,0,Licence,Célibataire,1334,18,11,4,3,1,1,1,12
+1818,Petits budgets,4,32,Moins de 35 ans,1,297320.0,1,Doctorat,En couple,38,4,2,2,0,1,0,0,23
+1100,Familles,3,28,Moins de 35 ans,1,412750.0,3,Master,En couple,61,7,3,3,1,4,0,0,33
+7873,Familles,3,33,Moins de 35 ans,1,635160.0,2,Doctorat,En couple,300,12,4,7,1,4,0,0,30
+10609,Petits budgets,4,48,45-54 ans,3,427690.0,1,Doctorat,Marié(e),88,6,1,4,1,2,0,0,15
+6950,Familles,3,28,Moins de 35 ans,1,495720.0,2,Master,Marié(e),54,5,2,3,0,2,0,0,25
+7233,Premium,1,23,Moins de 35 ans,1,692090.0,0,Licence,Marié(e),1782,14,5,6,3,2,1,1,4
+9481,Petits budgets,4,41,35-44 ans,2,171480.0,1,Licence,Marié(e),68,7,3,3,1,4,0,0,80
+7699,Familles,3,47,45-54 ans,3,405900.0,2,Licence,Veuf/Veuve,258,10,3,3,4,5,1,1,30
+2711,Petits budgets,4,21,Moins de 35 ans,1,305600.0,1,Master,En couple,31,4,1,3,0,1,0,0,6
+8933,Petits budgets,4,25,Moins de 35 ans,1,321460.0,1,Bac+2,Marié(e),66,6,2,4,0,2,0,0,16
+8726,Familles,3,22,Moins de 35 ans,1,417130.0,2,Bac+2,Divorcé(e),174,8,3,4,1,5,0,0,57
+1515,Petits budgets,4,28,Moins de 35 ans,1,341760.0,1,Master,En couple,28,4,1,3,0,1,0,0,9
+5186,Réguliers,2,32,Moins de 35 ans,1,584820.0,1,Doctorat,Marié(e),731,20,7,9,4,2,1,1,59
+10157,Petits budgets,4,43,35-44 ans,2,596860.0,1,Licence,Célibataire,274,11,4,6,1,1,0,0,78
+5667,Réguliers,2,39,35-44 ans,2,608960.0,1,Doctorat,Marié(e),1701,23,9,4,10,3,0,1,90
+902,Réguliers,2,37,35-44 ans,2,629940.0,1,Licence,En couple,312,12,6,4,2,1,0,0,74
+977,Petits budgets,4,28,Moins de 35 ans,1,473200.0,1,Licence,En couple,414,14,5,8,1,6,0,0,10
+7313,Premium,1,48,45-54 ans,3,748590.0,0,Bac+2,Veuf/Veuve,1565,22,6,11,5,1,1,1,63
+7600,Petits budgets,4,32,Moins de 35 ans,1,152530.0,1,Bac,Célibataire,29,4,1,3,0,2,0,0,13
+9706,Petits budgets,4,62,55-64 ans,4,315600.0,1,Doctorat,Célibataire,94,6,2,3,1,2,0,0,98
+2429,Réguliers,2,38,35-44 ans,2,720710.0,1,Licence,Divorcé(e),1338,17,5,8,4,3,0,0,4
+3520,Premium,1,21,Moins de 35 ans,1,911720.0,0,Master,Célibataire,1092,14,4,7,3,0,4,1,94
+10394,Premium,1,39,35-44 ans,2,900000.0,0,Licence,Marié(e),1479,17,4,5,8,1,3,1,91
+4548,Familles,3,27,Moins de 35 ans,1,419670.0,2,Licence,Célibataire,54,4,1,3,0,1,0,0,66
+9362,Réguliers,2,40,35-44 ans,2,692630.0,1,Licence,Célibataire,568,17,9,7,1,1,1,1,14
+3968,Premium,1,20,Moins de 35 ans,1,657060.0,0,Bac+2,Divorcé(e),1199,26,11,12,3,1,3,1,77
+4084,Réguliers,2,23,Moins de 35 ans,1,609340.0,1,Licence,En couple,873,21,6,11,4,2,0,0,41
+6721,Réguliers,2,49,45-54 ans,3,719650.0,1,Licence,Marié(e),1213,14,6,5,3,3,0,0,21
+2829,Premium,1,25,Moins de 35 ans,1,652100.0,1,Licence,Marié(e),731,20,9,8,3,2,2,1,25
+1772,Premium,1,48,45-54 ans,3,791740.0,0,Doctorat,Marié(e),2043,18,5,7,6,1,2,1,2
+1544,Réguliers,2,26,Moins de 35 ans,1,813800.0,0,Master,Divorcé(e),1893,16,4,10,2,1,0,0,51
+492,Petits budgets,4,38,35-44 ans,2,484320.0,1,Doctorat,Célibataire,424,14,7,6,1,5,0,0,3
+4377,Réguliers,2,40,35-44 ans,2,529140.0,1,Licence,Marié(e),575,13,7,3,3,2,1,1,32
+4541,Petits budgets,4,34,Moins de 35 ans,1,389460.0,1,Licence,En couple,257,10,3,6,1,2,0,0,84
+1321,Petits budgets,4,27,Moins de 35 ans,1,260670.0,1,Licence,Marié(e),56,6,3,3,0,3,0,0,49
+8858,Réguliers,2,24,Moins de 35 ans,1,443250.0,1,Doctorat,Marié(e),542,17,8,7,2,4,1,1,69
+3266,Petits budgets,4,18,Moins de 35 ans,1,425230.0,0,Licence,Marié(e),125,6,1,4,1,1,0,0,96
+11187,Petits budgets,4,27,Moins de 35 ans,1,264870.0,1,Bac,Célibataire,69,6,2,3,1,3,0,0,23
+8207,Petits budgets,4,39,35-44 ans,2,532330.0,1,Bac+2,Marié(e),40,4,1,3,0,1,0,0,18
+9723,Réguliers,2,57,55-64 ans,4,677160.0,1,Licence,Marié(e),1016,24,7,13,4,4,1,1,8
+2666,Réguliers,2,50,45-54 ans,3,762340.0,1,Master,Marié(e),907,22,8,11,3,1,1,1,21
+5721,Premium,1,44,35-44 ans,2,841170.0,0,Doctorat,Marié(e),1566,23,7,6,10,1,1,1,60
+10652,Réguliers,2,45,45-54 ans,3,654870.0,0,Master,En couple,1169,14,3,6,5,3,0,0,48
+1646,Petits budgets,4,39,35-44 ans,2,252240.0,1,Bac,Marié(e),46,5,1,3,1,2,0,0,36
+4418,Réguliers,2,26,Moins de 35 ans,1,896160.0,0,Master,Célibataire,1644,24,7,12,5,1,0,1,36
+2656,Familles,3,54,45-54 ans,3,408510.0,2,Licence,Divorcé(e),59,4,1,2,1,1,0,0,63
+7990,Petits budgets,4,39,35-44 ans,2,274690.0,0,Licence,Marié(e),17,3,0,3,0,1,0,0,2
+8722,Premium,1,35,35-44 ans,2,823470.0,0,Bac+2,Marié(e),1853,24,7,10,7,1,2,1,38
+7118,Premium,1,21,Moins de 35 ans,1,738030.0,1,Licence,Marié(e),1528,20,9,6,5,2,1,1,61
+2980,Familles,3,31,Moins de 35 ans,1,88200.0,2,Master,Célibataire,35,6,3,3,0,4,0,0,52
+1839,Petits budgets,4,32,Moins de 35 ans,1,433220.0,0,Licence,Célibataire,141,7,3,4,0,1,0,0,25
+10722,Réguliers,2,50,45-54 ans,3,555930.0,1,Licence,En couple,546,15,6,3,6,2,1,1,63
+2632,Familles,3,35,35-44 ans,2,505010.0,2,Licence,Marié(e),500,13,5,4,4,7,1,1,10
+9014,Familles,3,29,Moins de 35 ans,1,370850.0,2,Licence,Marié(e),61,6,3,3,0,4,0,0,65
+7620,Petits budgets,4,61,55-64 ans,4,161850.0,1,Bac,Célibataire,106,6,2,2,2,2,0,0,71
+10968,Réguliers,2,21,Moins de 35 ans,1,577310.0,1,Licence,Célibataire,704,22,8,6,8,4,0,0,0
+11133,Petits budgets,4,31,Moins de 35 ans,1,484320.0,1,Doctorat,Célibataire,424,14,7,6,1,5,0,1,3
+2736,Réguliers,2,18,Moins de 35 ans,1,738070.0,1,Licence,Marié(e),849,21,5,11,5,2,0,0,88
+1876,Petits budgets,4,43,35-44 ans,2,189290.0,0,Licence,Marié(e),85,5,1,4,0,1,0,0,15
+5959,Familles,3,55,55-64 ans,4,358930.0,2,Licence,Célibataire,199,9,3,5,1,6,0,0,80
+1092,Réguliers,2,26,Moins de 35 ans,1,610140.0,1,Licence,Marié(e),1147,16,9,4,3,4,0,0,17
+4333,Familles,3,49,45-54 ans,3,321440.0,2,Licence,En couple,54,6,2,3,1,4,1,1,76
+3850,Petits budgets,4,26,Moins de 35 ans,1,149180.0,1,Bac,En couple,43,4,1,3,0,1,0,0,52
+6168,Familles,3,54,45-54 ans,3,451460.0,2,Licence,Divorcé(e),53,4,1,2,1,2,0,0,28
+607,Petits budgets,4,44,35-44 ans,2,417690.0,1,Bac+2,Divorcé(e),521,16,8,7,1,6,0,0,31
+10469,Réguliers,2,46,45-54 ans,3,883250.0,0,Licence,En couple,1623,17,6,9,2,1,0,0,42
+6983,Familles,3,17,Moins de 35 ans,1,380540.0,2,Master,Divorcé(e),45,5,2,3,0,2,0,0,24
+3661,Réguliers,2,59,55-64 ans,4,806170.0,0,Bac+2,Célibataire,1435,18,4,8,6,1,0,0,42
+9303,Petits budgets,4,42,35-44 ans,2,53050.0,1,Licence,Marié(e),32,1,1,0,0,0,0,0,12
+692,Familles,3,27,Moins de 35 ans,1,368070.0,2,Licence,En couple,16,3,1,2,0,1,0,0,88
+736,Petits budgets,4,48,45-54 ans,3,284270.0,1,Licence,En couple,52,5,2,3,0,2,0,0,67
+9589,Réguliers,2,26,Moins de 35 ans,1,820320.0,0,Doctorat,Veuf/Veuve,1234,17,4,7,6,0,0,0,54
+4838,Petits budgets,4,50,45-54 ans,3,227750.0,1,Licence,En couple,15,3,1,2,0,1,0,0,40
+9246,Petits budgets,4,21,Moins de 35 ans,1,401010.0,1,Master,En couple,415,13,6,6,1,4,0,0,73
+6261,Réguliers,2,41,35-44 ans,2,580250.0,1,Licence,Marié(e),470,15,3,10,2,3,0,0,81
+7366,Premium,1,35,35-44 ans,2,757770.0,0,Master,Célibataire,1438,20,3,11,6,1,2,1,12
+10659,Petits budgets,4,21,Moins de 35 ans,1,75000.0,1,Bac+2,En couple,53,7,3,2,2,4,0,0,7
+1448,Familles,3,25,Moins de 35 ans,1,335620.0,3,Master,Marié(e),51,6,2,4,0,3,0,0,33
+4286,Réguliers,2,16,Moins de 35 ans,1,576420.0,1,Doctorat,Célibataire,679,19,7,6,6,3,1,1,24
+4749,Familles,3,32,Moins de 35 ans,1,585540.0,2,Licence,En couple,586,16,8,6,2,6,0,0,55
+4478,Réguliers,2,27,Moins de 35 ans,1,637770.0,2,Licence,Marié(e),653,18,11,6,1,8,0,0,87
+4201,Réguliers,2,37,35-44 ans,2,579670.0,1,Licence,Célibataire,468,14,4,8,2,5,0,0,39
+10084,Familles,3,27,Moins de 35 ans,1,244340.0,2,Licence,Marié(e),50,5,2,2,1,2,0,0,9
+7004,Petits budgets,4,43,35-44 ans,2,110120.0,1,Licence,Célibataire,84,6,3,2,1,3,1,1,82
+9817,Réguliers,2,19,Moins de 35 ans,1,448020.0,0,Master,Célibataire,1049,25,9,12,4,2,0,0,71
+8080,Petits budgets,4,53,45-54 ans,3,268160.0,0,Licence,Célibataire,22,3,0,3,0,1,0,0,50
+8372,Petits budgets,4,39,35-44 ans,2,344210.0,1,Licence,Marié(e),30,3,1,2,0,1,0,0,81
+10870,Réguliers,2,37,35-44 ans,2,612230.0,1,Licence,Marié(e),1341,16,9,4,3,2,0,0,46
+4001,Familles,3,52,45-54 ans,3,640140.0,3,Doctorat,En couple,444,15,8,5,2,7,1,1,56
+7270,Premium,1,23,Moins de 35 ans,1,569810.0,0,Licence,Divorcé(e),1241,18,2,13,3,1,1,1,91
+8235,Réguliers,2,20,Moins de 35 ans,1,692450.0,1,Master,En couple,843,21,6,10,5,2,0,0,8
+9405,Familles,3,25,Moins de 35 ans,1,528690.0,2,Doctorat,Marié(e),172,8,3,4,1,3,0,1,40
