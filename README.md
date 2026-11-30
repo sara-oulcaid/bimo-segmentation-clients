@@ -55,6 +55,16 @@ La segmentation a fait émerger une hypothèse : un parent qui a les moyens ach�
 
 Notebooks : [`enquete_analyse.ipynb`](enquete_analyse.ipynb) (tests statistiques, segmentation) et [`verbatims_nlp.ipynb`](verbatims_nlp.ipynb) (réponses ouvertes).
 
+## Social listening sur YouTube : 1 175 commentaires
+
+Pour compléter l'enquête (ce que les gens répondent quand on les interroge) par ce qu'ils disent spontanément, les commentaires publics de 12 vidéos marocaines sur Bimo et ses concurrents ont été collectés avec l'API officielle YouTube Data v3, selon une règle de sélection écrite à l'avance (le youtubeur homonyme « BIMO » et les recettes sont exclus). Les textes, à 69 % en darija et en arabe, sont codés avec le même dictionnaire multilingue que l'enquête.
+
+![Thèmes YouTube](figures/youtube_themes.png)
+
+**Ce que YouTube ajoute à l'enquête** : la nostalgie et le goût confirment le capital affectif de la marque. Mais un risque n'apparaissait pas dans l'enquête : **23 % des commentaires sur la marque, et la moitié des likes, parlent de boycott** (Bimo appartient à Mondelēz) et de soutien aux marques marocaines (Excelo, Tobigo). La santé, qui domine l'enquête, ne pèse que 7 % en ligne. Pour Bimo Hero, la transparence sur la composition doit donc s'accompagner d'une réponse à la question « qui fabrique, et où ? ».
+
+Un protocole de double codage (60 commentaires, kappa de Cohen) est prêt pour valider le codage. Notebook : [`social_listening_youtube.ipynb`](social_listening_youtube.ipynb).
+
 ## Le produit : Bimo Hero
 
 L'enquête montre que le frein n'est pas le prix mais la confiance, et que la confiance se gagne en montrant ce que contient le biscuit.
@@ -70,4 +80,4 @@ pip install -r requirements.txt
 jupyter notebook bimo_segmentation.ipynb
 ```
 
-**Outils** : Python (pandas, scikit-learn, SciPy, statsmodels, matplotlib), Google Forms, Power BI.
+**Outils** : Python (pandas, scikit-learn, SciPy, statsmodels, matplotlib), API YouTube Data v3, Google Forms, Power BI.
