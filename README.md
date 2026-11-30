@@ -37,10 +37,6 @@ D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine complète, av
 
 ![Gamme Bimo Hero](figures/bimo_hero_gamme.jpg)
 
-**La campagne « La Rentrée des Héros »** : stand expérientiel chez Marjane, posts et stories Instagram en darija, affichage urbain, vidéos, puis une séquence d'e-mails de bienvenue jusqu'à l'offre de lancement.
-
-![Campagne Bimo Hero](figures/bimo_hero_campagne.jpg)
-
 ## Lancer le notebook
 
 ```bash
