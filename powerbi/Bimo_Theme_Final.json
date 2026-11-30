@@ -1,0 +1,45 @@
+{
+  "name": "Bimo 360 Brand",
+  "dataColors": [
+    "#DD281D",
+    "#F4A100",
+    "#9575CD",
+    "#66BB6A",
+    "#FF7043",
+    "#42A5F5",
+    "#EC407A",
+    "#26C6DA"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#DD281D",
+  "maximum": "#DD281D",
+  "minimum": "#F4A100",
+  "center": "#F7F7F5",
+  "null": "#CCCCCC",
+  "good": "#66BB6A",
+  "neutral": "#555555",
+  "bad": "#DD281D",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#1A1A1A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#1A1A1A"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#1A1A1A"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#DD281D"
+    }
+  }
+}
