@@ -1,0 +1,41 @@
+{
+  "name": "Bimo Hero",
+  "dataColors": [
+    "#6A3D9A",
+    "#2FA97C",
+    "#E2457A",
+    "#6FAEDC",
+    "#D52B1E",
+    "#F2B230",
+    "#2BB3B1",
+    "#4A2C1A"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#4A2C1A",
+  "tableAccent": "#D52B1E",
+  "good": "#2FA97C",
+  "neutral": "#8A7362",
+  "bad": "#D52B1E",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#4A2C1A"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#4A2C1A"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#4A2C1A"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#D52B1E"
+    }
+  }
+}

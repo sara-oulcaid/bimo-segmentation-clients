@@ -1,0 +1,227 @@
+id,age,ordre_age,tranche_age,ordre_tranche,statut_parent,frequence_achat,connait_bimo,place_bimo,nostalgie,inquietude_sante,composition_rassure,influence_prix,inquiet,payer_plus,sans_hesiter,segment,ordre_segment,suit_marques_rs,repond_confiance
+1,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Une petite partie,5,5,3,5,1,1,0,Méfiants qui se retiennent,1,Parfois,0
+2,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,4,5,3,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+3,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,3,1,1,5,0,1,1,Indifférents,4,"Oui, régulièrement",0
+4,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,3,3,5,2,0,1,0,Indifférents,4,Parfois,0
+5,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,4,3,4,1,0,0,Gros consommateurs sensibles au prix,3,Parfois,0
+6,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,3,4,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+7,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,3,4,2,5,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+8,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Je n'achète pas ou rarement Bimo,1,2,2,4,0,1,0,Indifférents,4,"Non, jamais",0
+9,Moins de 18 ans,1,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,4,2,3,4,0,0,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+10,Moins de 18 ans,1,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,5,2,1,3,0,1,0,Méfiants qui se retiennent,1,"Oui, régulièrement",1
+11,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,5,4,3,2,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+12,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,3,1,3,3,0,1,0,Indifférents,4,"Non, jamais",0
+13,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,5,3,3,3,0,1,1,Méfiants qui se retiennent,1,Parfois,1
+14,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,La quasi-totalité de mes achats,4,4,4,3,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+15,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,4,4,3,2,1,1,1,Fidèles exigeants,2,Parfois,1
+16,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,5,3,5,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+17,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Environ la moitié,4,5,4,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",0
+18,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,5,5,1,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+19,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,4,3,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+20,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,5,3,3,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+21,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,1,3,3,3,0,1,0,Indifférents,4,"Oui, régulièrement",0
+22,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,4,4,3,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+23,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,1,4,5,5,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+24,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,3,4,5,0,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+25,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,2,3,4,0,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+26,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,3,3,3,3,0,1,1,Indifférents,4,Parfois,1
+27,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Je n'achète pas ou rarement Bimo,5,5,3,4,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+28,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,4,4,5,2,1,1,1,Fidèles exigeants,2,Parfois,1
+29,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Environ la moitié,4,3,5,3,0,1,0,Méfiants qui se retiennent,1,Parfois,0
+30,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,5,4,1,1,1,1,Fidèles exigeants,2,"Non, jamais",0
+31,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,5,5,3,4,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+32,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,1,5,3,4,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+33,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Je n'achète pas ou rarement Bimo,5,5,5,3,1,1,1,Fidèles exigeants,2,Parfois,0
+34,26 – 35 ans,3,26-35 ans,2,Sans enfant,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,1,5,5,1,1,1,1,Méfiants qui se retiennent,1,"Non, jamais",0
+35,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,4,5,1,5,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+36,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Environ la moitié,1,5,4,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+37,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Environ la moitié,5,4,3,4,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",0
+38,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,3,5,4,0,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+39,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,3,4,5,0,1,0,Gros consommateurs sensibles au prix,3,"Oui, régulièrement",0
+40,Plus de 45 ans,5,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Une petite partie,1,2,5,5,0,1,1,Indifférents,4,Parfois,1
+41,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,4,3,5,3,0,1,0,Méfiants qui se retiennent,1,"Non, jamais",0
+42,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,2,5,2,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",0
+43,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,3,3,3,0,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+44,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,3,2,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+45,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,5,5,1,1,1,Fidèles exigeants,2,"Oui, régulièrement",0
+46,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Environ la moitié,5,5,5,1,1,1,1,Fidèles exigeants,2,Parfois,0
+47,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,5,4,1,1,1,1,Fidèles exigeants,2,Parfois,1
+48,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,5,5,5,1,0,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+49,Plus de 45 ans,5,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Une petite partie,1,5,1,1,1,1,0,Indifférents,4,Parfois,1
+50,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,2,3,2,2,0,1,0,Indifférents,4,"Non, jamais",1
+51,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,4,4,4,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+52,36 – 45 ans,4,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,5,3,3,1,0,1,0,Indifférents,4,"Non, jamais",1
+53,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,4,3,4,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+54,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Je n'achète pas ou rarement Bimo,3,5,3,2,1,1,1,Fidèles exigeants,2,Parfois,0
+55,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,La quasi-totalité de mes achats,5,5,2,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+56,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,La quasi-totalité de mes achats,5,4,5,1,1,1,1,Fidèles exigeants,2,"Oui, régulièrement",0
+57,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,5,3,1,1,0,1,0,Indifférents,4,"Non, jamais",1
+58,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,3,4,1,2,1,0,0,Indifférents,4,Parfois,0
+59,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,1,1,1,3,0,1,0,Indifférents,4,Parfois,1
+60,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,5,5,5,5,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+61,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Je n'achète pas ou rarement Bimo,5,5,4,3,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+62,Moins de 18 ans,1,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,5,2,5,5,0,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+63,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,4,4,3,4,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+64,Plus de 45 ans,5,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,1,5,4,1,1,1,1,Méfiants qui se retiennent,1,"Non, jamais",1
+65,26 – 35 ans,3,26-35 ans,2,Parent,Plusieurs fois par semaine,1,Environ la moitié,5,5,5,5,1,1,1,Fidèles exigeants,2,Parfois,1
+66,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,5,4,4,1,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+67,Moins de 18 ans,1,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Environ la moitié,4,2,4,2,0,1,1,Fidèles exigeants,2,Parfois,0
+68,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Une petite partie,5,5,3,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+69,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,3,3,2,0,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+70,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Environ la moitié,5,5,3,2,1,1,1,Fidèles exigeants,2,"Non, jamais",0
+71,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,4,2,5,1,0,0,Gros consommateurs sensibles au prix,3,Parfois,0
+72,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,4,4,2,5,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+73,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,1,1,4,1,0,1,0,Indifférents,4,"Oui, régulièrement",1
+74,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,La quasi-totalité de mes achats,5,5,5,3,1,1,1,Méfiants qui se retiennent,1,"Non, jamais",1
+75,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,La quasi-totalité de mes achats,5,4,3,5,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+76,Moins de 18 ans,1,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,4,3,3,3,0,0,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+77,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Je n'achète pas ou rarement Bimo,2,5,1,3,1,1,0,Indifférents,4,"Non, jamais",0
+78,Plus de 45 ans,5,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Environ la moitié,4,3,3,2,0,1,0,Indifférents,4,Parfois,1
+79,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,3,4,3,3,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+80,36 – 45 ans,4,36 ans et plus,3,Parent,Une fois par semaine,1,La quasi-totalité de mes achats,1,1,1,1,0,0,0,Indifférents,4,Parfois,1
+81,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,4,4,3,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+82,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,La quasi-totalité de mes achats,4,3,1,1,0,1,1,Indifférents,4,"Non, jamais",1
+83,26 – 35 ans,3,26-35 ans,2,Parent,1 à 2 fois par mois,1,Une petite partie,4,5,1,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+84,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Je n'achète pas ou rarement Bimo,5,3,1,5,0,0,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+85,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,5,5,3,4,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+86,Plus de 45 ans,5,36 ans et plus,3,Parent,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,5,5,5,5,1,1,1,Méfiants qui se retiennent,1,Parfois,1
+87,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,4,4,2,3,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+88,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,4,5,4,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+89,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,4,5,5,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+90,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,5,3,4,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+91,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Une petite partie,4,5,3,1,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+92,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,1,1,1,3,0,1,0,Indifférents,4,"Oui, régulièrement",1
+93,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,4,5,3,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+94,26 – 35 ans,3,26-35 ans,2,Sans enfant,Rarement ou jamais,1,Une petite partie,5,5,1,1,1,1,1,Méfiants qui se retiennent,1,Parfois,1
+95,36 – 45 ans,4,36 ans et plus,3,Sans enfant,Une fois par semaine,1,Une petite partie,5,5,1,1,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+96,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,3,4,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+97,Plus de 45 ans,5,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Environ la moitié,5,4,5,1,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+98,26 – 35 ans,3,26-35 ans,2,Sans enfant,Rarement ou jamais,1,Une petite partie,3,4,3,1,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",0
+99,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,4,4,4,2,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+100,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Une petite partie,4,4,5,2,1,1,1,Méfiants qui se retiennent,1,Parfois,0
+101,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,3,2,2,0,1,0,Indifférents,4,Parfois,1
+102,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,4,3,1,1,1,0,Indifférents,4,"Non, jamais",1
+103,26 – 35 ans,3,26-35 ans,2,Parent,Une fois par semaine,1,Environ la moitié,5,5,5,4,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+104,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,4,2,4,1,1,1,Fidèles exigeants,2,Parfois,1
+105,Plus de 45 ans,5,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Une petite partie,5,5,5,5,1,1,1,Fidèles exigeants,2,Parfois,1
+106,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Environ la moitié,5,3,5,1,0,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+107,26 – 35 ans,3,26-35 ans,2,Parent,Plusieurs fois par semaine,1,Une petite partie,5,4,3,3,1,0,0,Gros consommateurs sensibles au prix,3,Parfois,1
+108,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Environ la moitié,5,4,5,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+109,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,3,5,2,1,1,1,1,Fidèles exigeants,2,"Non, jamais",0
+110,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,5,4,1,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+111,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,4,4,3,1,0,0,Gros consommateurs sensibles au prix,3,Parfois,1
+112,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,4,5,3,1,1,1,1,Fidèles exigeants,2,Parfois,1
+113,36 – 45 ans,4,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Environ la moitié,4,3,1,1,0,1,0,Indifférents,4,Parfois,1
+114,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Je n'achète pas ou rarement Bimo,3,5,3,1,1,1,0,Indifférents,4,Parfois,0
+115,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,5,1,1,3,0,1,1,Indifférents,4,Parfois,1
+116,26 – 35 ans,3,26-35 ans,2,Parent,Rarement ou jamais,1,Une petite partie,4,5,3,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+117,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,3,4,4,0,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+118,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,5,4,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+119,26 – 35 ans,3,26-35 ans,2,Sans enfant,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,5,5,3,1,1,1,0,Méfiants qui se retiennent,1,Parfois,0
+120,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,4,5,5,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+121,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,4,4,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+122,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Une petite partie,4,5,4,2,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+123,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,3,4,3,2,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",0
+124,18 – 25 ans,2,Moins de 26 ans,1,Parent,1 à 2 fois par mois,1,Environ la moitié,4,4,3,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+125,26 – 35 ans,3,26-35 ans,2,Parent,Une fois par semaine,1,Une petite partie,4,5,5,3,1,1,1,Fidèles exigeants,2,Parfois,1
+126,Plus de 45 ans,5,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,1,5,3,5,1,1,1,Méfiants qui se retiennent,1,"Non, jamais",1
+127,36 – 45 ans,4,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Une petite partie,1,5,3,5,1,1,1,Indifférents,4,"Non, jamais",1
+128,Plus de 45 ans,5,36 ans et plus,3,Parent,Une fois par semaine,0,Je n'achète pas ou rarement Bimo,1,5,2,1,1,1,1,Indifférents,4,Parfois,0
+129,36 – 45 ans,4,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Environ la moitié,4,5,2,5,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+130,36 – 45 ans,4,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,1,5,1,1,1,1,1,Indifférents,4,"Non, jamais",1
+131,26 – 35 ans,3,26-35 ans,2,Parent,Plusieurs fois par semaine,1,Une petite partie,3,3,3,3,0,1,0,Indifférents,4,"Non, jamais",1
+132,36 – 45 ans,4,36 ans et plus,3,Parent,Une fois par semaine,1,Environ la moitié,4,4,4,4,1,1,1,Fidèles exigeants,2,Parfois,1
+133,26 – 35 ans,3,26-35 ans,2,Parent,Une fois par semaine,1,Une petite partie,1,5,1,1,1,0,0,Indifférents,4,"Non, jamais",1
+134,36 – 45 ans,4,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Une petite partie,5,4,3,2,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+135,Plus de 45 ans,5,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Environ la moitié,5,5,5,5,1,1,1,Fidèles exigeants,2,"Oui, régulièrement",1
+136,Plus de 45 ans,5,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Une petite partie,3,4,3,5,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+137,26 – 35 ans,3,26-35 ans,2,Parent,Une fois par semaine,1,Environ la moitié,1,1,1,3,0,1,1,Indifférents,4,Parfois,1
+138,36 – 45 ans,4,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,1,5,4,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+139,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Environ la moitié,5,4,3,4,1,1,1,Fidèles exigeants,2,Parfois,1
+140,36 – 45 ans,4,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Une petite partie,3,5,1,5,1,1,1,Méfiants qui se retiennent,1,"Non, jamais",1
+141,26 – 35 ans,3,26-35 ans,2,Parent,Une fois par semaine,1,Une petite partie,2,4,3,2,1,1,1,Indifférents,4,Parfois,1
+142,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,3,4,4,0,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+143,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Environ la moitié,5,4,4,3,1,1,1,Fidèles exigeants,2,Parfois,1
+144,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,2,3,1,0,1,0,Indifférents,4,"Oui, régulièrement",1
+145,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,5,1,5,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+146,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,5,3,5,1,0,0,Gros consommateurs sensibles au prix,3,Parfois,1
+147,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Une petite partie,4,5,3,1,1,1,1,Méfiants qui se retiennent,1,Parfois,0
+148,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,5,3,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+149,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,5,4,5,4,1,0,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+150,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,4,3,3,3,0,1,0,Gros consommateurs sensibles au prix,3,"Oui, régulièrement",1
+151,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Je n'achète pas ou rarement Bimo,5,4,5,2,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+152,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,3,5,4,2,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+153,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,4,5,3,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+154,26 – 35 ans,3,26-35 ans,2,Parent,Plusieurs fois par semaine,1,Une petite partie,4,5,5,2,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+155,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,5,5,1,5,1,0,0,Gros consommateurs sensibles au prix,3,Parfois,1
+156,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,5,2,4,1,1,1,Fidèles exigeants,2,Parfois,1
+157,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,4,5,3,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+158,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Une petite partie,4,4,4,4,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+159,26 – 35 ans,3,26-35 ans,2,Sans enfant,Rarement ou jamais,1,Une petite partie,5,3,2,3,0,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+160,Plus de 45 ans,5,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Une petite partie,5,5,3,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+161,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,5,3,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+162,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,4,4,4,4,1,1,1,Méfiants qui se retiennent,1,"Non, jamais",1
+163,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,4,4,2,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+164,Plus de 45 ans,5,36 ans et plus,3,Parent,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,5,4,5,2,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",0
+165,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,5,4,3,3,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+166,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,5,3,5,1,0,1,1,Fidèles exigeants,2,"Non, jamais",1
+167,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,1,3,2,3,0,1,0,Indifférents,4,"Non, jamais",1
+168,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,5,4,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+169,26 – 35 ans,3,26-35 ans,2,Parent,Plusieurs fois par semaine,1,Environ la moitié,5,4,3,3,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,0
+170,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Une petite partie,2,3,3,2,0,1,1,Indifférents,4,Parfois,0
+171,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,4,5,2,5,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+172,Plus de 45 ans,5,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Une petite partie,3,5,2,2,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+173,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,4,5,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+174,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,4,4,4,3,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+175,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Je n'achète pas ou rarement Bimo,3,4,5,5,1,1,0,Gros consommateurs sensibles au prix,3,"Oui, régulièrement",1
+176,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,3,3,3,3,0,1,0,Indifférents,4,Parfois,1
+177,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,1,2,3,3,0,1,1,Indifférents,4,Parfois,1
+178,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Environ la moitié,5,4,5,3,1,1,1,Fidèles exigeants,2,Parfois,1
+179,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,3,5,3,0,1,1,Fidèles exigeants,2,Parfois,1
+180,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,5,4,4,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+181,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,Une petite partie,3,3,3,4,0,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+182,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,5,5,3,1,1,0,Gros consommateurs sensibles au prix,3,"Oui, régulièrement",1
+183,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,4,4,4,5,1,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+184,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,5,5,3,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+185,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,0,Je n'achète pas ou rarement Bimo,3,3,2,2,0,0,0,Indifférents,4,"Oui, régulièrement",0
+186,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,1 à 2 fois par mois,1,La quasi-totalité de mes achats,5,5,5,2,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+187,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Environ la moitié,5,5,3,5,1,0,0,Gros consommateurs sensibles au prix,3,Parfois,1
+188,Moins de 18 ans,1,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,1,3,1,2,0,1,1,Indifférents,4,Parfois,0
+189,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Environ la moitié,4,3,5,5,0,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+190,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Une petite partie,5,4,3,3,1,1,1,Fidèles exigeants,2,Parfois,0
+191,Plus de 45 ans,5,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,2,3,2,3,0,0,0,Indifférents,4,"Non, jamais",1
+192,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Je n'achète pas ou rarement Bimo,5,4,4,3,1,0,0,Gros consommateurs sensibles au prix,3,"Non, jamais",0
+193,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,La quasi-totalité de mes achats,4,3,3,2,0,1,0,Indifférents,4,Parfois,0
+194,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,3,3,3,3,0,1,0,Indifférents,4,Parfois,1
+195,26 – 35 ans,3,26-35 ans,2,Parent,Une fois par semaine,1,Une petite partie,3,5,3,3,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+196,18 – 25 ans,2,Moins de 26 ans,1,Parent,Une fois par semaine,1,La quasi-totalité de mes achats,4,4,4,2,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+197,26 – 35 ans,3,26-35 ans,2,Parent,Une fois par semaine,1,Une petite partie,3,3,5,3,0,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+198,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,4,3,4,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+199,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,4,5,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+200,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,1,1,1,1,0,1,1,Indifférents,4,"Oui, régulièrement",0
+201,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,3,3,4,5,0,1,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+202,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,4,3,4,3,0,1,1,Fidèles exigeants,2,Parfois,1
+203,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,5,4,1,1,0,Gros consommateurs sensibles au prix,3,"Oui, régulièrement",1
+204,36 – 45 ans,4,36 ans et plus,3,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,3,5,5,5,1,0,0,Gros consommateurs sensibles au prix,3,"Non, jamais",1
+205,36 – 45 ans,4,36 ans et plus,3,Sans enfant,Une fois par semaine,1,Environ la moitié,5,3,5,4,0,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+206,36 – 45 ans,4,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,1,1,1,1,0,1,1,Indifférents,4,"Oui, régulièrement",1
+207,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,La quasi-totalité de mes achats,3,3,3,2,0,1,0,Indifférents,4,Parfois,1
+208,36 – 45 ans,4,36 ans et plus,3,Parent,Une fois par semaine,1,Environ la moitié,1,4,5,5,1,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+209,26 – 35 ans,3,26-35 ans,2,Parent,Plusieurs fois par semaine,1,Une petite partie,5,5,1,5,1,1,1,Fidèles exigeants,2,Parfois,0
+210,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,3,3,5,3,0,1,0,Méfiants qui se retiennent,1,Parfois,1
+211,26 – 35 ans,3,26-35 ans,2,Parent,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,5,5,1,1,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+212,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Je n'achète pas ou rarement Bimo,5,5,3,4,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+213,36 – 45 ans,4,36 ans et plus,3,Parent,Plusieurs fois par semaine,1,Environ la moitié,3,4,2,2,1,1,0,Indifférents,4,Parfois,1
+214,26 – 35 ans,3,26-35 ans,2,Parent,Une fois par semaine,1,La quasi-totalité de mes achats,5,5,3,5,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+215,Moins de 18 ans,1,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Une petite partie,1,3,4,5,0,1,1,Indifférents,4,Parfois,1
+216,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Une fois par semaine,1,Je n'achète pas ou rarement Bimo,1,5,5,3,1,0,0,Gros consommateurs sensibles au prix,3,Parfois,1
+217,36 – 45 ans,4,36 ans et plus,3,Parent,1 à 2 fois par mois,1,Environ la moitié,5,5,3,3,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+218,26 – 35 ans,3,26-35 ans,2,Parent,Rarement ou jamais,1,Je n'achète pas ou rarement Bimo,2,5,1,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",1
+219,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,Une petite partie,5,3,3,2,0,1,0,Gros consommateurs sensibles au prix,3,Parfois,1
+220,26 – 35 ans,3,26-35 ans,2,Sans enfant,Une fois par semaine,1,La quasi-totalité de mes achats,3,2,2,2,0,1,1,Indifférents,4,"Oui, régulièrement",1
+221,36 – 45 ans,4,36 ans et plus,3,Sans enfant,1 à 2 fois par mois,1,Environ la moitié,5,5,3,2,1,1,0,Méfiants qui se retiennent,1,Parfois,1
+222,26 – 35 ans,3,26-35 ans,2,Parent,1 à 2 fois par mois,1,Une petite partie,5,4,3,3,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+223,26 – 35 ans,3,26-35 ans,2,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,3,4,5,0,1,1,Fidèles exigeants,2,Parfois,1
+224,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,4,2,2,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+225,18 – 25 ans,2,Moins de 26 ans,1,Sans enfant,Plusieurs fois par semaine,1,Environ la moitié,5,5,3,1,1,1,1,Fidèles exigeants,2,"Non, jamais",1
+226,26 – 35 ans,3,26-35 ans,2,Sans enfant,1 à 2 fois par mois,1,Une petite partie,5,5,3,3,1,1,0,Méfiants qui se retiennent,1,"Non, jamais",0

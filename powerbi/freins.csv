@@ -1,0 +1,386 @@
+id,frein
+1,Aucun frein
+2,Additifs et santé
+3,Le prix
+4,Additifs et santé
+4,Le prix
+5,Quantité de sucre
+5,Qualité / goût
+5,Le prix
+6,Quantité de sucre
+6,Qualité / goût
+7,Additifs et santé
+8,Aucun frein
+9,Additifs et santé
+10,Aucun frein
+11,Qualité / goût
+11,Le prix
+12,Qualité / goût
+12,Aucun frein
+13,Quantité de sucre
+14,Quantité de sucre
+15,Aucun frein
+16,Additifs et santé
+16,Quantité de sucre
+16,Manque d'information sur la composition
+17,Additifs et santé
+17,Quantité de sucre
+17,Manque d'information sur la composition
+18,Aucun frein
+19,Aucun frein
+20,Additifs et santé
+20,Quantité de sucre
+21,Qualité / goût
+22,Additifs et santé
+22,Quantité de sucre
+22,Qualité / goût
+23,Additifs et santé
+23,Quantité de sucre
+24,Qualité / goût
+25,Aucun frein
+26,Qualité / goût
+26,Manque d'information sur la composition
+27,Quantité de sucre
+28,Additifs et santé
+28,Quantité de sucre
+29,Additifs et santé
+29,Manque d'information sur la composition
+30,Quantité de sucre
+30,Manque d'information sur la composition
+31,Qualité / goût
+31,Le prix
+32,Qualité / goût
+33,Additifs et santé
+33,Quantité de sucre
+33,Qualité / goût
+33,Manque d'information sur la composition
+34,Additifs et santé
+34,Quantité de sucre
+34,Qualité / goût
+35,Additifs et santé
+35,Quantité de sucre
+35,Qualité / goût
+35,Manque d'information sur la composition
+36,Additifs et santé
+36,Quantité de sucre
+36,Qualité / goût
+36,Manque d'information sur la composition
+37,Additifs et santé
+37,Quantité de sucre
+37,Qualité / goût
+37,Manque d'information sur la composition
+37,Le prix
+38,Aucun frein
+39,Qualité / goût
+40,Additifs et santé
+40,Quantité de sucre
+41,Qualité / goût
+42,Quantité de sucre
+42,Le prix
+42,Aucun frein
+43,Qualité / goût
+44,Additifs et santé
+45,Qualité / goût
+45,Le prix
+46,Additifs et santé
+46,Quantité de sucre
+47,Additifs et santé
+47,Quantité de sucre
+48,Le prix
+49,Additifs et santé
+49,Aucun frein
+50,Quantité de sucre
+51,Additifs et santé
+51,Quantité de sucre
+51,Manque d'information sur la composition
+52,Qualité / goût
+53,Additifs et santé
+54,Quantité de sucre
+55,Additifs et santé
+56,Additifs et santé
+56,Quantité de sucre
+56,Manque d'information sur la composition
+57,Qualité / goût
+58,Quantité de sucre
+58,Qualité / goût
+59,Qualité / goût
+60,Quantité de sucre
+61,Additifs et santé
+61,Quantité de sucre
+61,Qualité / goût
+61,Manque d'information sur la composition
+62,Qualité / goût
+63,Aucun frein
+64,Additifs et santé
+64,Quantité de sucre
+64,Manque d'information sur la composition
+65,Aucun frein
+66,Quantité de sucre
+67,Qualité / goût
+68,Qualité / goût
+69,Aucun frein
+70,Additifs et santé
+70,Quantité de sucre
+71,Qualité / goût
+72,Additifs et santé
+72,Quantité de sucre
+73,Quantité de sucre
+73,Qualité / goût
+74,Additifs et santé
+74,Quantité de sucre
+74,Qualité / goût
+75,Additifs et santé
+75,Quantité de sucre
+76,Aucun frein
+77,Aucun frein
+78,Qualité / goût
+79,Additifs et santé
+79,Quantité de sucre
+80,Additifs et santé
+81,Additifs et santé
+81,Quantité de sucre
+82,Additifs et santé
+82,Quantité de sucre
+82,Qualité / goût
+83,Additifs et santé
+83,Quantité de sucre
+83,Qualité / goût
+83,Manque d'information sur la composition
+83,Le prix
+84,Aucun frein
+85,Additifs et santé
+86,Additifs et santé
+86,Manque d'information sur la composition
+86,Le prix
+87,Additifs et santé
+88,Additifs et santé
+89,Additifs et santé
+89,Qualité / goût
+89,Manque d'information sur la composition
+90,Quantité de sucre
+91,Quantité de sucre
+92,Additifs et santé
+93,Additifs et santé
+93,Quantité de sucre
+93,Manque d'information sur la composition
+94,Additifs et santé
+94,Quantité de sucre
+95,Qualité / goût
+96,Additifs et santé
+96,Quantité de sucre
+96,Qualité / goût
+97,Additifs et santé
+98,Quantité de sucre
+99,Qualité / goût
+99,Aucun frein
+100,Aucun frein
+101,Aucun frein
+102,Additifs et santé
+102,Quantité de sucre
+103,Le prix
+103,Aucun frein
+104,Qualité / goût
+105,Additifs et santé
+106,Additifs et santé
+106,Quantité de sucre
+107,Additifs et santé
+107,Quantité de sucre
+107,Manque d'information sur la composition
+108,Additifs et santé
+108,Quantité de sucre
+108,Qualité / goût
+108,Manque d'information sur la composition
+109,Additifs et santé
+109,Quantité de sucre
+110,Additifs et santé
+110,Quantité de sucre
+110,Qualité / goût
+111,Le prix
+112,Quantité de sucre
+113,Additifs et santé
+113,Quantité de sucre
+113,Qualité / goût
+114,Qualité / goût
+115,Aucun frein
+116,Additifs et santé
+116,Quantité de sucre
+116,Qualité / goût
+117,Quantité de sucre
+118,Additifs et santé
+118,Quantité de sucre
+119,Additifs et santé
+119,Quantité de sucre
+120,Additifs et santé
+120,Quantité de sucre
+121,Additifs et santé
+121,Quantité de sucre
+122,Additifs et santé
+122,Quantité de sucre
+122,Manque d'information sur la composition
+123,Additifs et santé
+124,Additifs et santé
+124,Quantité de sucre
+125,Additifs et santé
+125,Quantité de sucre
+125,Qualité / goût
+126,Manque d'information sur la composition
+127,Additifs et santé
+127,Quantité de sucre
+127,Qualité / goût
+128,Le prix
+129,Quantité de sucre
+130,Qualité / goût
+131,Qualité / goût
+132,Qualité / goût
+133,Additifs et santé
+133,Aucun frein
+134,Additifs et santé
+135,Le prix
+136,Additifs et santé
+137,Additifs et santé
+138,Additifs et santé
+139,Additifs et santé
+140,Additifs et santé
+140,Quantité de sucre
+141,Qualité / goût
+142,Qualité / goût
+143,Quantité de sucre
+143,Qualité / goût
+144,Additifs et santé
+144,Quantité de sucre
+145,Additifs et santé
+145,Qualité / goût
+145,Aucun frein
+146,Qualité / goût
+147,Additifs et santé
+147,Quantité de sucre
+148,Qualité / goût
+149,Additifs et santé
+150,Qualité / goût
+151,Additifs et santé
+151,Quantité de sucre
+151,Manque d'information sur la composition
+152,Additifs et santé
+152,Qualité / goût
+153,Additifs et santé
+154,Quantité de sucre
+155,Additifs et santé
+155,Quantité de sucre
+155,Qualité / goût
+156,Additifs et santé
+156,Quantité de sucre
+157,Additifs et santé
+157,Quantité de sucre
+157,Qualité / goût
+157,Manque d'information sur la composition
+158,Qualité / goût
+159,Aucun frein
+160,Additifs et santé
+160,Quantité de sucre
+161,Additifs et santé
+161,Qualité / goût
+162,Additifs et santé
+163,Qualité / goût
+164,Additifs et santé
+165,Qualité / goût
+165,Le prix
+165,Aucun frein
+166,Aucun frein
+167,Additifs et santé
+168,Aucun frein
+169,Qualité / goût
+170,Qualité / goût
+171,Le prix
+172,Additifs et santé
+172,Qualité / goût
+172,Manque d'information sur la composition
+173,Additifs et santé
+173,Quantité de sucre
+173,Qualité / goût
+174,Quantité de sucre
+174,Qualité / goût
+174,Le prix
+175,Additifs et santé
+175,Le prix
+176,Qualité / goût
+177,Additifs et santé
+178,Additifs et santé
+178,Quantité de sucre
+178,Manque d'information sur la composition
+179,Quantité de sucre
+180,Qualité / goût
+181,Additifs et santé
+182,Additifs et santé
+182,Quantité de sucre
+182,Qualité / goût
+182,Manque d'information sur la composition
+183,Aucun frein
+184,Additifs et santé
+184,Quantité de sucre
+184,Qualité / goût
+184,Manque d'information sur la composition
+184,Le prix
+185,Qualité / goût
+185,Le prix
+186,Additifs et santé
+186,Quantité de sucre
+187,Quantité de sucre
+188,Qualité / goût
+189,Additifs et santé
+190,Quantité de sucre
+191,Additifs et santé
+192,Qualité / goût
+193,Aucun frein
+194,Qualité / goût
+194,Le prix
+195,Quantité de sucre
+196,Additifs et santé
+197,Quantité de sucre
+198,Quantité de sucre
+199,Additifs et santé
+199,Qualité / goût
+200,Additifs et santé
+200,Quantité de sucre
+200,Qualité / goût
+200,Manque d'information sur la composition
+200,Le prix
+201,Le prix
+202,Manque d'information sur la composition
+203,Additifs et santé
+203,Quantité de sucre
+204,Additifs et santé
+204,Qualité / goût
+204,Le prix
+205,Additifs et santé
+205,Quantité de sucre
+206,Le prix
+207,Qualité / goût
+208,Additifs et santé
+208,Qualité / goût
+208,Manque d'information sur la composition
+208,Le prix
+209,Additifs et santé
+210,Additifs et santé
+211,Additifs et santé
+211,Quantité de sucre
+212,Additifs et santé
+212,Quantité de sucre
+212,Qualité / goût
+213,Additifs et santé
+214,Additifs et santé
+215,Le prix
+216,Qualité / goût
+217,Additifs et santé
+217,Quantité de sucre
+217,Qualité / goût
+218,Additifs et santé
+218,Quantité de sucre
+218,Manque d'information sur la composition
+219,Additifs et santé
+220,Le prix
+221,Additifs et santé
+222,Additifs et santé
+223,Qualité / goût
+224,Quantité de sucre
+225,Additifs et santé
+226,Qualité / goût
