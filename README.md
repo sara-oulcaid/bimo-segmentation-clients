@@ -105,6 +105,12 @@ Le plan suit les étapes de la simulation Digital MediaPRO (StratX) : objectifs,
 
 **Limites** : pas d'audiences certifiées par cible, coûts unitaires repris du plan initial et à confirmer par devis.
 
+### Le simulateur
+
+[`simulateur/index.html`](simulateur/index.html) est un outil interactif sur le modèle de MediaPRO, appliqué à Bimo Hero : on répartit le budget entre les canaux et il recalcule la couverture et la fréquence chez les parents et les jeunes, la part de chaque cible qui découvre le produit (pondérée par les lieux de découverte mesurés dans l'enquête), les ventes d'essai face au point mort, et propose une répartition optimisée. Toutes les hypothèses sont modifiables et étiquetées (mesuré, source, hypothèse). Il s'ouvre dans un navigateur, sans installation.
+
+![Simulateur média](figures/simulateur_media.png)
+
 ## Lancer le notebook
 
 ```bash
