@@ -29,6 +29,18 @@ Bimo (Mondelez) veut savoir qui sont ses clients et comment adapter ses messages
 
 Le segment 2, le plus petit, est le plus rentable et le seul qui répond aux campagnes. Les segments 1 et 3, à revenu modeste, achètent peu : ils demandent des offres de prix et des formats familiaux plutôt que des campagnes classiques.
 
+## Le produit : Bimo Hero
+
+La segmentation a servi de base à une étude 360° (diagnostic du marché, personas, social listening, enquête auprès de 224 répondants, stratégie). L'enquête montre que le frein à l'achat n'est pas le prix mais la confiance : le frein santé (additifs, sucre) pèse 4,9 fois plus que le prix, et 91 % des répondants paieraient plus cher pour un biscuit plus sain.
+
+D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine, sans sucre raffiné, dans un paquet à fenêtre transparente qui montre le biscuit.
+
+![Gamme Bimo Hero](figures/bimo_hero_gamme.jpg)
+
+<img src="figures/bimo_hero_choco.jpg" width="360" alt="Bimo Hero Choco Oat Cookies">
+
+*Maquettes de packaging réalisées pour le projet.*
+
 ## Lancer le notebook
 
 ```bash
