@@ -31,15 +31,15 @@ Le segment 2, le plus petit, est le plus rentable et le seul qui répond aux cam
 
 ## Le produit : Bimo Hero
 
-La segmentation a servi de base à une étude 360° (diagnostic du marché, personas, social listening, enquête auprès de 224 répondants, stratégie). L'enquête montre que le frein à l'achat n'est pas le prix mais la confiance : le frein santé (additifs, sucre) pèse 4,9 fois plus que le prix, et 91 % des répondants paieraient plus cher pour un biscuit plus sain.
+La segmentation a servi de base à une étude 360° (diagnostic du marché, personas, social listening, enquête auprès de 224 répondants, stratégie). L'enquête montre que le frein à l'achat n'est pas le prix mais la confiance : le frein santé (additifs, sucre) pèse 4,9 fois plus que le prix, et 91 % des répondants paieraient plus cher pour un goûter plus sain.
 
-D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine, sans sucre raffiné, dans un paquet à fenêtre transparente qui montre le biscuit.
+D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine complète, avec 30 % de sucre raffiné en moins, sans conservateurs, dans un paquet à fenêtre transparente qui montre le biscuit. Quatre saveurs (Choco Oat, Coconut, Cranberry Oat, Vanilla), une couleur par saveur, à 7–8 MAD.
 
 ![Gamme Bimo Hero](figures/bimo_hero_gamme.jpg)
 
-<img src="figures/bimo_hero_choco.jpg" width="360" alt="Bimo Hero Choco Oat Cookies">
+**La campagne « La Rentrée des Héros »** : stand expérientiel chez Marjane, posts et stories Instagram en darija, affichage urbain, vidéos, puis une séquence d'e-mails de bienvenue jusqu'à l'offre de lancement.
 
-*Maquettes de packaging réalisées pour le projet.*
+![Campagne Bimo Hero](figures/bimo_hero_campagne.jpg)
 
 ## Lancer le notebook
 
