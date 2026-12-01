@@ -73,6 +73,8 @@ D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine complète, av
 
 ![Gamme Bimo Hero](figures/bimo_hero_gamme.jpg)
 
+*Visuels de concept générés avec l'IA (Gemini).*
+
 ## Le prix : une fourchette argumentée
 
 L'enquête dit qu'un supplément est accepté « si la différence est raisonnable » (91 %), mais seuls 32 % paieraient plus sans hésiter, et la sensibilité au prix est le seul facteur qui freine significativement cette disposition. Le prix doit donc rester proche du marché de masse.
