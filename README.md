@@ -69,7 +69,7 @@ Un protocole de double codage (60 commentaires, kappa de Cohen) est prêt pour v
 
 L'enquête montre que le frein n'est pas le prix mais la confiance, et que la confiance se gagne en montrant ce que contient le biscuit.
 
-D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine complète, avec 30 % de sucre raffiné en moins, sans conservateurs, dans un paquet à fenêtre transparente qui montre le biscuit. Quatre saveurs (Choco Oat, Coconut, Cranberry Oat, Vanilla), une couleur par saveur, à 7–8 MAD.
+D'où le produit proposé : **Bimo Hero**, des cookies à l'avoine complète, avec 30 % de sucre raffiné en moins, sans conservateurs, dans un paquet à fenêtre transparente qui montre le biscuit. Quatre saveurs (Choco Oat, Coconut, Cranberry Oat, Vanilla), une couleur par saveur ; prix proposé ci-dessous.
 
 ![Gamme Bimo Hero](figures/bimo_hero_gamme.jpg)
 
