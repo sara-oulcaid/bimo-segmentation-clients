@@ -105,12 +105,6 @@ Le plan suit les étapes de la simulation Digital MediaPRO (StratX) : objectifs,
 
 **Limites** : pas d'audiences certifiées par cible, coûts unitaires repris du plan initial et à confirmer par devis.
 
-### Le simulateur
-
-[`simulateur/index.html`](simulateur/index.html) est un outil interactif sur le modèle de MediaPRO, appliqué à Bimo Hero : on répartit le budget entre les canaux et il recalcule la couverture et la fréquence chez les parents et les jeunes, la part de chaque cible qui découvre le produit (pondérée par les lieux de découverte mesurés dans l'enquête), les ventes d'essai face au point mort, et propose une répartition optimisée. Toutes les hypothèses sont modifiables et étiquetées (mesuré, source, hypothèse). Il s'ouvre dans un navigateur, sans installation.
-
-![Simulateur média](figures/simulateur_media.png)
-
 ## Tableau de bord Power BI
 
 Le modèle [`powerbi/Bimo_dashboard.pbit`](powerbi/Bimo_dashboard.pbit) s'ouvre dans Power BI Desktop et charge les données depuis ce dépôt (choisir « Anonyme » à la connexion). Six pages aux couleurs de la charte Bimo, reliées par des filtres communs (âge, enfants, segment).
