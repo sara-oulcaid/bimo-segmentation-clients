@@ -27,7 +27,7 @@ Bimo (Mondelez) veut savoir qui sont ses clients et comment adapter ses messages
 | 2 | 251 | 787 606 | 1 570 | 20 | 2 | 0 |
 | 3 | 417 | 418 700 | 166 | 7 | 0 | 2 |
 
-Le segment 2, le plus petit, est le plus rentable et le seul qui répond aux campagnes. Les segments 1 et 3, à revenu modeste, achètent peu : ils demandent des offres de prix et des formats familiaux plutôt que des campagnes classiques.
+Le segment 2, le plus petit, est le plus rentable et le seul qui répond aux campagnes. Le segment 1, au revenu le plus modeste, achète peu et réagit d'abord au prix. Le segment 3 (19 % des clients), au revenu intermédiaire, a le plus d'enfants et achète peu lui aussi : c'est le parent qui se censure pour ses enfants (persona Adam), cible de Bimo Hero.
 
 ## L'enquête consommateurs : 226 réponses, analysées statistiquement
 
